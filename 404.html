@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI News</title>
+  </head>
+  <body>
+    <script type="module">
+      // GitHub Pages SPA fallback: serve index.html for any route so the React
+      // app can handle client-side navigation.
+      const path = window.location.pathname;
+      const base = window.location.origin + window.location.pathname.split("/").slice(0, -1).join("/") + "/";
+      window.location.replace(base + "index.html" + window.location.search + window.location.hash);
+    </script>
+  </body>
+</html>

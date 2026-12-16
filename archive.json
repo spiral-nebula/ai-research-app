@@ -1,6 +1,122 @@
 {
-  "generatedAt": "2026-12-16T15:52:39.283Z",
+  "generatedAt": "2026-12-16T18:27:56.560Z",
   "items": [
+    {
+      "id": "efbb12f4",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://bbc.co.uk/news/articles/c3pw4glkp202o?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-16T18:25:15.000Z",
+      "snippet": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "6048dd07",
+      "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
+      "url": "https://seekingalpha.com/news/4683474-amd-broadcom-micron-among-cantors-top-semiconductor-stocks-for-2027?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
+      "source": "Seeking Alpha",
+      "sourceId": "seeking-alpha",
+      "publishedAt": "2026-12-16T18:09:31.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "498433ea",
+      "title": "3 Unstoppable AI Stocks to Buy Hand Over Fist in December",
+      "url": "https://nasdaq.com/articles/3-unstoppable-ai-stocks-buy-hand-over-fist-december",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-16T18:05:01.000Z",
+      "snippet": "Key PointsTSMC builds most of the world's chips, yet its stock trades at a bargain price relative to its growth.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3282decc",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "snippet": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "authors": [
+        "Russell Brandom"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "31b16a1f",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-16T17:39:53.000Z",
+      "snippet": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "authors": [
+        "Sarah Perez"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "f2733b92",
+      "title": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
+      "url": "https://nasdaq.com/articles/stock-market-midday-dec-16-markets-muted-micron-gains-6",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-16T17:38:29.000Z",
+      "snippet": "As of 11:37 AM ET, the S&amp;P 500 (SNPINDEX:^GSPC) is up 0.15% to 6,903, the Nasdaq Composite (NASDAQINDEX:^IXIC) is up 0.02% to 23,110 as semiconductor stocks attempt a recovery, and the Dow Jones Industrial Average (DJINDICES:^DJI) is down 0.03% to 47,700 while struggling to s",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "32b4e2a9",
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "url": "https://cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T16:39:42.000Z",
+      "snippet": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "7631a12c",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "snippet": "",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "a0bb8ab7",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-16T15:54:58.000Z",
+      "snippet": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "0f6b68f7",
       "title": "The Trading Post, December 16, 2026",
@@ -30,29 +146,25 @@
       "kind": "article"
     },
     {
-      "id": "e8ca4261",
-      "title": "Exclusive: Netlist CEO sees broader AI memory opportunities after licensing deals",
-      "url": "https://investing.com/news/stock-market-news/exclusive-netlist-ceo-sees-broader-ai-memory-opportunities-after-licensing-deals-5090503",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-16T15:30:47.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
-      "panel": "stock-market",
+      "id": "bc910822",
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "url": "https://cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T14:58:27.000Z",
+      "snippet": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
-      "id": "efbb12f4",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://bbc.co.uk/news/articles/c3pw4glkp202o?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-16T14:46:00.000Z",
-      "snippet": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "authors": [],
-      "panel": "silicon-valley",
+      "id": "0206736a",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T14:37:13.000Z",
+      "snippet": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -149,6 +261,28 @@
         "MIT Technology Review Insights"
       ],
       "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "7f8291e8",
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "url": "https://cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T12:55:28.000Z",
+      "snippet": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "d1ee99c7",
+      "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+      "url": "https://cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T12:50:01.000Z",
+      "snippet": "Congress is grappling with the emerging threat of AI, as Democrats vow to make regulation a priority in the 120th Congress.",
+      "panel": "politics",
       "kind": "article"
     },
     {
@@ -384,17 +518,6 @@
       "sourceId": "cnbc-tech",
       "publishedAt": "2026-12-16T10:21:11.000Z",
       "snippet": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "7f8291e8",
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "url": "https://cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-16T07:25:17.000Z",
-      "snippet": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
       "panel": "politics",
       "kind": "article"
     },
@@ -18022,6 +18145,28 @@
       "kind": "article"
     },
     {
+      "id": "58537c3b",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "snippet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "06580601",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "sourceId": "anthropic-news",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "snippet": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "96dac734",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
@@ -19336,6 +19481,17 @@
       "kind": "article"
     },
     {
+      "id": "52fe1559",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "2f9ec96d",
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -19354,17 +19510,6 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "snippet": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "52fe1559",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19990,17 +20135,6 @@
       "kind": "article"
     },
     {
-      "id": "542e6da3",
-      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-      "url": "https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-10T23:09:59.000Z",
-      "snippet": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "b7a8e179",
       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "url": "https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
@@ -20012,17 +20146,6 @@
         "Jay Peters"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "5d225bb8",
-      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-      "url": "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-10T21:36:33.000Z",
-      "snippet": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -20134,17 +20257,6 @@
       "authors": [
         "Will Knight"
       ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "8087df1b",
-      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "url": "https://cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-10T18:25:01.000Z",
-      "snippet": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20371,17 +20483,6 @@
       "publishedAt": "2026-12-10T13:59:25.000Z",
       "snippet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "7cb2f580",
-      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
-      "url": "https://cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-10T13:28:56.000Z",
-      "snippet": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.",
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -20638,20 +20739,6 @@
       "kind": "article"
     },
     {
-      "id": "c9ed6076",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-09T21:17:22.000Z",
-      "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "authors": [
-        "Tim Fernholz"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "4b04366d",
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
       "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
@@ -20691,34 +20778,6 @@
         "Molly Taft"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "28522484",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-09T20:53:13.000Z",
-      "snippet": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-      "authors": [
-        "Amanda Silberling"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "cc8834ea",
-      "title": "AI’s Jevons paradox may be losing steam",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-09T20:04:30.000Z",
-      "snippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "authors": [
-        "Rebecca Bellan"
-      ],
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -23388,13 +23447,13 @@
       "kind": "article"
     },
     {
-      "id": "0cc0ebcb",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "e82da1dd",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI",
       "sourceId": "openai",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "snippet": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "snippet": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "panel": "research",
       "kind": "article"
     },
@@ -23410,13 +23469,13 @@
       "kind": "article"
     },
     {
-      "id": "e82da1dd",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "id": "0cc0ebcb",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "sourceId": "openai",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "snippet": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "snippet": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "panel": "research",
       "kind": "article"
     },
@@ -23616,17 +23675,6 @@
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "snippet": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "80bb45c9",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-11-22T00:00:00.000Z",
-      "snippet": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -24384,18 +24432,6 @@
       "kind": "article"
     },
     {
-      "id": "7551058c",
-      "title": "This Anthropic proxy play is getting traders' attention – here's where they see it going",
-      "url": "https://cnbc.com/2026/11/16/anthropic-proxy-destiny-tech100-fund.html",
-      "source": "CNBC Markets Insider",
-      "sourceId": "cnbc-markets-insider",
-      "publishedAt": "2026-11-16T19:06:11.000Z",
-      "snippet": "There are bullish signs surrounding the Anthropic IPO in the derivatives market.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "77909fde",
       "title": "The open-source movement wants Jensen Huang back",
       "url": "https://technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back",
@@ -24533,20 +24569,6 @@
         "Dan Ernst"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "9913a585",
-      "title": "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "publishedAt": "2026-11-16T14:06:16.000Z",
-      "snippet": "Huang is weighing a return just days after resigning amid a deepening scandal.",
-      "authors": [
-        "Michael Acton, Financial Times"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -27551,17 +27573,6 @@
       "kind": "article"
     },
     {
-      "id": "61a9de27",
-      "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
-      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
-      "source": "Google DeepMind",
-      "sourceId": "deepmind",
-      "publishedAt": "2026-08-06T15:06:15.000Z",
-      "snippet": "",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "cd2b91c1",
       "title": "Introducing Shieldstral.",
       "url": "https://mistral.ai/news/shieldstral",
@@ -27696,17 +27707,6 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-07-22T00:00:00.000Z",
       "snippet": "Ask Claude about the Anthropic Economic Index",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "22464abc",
-      "title": "Anthropic is donating another $20 million to Public First Action",
-      "url": "https://anthropic.com/news/donation-public-first-action",
-      "source": "Anthropic",
-      "sourceId": "anthropic-news",
-      "publishedAt": "2026-07-21T00:00:00.000Z",
-      "snippet": "Anthropic is donating another $20 million to Public First Action",
       "panel": "silicon-valley",
       "kind": "article"
     },
