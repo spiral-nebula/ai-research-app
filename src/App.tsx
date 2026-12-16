@@ -205,8 +205,12 @@ export default function App() {
 
     (async () => {
       try {
-        const res = await fetch(`${import.meta.env.BASE_URL}archive.json`);
-        if (!res.ok) return;
+        const base = import.meta.env.BASE_URL || "/";
+        const res = await fetch(`${base}archive.json`, { cache: "no-store" });
+        if (!res.ok) {
+          console.warn(`archive.json fetch failed: ${res.status}`);
+          return;
+        }
         const data = (await res.json()) as ArchiveFile;
         if (cancelled || !Array.isArray(data.items)) return;
         const archived = data.items;
@@ -221,7 +225,8 @@ export default function App() {
             localStorage.setItem(LAST_REFRESH_KEY, data.generatedAt);
           }
         }
-      } catch {
+      } catch (err) {
+        console.warn("archive.json load error:", err);
         // No committed archive yet — the Refresh button will populate the desk.
       }
     })();
