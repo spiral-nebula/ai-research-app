@@ -31,7 +31,7 @@ jobs:
         run: npm ci
 
       - name: Set base path for GitHub Pages project site
-        run: echo "VITE_BASE_PATH=/${{ github.repository }}/" >> $GITHUB_ENV
+        run: echo "VITE_BASE_PATH=/${{ github.event.repository.name }}/" >> $GITHUB_ENV
 
       - name: Build
         run: npm run build
