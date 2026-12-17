@@ -1,41 +1,400 @@
 {
-  "generatedAt": "2026-12-16T18:27:56.560Z",
+  "generatedAt": "2026-12-17T00:31:25.135Z",
   "items": [
+    {
+      "id": "e28da768",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "snippet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "fa9399b8",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://bbc.co.uk/news/articles/crly5ke0gx7eo?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-17T00:18:13.000Z",
+      "snippet": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "fdb67388",
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "url": "https://investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-17T00:06:26.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "1a0f52b8",
+      "title": "Character.AI gets court approval to sell its business for $25 million",
+      "url": "https://investing.com/news/stock-market-news/characterai-gets-court-approval-to-sell-its-business-for-25-million-5091285",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-16T23:30:07.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "5c71bb9e",
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+      "url": "https://investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-16T23:00:24.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "5ede9215",
+      "title": "What to expect in Andy Burnham’s 10-year plan",
+      "url": "https://theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+      "source": "The Guardian — Politics",
+      "sourceId": "guardian-politics",
+      "publishedAt": "2026-12-16T22:30:56.000Z",
+      "snippet": "The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, AI and ties with Europe Andy Burnham’s 10-year plan is coming, and just before Christmas as promised. The prime minister will set out the blueprint for, not just this parliament, but what Labour will offer in…",
+      "authors": [
+        "Peter Walker"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "7156149b",
+      "title": "Burnham admits he will cut public spending to fund 10-year plan",
+      "url": "https://theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+      "source": "The Guardian — Politics",
+      "sourceId": "guardian-politics",
+      "publishedAt": "2026-12-16T22:30:56.000Z",
+      "snippet": "PM says Plan for Britain will involve ‘reprioritisation’, with measures expected to include social care and AI reform Andy Burnham has admitted he will cut public spending to fund his 10-year plan, but described the policy blueprint that will define his premiership as “a chance to restore people’s belief that…",
+      "authors": [
+        "Jessica Elgot, Peter Walker, Pippa Crerar and Rowena Mason"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "04a92eea",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-16T22:01:11.000Z",
+      "snippet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "authors": [
+        "Lucas Ropek"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "2207082d",
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "url": "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T22:00:23.000Z",
+      "snippet": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b004b693",
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+      "source": "Google Research",
+      "sourceId": "google-research",
+      "publishedAt": "2026-12-16T21:50:44.000Z",
+      "snippet": "Earth AI",
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "2b7b361e",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://bbc.co.uk/news/articles/cr782p8756ggo?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-16T21:15:58.000Z",
+      "snippet": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "1191cb6d",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "snippet": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "dbe8d9fe",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-16T20:45:00.000Z",
+      "snippet": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "authors": [
+        "Will Knight"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "69b8c4c8",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-16T20:40:00.000Z",
+      "snippet": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "e320d8dc",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "snippet": "",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "cb54c59c",
+      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "url": "https://cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T19:46:38.000Z",
+      "snippet": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "0206736a",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T19:15:44.000Z",
+      "snippet": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
     {
       "id": "efbb12f4",
       "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
       "url": "https://bbc.co.uk/news/articles/c3pw4glkp202o?amp%3Bat_campaign=rss&at_medium=RSS",
       "source": "BBC Technology",
       "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-16T18:25:15.000Z",
+      "publishedAt": "2026-12-16T19:05:16.000Z",
       "snippet": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
     {
-      "id": "6048dd07",
-      "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027",
-      "url": "https://seekingalpha.com/news/4683474-amd-broadcom-micron-among-cantors-top-semiconductor-stocks-for-2027?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
-      "source": "Seeking Alpha",
-      "sourceId": "seeking-alpha",
-      "publishedAt": "2026-12-16T18:09:31.000Z",
-      "snippet": "",
-      "authors": [],
+      "id": "4692fb4f",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "source": "Ars Technica",
+      "sourceId": "ars",
+      "publishedAt": "2026-12-16T18:47:34.000Z",
+      "snippet": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "authors": [
+        "Jeremy Hsu"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "a48615b7",
+      "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+      "url": "https://marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "snippet": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
+      "authors": [
+        "Mark Hulbert"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c225b4ca",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "snippet": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version…",
+      "authors": [
+        "Lauren Feiner"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "d825311c",
+      "title": "AG Letitia James launches state probe of Nvidia board, Huang",
+      "url": "https://nydailynews.com/2026/12/16/letitia-james-nvidia-board-jensen-huang?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:16:00.000Z",
+      "snippet": "NEW YORK — New York Attorney General Letitia James has launched a state investigation of the actions of Nvidia’s corporate board as the scandal engulfing CEO Jensen Huang keeps widening. The probe focuses on what the chip-making giant knew about Huang’s affair with Alice Huang (no relation), a Chinese businesswoman…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bfda4b8e",
+      "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+      "url": "https://marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-16T18:15:00.000Z",
+      "snippet": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
+      "authors": [
+        "Victor Reklaitis"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "93b22624",
+      "title": "A $26 Billion Placement Puts Five Chip Names Inside the Claude Developer's Nasdaq Debut",
+      "url": "https://finance.yahoo.com/news/26-billion-placement-puts-five-181400009.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:14:00.000Z",
+      "snippet": "Chip Stocks News Commentary - Anthropic has been in the headlines since its shares began trading on the Nasdaq under the ticker ANT, and its listing is closely tied to the chip industry: immediately after the IPO closed on November 20, Anthropic completed a private placement worth approximately $26.0 billion with a…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b5a2f18f",
+      "title": "UnitedHealth Group Targets $457 Billion in Revenue as Optum Reshuffle and AI Spending Take Shape",
+      "url": "https://marketbeat.com/instant-alerts/event-unitedhealth-group-targets-457-billion-in-revenue-as-optum-reshuffle-and-ai-spending-take-shape-2026-12-16?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:13:24.000Z",
+      "snippet": "UnitedHealth Group (NYSE:UNH) expects revenue of more than $457 billion and adjusted earnings of more than $23.50 per share in 2027, as the company invests in artificial intelligence, reorganizes its Optum businesses and works to restore margins in its care delivery operations. Chief Financial Offi",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "da99c14f",
+      "title": "Macquarie Technology Group (ASX:MAQ), What Is Drawing Fresh Attention Now?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/macquarie-technology-group-asx-maq-181145238.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:11:45.000Z",
+      "snippet": "Why Anthropic’s 15 year lease matters for Macquarie Technology Group Macquarie Technology Group (ASX:MAQ) has secured Anthropic as the sole tenant of its new IC3 SuperWest data centre in Sydney under a 15 year agreement with phased capacity delivery. The arrangement includes a target yield on cost, annual rent…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "12e39c54",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "url": "https://cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "source": "CNBC Markets",
+      "sourceId": "cnbc-markets",
+      "publishedAt": "2026-12-16T18:09:56.000Z",
+      "snippet": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "84a382cb",
+      "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
+      "url": "https://247wallst.com/investing/2026/12/16/qualcomm-could-be-the-sleeper-ai-winner-nobody-saw-coming?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:06:48.000Z",
+      "snippet": "Wall Street treats Qualcomm like a handset maker in decline, yet its data center chips are already shipping to hyperscalers. Why is one of the market's cheapest chip stocks quietly building a second act that few investors are pricing in?",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ee6200d9",
+      "title": "OpenAI targeting spring IPO date: Report",
+      "url": "https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:05:20.000Z",
+      "snippet": "OpenAI is reportedly eyeing a spring initial public offering.",
       "panel": "stock-market",
       "kind": "article"
     },
     {
       "id": "498433ea",
       "title": "3 Unstoppable AI Stocks to Buy Hand Over Fist in December",
-      "url": "https://nasdaq.com/articles/3-unstoppable-ai-stocks-buy-hand-over-fist-december",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
+      "url": "https://fool.com/investing/2026/12/16/3-unstoppable-ai-stocks-to-buy-hand-over-fist-in-december?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
       "publishedAt": "2026-12-16T18:05:01.000Z",
-      "snippet": "Key PointsTSMC builds most of the world's chips, yet its stock trades at a bargain price relative to its growth.",
-      "authors": [
-        "The Motley Fool"
-      ],
+      "snippet": "These infrastructure suppliers are essential to the AI build-out, and all three trade at modest valuations relative to analysts' growth expectations.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c420e3e3",
+      "title": "Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-stocks-rise-trump-180131234.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:01:31.000Z",
+      "snippet": "Trump's Latest China Move Puts AMD Stock Back in the Spotlight",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "47d4d9f9",
+      "title": "The One Number Applied Digital Stock Investors Should Watch",
+      "url": "https://trefis.com/stock/apld/articles/635265/the-one-number-applied-digital-stock-investors-should-watch/2026-12-16?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:00:10.000Z",
+      "snippet": "Applied Digital rents data centers to artificial intelligence companies on leases that run at least 15 years, and that rent is the one number to watch if you're weighing the stock. Yet the shares have lost about 63% since December 12, 2025, the company still loses money, and you may know it mainly as a host for…",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -54,6 +413,39 @@
       "kind": "article"
     },
     {
+      "id": "edefd999",
+      "title": "Will the Market Bottom by Christmas—or Is Another Wave of Selling Ahead?",
+      "url": "https://marketbeat.com/articles/market-bottom-by-christmas-the-fed-oracle-and-cybersecurity-stocks-hold-the-clues?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "snippet": "Marc Chaikin sees a market bottom taking shape before Christmas, citing a 2018-style Fed setup, nosebleed Costco and Walmart multiples and cybersecurity demand.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "fe201655",
+      "title": "GE Vernova, Bloom Energy Jump As AI Infrastructure Stocks Power Up",
+      "url": "https://finance.yahoo.com/m/1fc33e5f-3a16-3ed3-9836-4ca6d6de7902/ge-vernova%2C-bloom-energy-jump.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-16T17:55:04.000Z",
+      "snippet": "Amid a broader artificial intelligence bounce, AI infrastructure stocks powered up Wednesday, led by GE Vernova and Bloom Energy.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "1e1863ba",
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "url": "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-16T17:52:01.000Z",
+      "snippet": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
       "id": "31b16a1f",
       "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
       "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
@@ -68,15 +460,15 @@
       "kind": "article"
     },
     {
-      "id": "f2733b92",
-      "title": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
-      "url": "https://nasdaq.com/articles/stock-market-midday-dec-16-markets-muted-micron-gains-6",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-16T17:38:29.000Z",
-      "snippet": "As of 11:37 AM ET, the S&amp;P 500 (SNPINDEX:^GSPC) is up 0.15% to 6,903, the Nasdaq Composite (NASDAQINDEX:^IXIC) is up 0.02% to 23,110 as semiconductor stocks attempt a recovery, and the Dow Jones Industrial Average (DJINDICES:^DJI) is down 0.03% to 47,700 while struggling to s",
+      "id": "18a1cd3b",
+      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+      "url": "https://marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-16T17:16:00.000Z",
+      "snippet": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
       "authors": [
-        "The Motley Fool"
+        "William Gavin"
       ],
       "panel": "stock-market",
       "kind": "article"
@@ -90,6 +482,20 @@
       "publishedAt": "2026-12-16T16:39:42.000Z",
       "snippet": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
       "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "14f16af5",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-16T16:33:19.000Z",
+      "snippet": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux,…",
+      "authors": [
+        "Hayden Field"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -118,17 +524,17 @@
       "kind": "article"
     },
     {
-      "id": "0f6b68f7",
-      "title": "The Trading Post, December 16, 2026",
-      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-16T15:44:17.000Z",
-      "snippet": "Fannie Mae & Freddie Mac, NVIDIA, and more",
+      "id": "5b7d3125",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-16T15:45:27.000Z",
+      "snippet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who…",
       "authors": [
-        "Michael Burry"
+        "Jess Weatherbed"
       ],
-      "panel": "stock-market",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -154,17 +560,6 @@
       "publishedAt": "2026-12-16T14:58:27.000Z",
       "snippet": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "0206736a",
-      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-16T14:37:13.000Z",
-      "snippet": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -286,6 +681,17 @@
       "kind": "article"
     },
     {
+      "id": "97ab5cce",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "sourceId": "huggingface-blog",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "snippet": "",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "af1eefe2",
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
@@ -334,7 +740,7 @@
       "source": "Wired",
       "sourceId": "wired",
       "publishedAt": "2026-12-16T11:45:00.000Z",
-      "snippet": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+      "snippet": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
       "authors": [
         "Paresh Dave"
       ],
@@ -18101,7 +18507,7 @@
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "publishedAt": "2026-12-16T03:42:00.000Z",
-      "snippet": "Muse app will be available only on iOS in India at launch",
+      "snippet": "The Muse app will be available only on iOS in India at launch.",
       "authors": [
         "Jagmeet Singh"
       ],
@@ -18156,6 +18562,17 @@
       "kind": "article"
     },
     {
+      "id": "f03ca317",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "sourceId": "huggingface-blog",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "snippet": "",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "06580601",
       "title": "Advancing the Model Hardware Standard with Arm",
       "url": "https://anthropic.com/news/model-hardware-standard-arm",
@@ -18202,17 +18619,6 @@
       "authors": [
         "Lucas Ropek"
       ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2207082d",
-      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
-      "url": "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-15T23:16:22.000Z",
-      "snippet": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -18288,7 +18694,7 @@
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
       "source": "Google Research",
       "sourceId": "google-research",
-      "publishedAt": "2026-12-15T20:59:02.000Z",
+      "publishedAt": "2026-12-15T20:59:00.000Z",
       "snippet": "Algorithms & Theory",
       "panel": "research",
       "kind": "article"
@@ -19232,20 +19638,6 @@
       "kind": "article"
     },
     {
-      "id": "168e4c32",
-      "title": "Trading Post December 14, 2026 + All Map & Master Ranking",
-      "url": "https://michaeljburry.substack.com/p/trading-post-december-14-2026-all",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-14T16:37:40.000Z",
-      "snippet": "Hong Kong Stocks,",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "ffdac442",
       "title": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
       "url": "https://marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
@@ -19263,12 +19655,12 @@
       "id": "6e57d56d",
       "title": "UK must build more data centres to support AI, says ex-PM Blair",
       "url": "https://bbc.co.uk/news/articles/cjkgk7zqvweqo?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
+      "source": "BBC Politics",
+      "sourceId": "bbc-politics",
       "publishedAt": "2026-12-14T15:57:56.000Z",
       "snippet": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
       "authors": [],
-      "panel": "silicon-valley",
+      "panel": "politics",
       "kind": "article"
     },
     {
@@ -19467,20 +19859,6 @@
       "kind": "article"
     },
     {
-      "id": "8eecf4f1",
-      "title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
-      "url": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-14T04:45:14.000Z",
-      "snippet": "Year-end 2026 - Who Wants to Show They Own Hong Kong Stocks? JD.com, JD Logistics, Meituan, Xiaomi, and more",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "52fe1559",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
@@ -19578,20 +19956,6 @@
         "Anthony Ha"
       ],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "2fd392c3",
-      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-      "url": "https://marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "snippet": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
-      "authors": [
-        "Britney Nguyen"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -19701,17 +20065,6 @@
         "Lily Hay Newman, Matt Burgess"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "e2829b91",
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "url": "https://cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-12T12:06:27.000Z",
-      "snippet": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -20020,28 +20373,6 @@
       "authors": [
         "Ivan Mehta"
       ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "18043110",
-      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-      "url": "https://cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-11T06:02:14.000Z",
-      "snippet": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "0c5367be",
-      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-      "url": "https://cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-11T06:00:01.000Z",
-      "snippet": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20486,20 +20817,6 @@
       "kind": "article"
     },
     {
-      "id": "1ae003b6",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "authors": [
-        "Jagmeet Singh"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "d17143bb",
       "title": "Additional privacy information for Australian users",
       "url": "https://openai.com/policies/au-privacy-information",
@@ -20558,34 +20875,6 @@
         "Adam Zewe | MIT News"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "015f434b",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-10T02:00:00.000Z",
-      "snippet": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "authors": [
-        "Ivan Mehta"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "86f6ed04",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-10T00:38:14.000Z",
-      "snippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "authors": [
-        "Julie Bort"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -20683,34 +20972,6 @@
       "kind": "article"
     },
     {
-      "id": "6aa18fcf",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-09T22:26:39.000Z",
-      "snippet": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "authors": [
-        "Lucas Ropek"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "67af03d9",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-09T22:19:32.000Z",
-      "snippet": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "authors": [
-        "Julie Bort"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "cbb4212a",
       "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
       "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
@@ -20725,20 +20986,6 @@
       "kind": "article"
     },
     {
-      "id": "437274d6",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-09T21:48:56.000Z",
-      "snippet": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "authors": [
-        "Russell Brandom"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "4b04366d",
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
       "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
@@ -20750,20 +20997,6 @@
         "Ashley Belanger"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "8cf1c766",
-      "title": "Trading Post December 9, 2026",
-      "url": "https://michaeljburry.substack.com/p/trading-post-december-9-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-09T21:04:18.000Z",
-      "snippet": "A Single New Buy and Adobe - Check the December Thought Pad for My Live Commentary on Earnings and the Call",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -21187,20 +21420,6 @@
       "kind": "article"
     },
     {
-      "id": "1dcf6773",
-      "title": "Trading Post December 8, 2026",
-      "url": "https://michaeljburry.substack.com/p/trading-post-december-8-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-08T18:27:58.000Z",
-      "snippet": "Putting Money Where My Mouth Is, Two New Shorts, Two New Longs",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "aef660da",
       "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
       "url": "https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
@@ -21268,17 +21487,6 @@
       "kind": "article"
     },
     {
-      "id": "5e99b5e6",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-      "source": "Google AI",
-      "sourceId": "google-ai",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "snippet": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "15a85a03",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
@@ -21286,6 +21494,17 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "snippet": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "5e99b5e6",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "source": "Google AI",
+      "sourceId": "google-ai",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "snippet": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21371,20 +21590,6 @@
       "kind": "article"
     },
     {
-      "id": "e8dde683",
-      "title": "The Verge’s 2026 in review",
-      "url": "https://theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-08T13:35:49.000Z",
-      "snippet": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from…",
-      "authors": [
-        "Kara Verlaney"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "b3649168",
       "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
       "url": "https://nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
@@ -21396,20 +21601,6 @@
         "Sarah Henderson"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "ef9cb45c",
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "url": "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-08T11:35:34.000Z",
-      "snippet": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or…",
-      "authors": [
-        "Robert Hart"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -21530,34 +21721,6 @@
       "kind": "article"
     },
     {
-      "id": "54883f54",
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "url": "https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-07T18:26:12.000Z",
-      "snippet": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and…",
-      "authors": [
-        "Emma Roth"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "c9a6b624",
-      "title": "2026 Year-End Cassandra Unchained Stock Universe & Review with Updated Master Rankings & All Map",
-      "url": "https://michaeljburry.substack.com/p/2026-year-end-cassandra-unchained",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-07T18:17:59.000Z",
-      "snippet": "Plus, The Price of Growth, and, by Request, Added Nike (NKE), Tencent (700 HK), Sallie Mae (SLM), Updated others",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "f0640a2a",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
@@ -21608,20 +21771,6 @@
         "Adam Zewe | MIT News"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "4f111ae8",
-      "title": "Welcome to the age of AI paranoia",
-      "url": "https://theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-07T12:30:00.000Z",
-      "snippet": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are…",
-      "authors": [
-        "Charles Pulliam-Moore"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -21771,20 +21920,6 @@
       "kind": "article"
     },
     {
-      "id": "c475f4c4",
-      "title": "Build-A-Bear Part III: After the Fall, My Analysis",
-      "url": "https://michaeljburry.substack.com/p/build-a-bear-part-iii-after-the-fall",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-04T11:11:12.000Z",
-      "snippet": "Not taking an L Just Yet",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "9bbd2895",
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
       "url": "https://wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
@@ -21927,20 +22062,6 @@
         "Cara Giaimo | MIT Laboratory for Information and Decision Systems"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "bf5b0178",
-      "title": "CU Universe Valuation Master Ranking with Complete All Map Update, December 3, 2026",
-      "url": "https://michaeljburry.substack.com/p/cu-universe-valuation-master-ranking",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-03T20:58:08.000Z",
-      "snippet": "Where Stocks Discusssed on CU during its First Year Rank Against Each Other Today",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -22848,20 +22969,6 @@
       "kind": "article"
     },
     {
-      "id": "172334f4",
-      "title": "Big, Safe Stocks? Ranking the Stock Market’s Generals",
-      "url": "https://michaeljburry.substack.com/p/big-safe-stocks-ranking-the-stock",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-30T18:40:29.000Z",
-      "snippet": "Foundations: A Forensic Ranking & Examination of the U.S. Market’s Most Respected Stocks",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "3e817754",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
@@ -23256,20 +23363,6 @@
       "kind": "article"
     },
     {
-      "id": "49943e20",
-      "title": "Portpourri November 25, 2026",
-      "url": "https://michaeljburry.substack.com/p/portpourri-november-25-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-25T07:28:27.000Z",
-      "snippet": "Welcome to the Second Edition of Portpourri, CU's Portfolio Review Feature",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "4a03e244",
       "title": "Migrating our Messages API to Rust",
       "url": "https://anthropic.com/research/migrating-api-to-rust",
@@ -23358,20 +23451,6 @@
       "kind": "article"
     },
     {
-      "id": "0022f43c",
-      "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-      "url": "https://wired.com/story/ai-agents-can-get-honeypotted-too-aw",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "snippet": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-      "authors": [
-        "Will Knight"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "0ae5a6cf",
       "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
       "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back",
@@ -23383,20 +23462,6 @@
         "Michael Acton, Financial Times"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "718fb295",
-      "title": "Short Thoughts & Trading Post November 24, 2026",
-      "url": "https://michaeljburry.substack.com/p/short-thoughts-and-trading-post-november",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-24T14:44:38.000Z",
-      "snippet": "Jonathan Krinsky is my favorite technical analyst in part because he really likes history.",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -23785,20 +23850,6 @@
       "kind": "article"
     },
     {
-      "id": "4e83aa80",
-      "title": "Trading Post November 20, 2026 - Turn! Turn! Turn! -- Now a Free Post!",
-      "url": "https://michaeljburry.substack.com/p/trading-post-november-20-2026-turn",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-20T16:35:12.000Z",
-      "snippet": "A Time to Cast Away Stones, A Time to Gather Stones Together",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "c2f05930",
       "title": "Cathie Wood’s Ark Invest was a big buyer of Anthropic as she tells CNBC she’s ‘quite optimistic’",
       "url": "https://cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html",
@@ -23943,34 +23994,6 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "snippet": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "66e42f36",
-      "title": "Trading Post November 19, 2026",
-      "url": "https://michaeljburry.substack.com/p/trading-post-november-19-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-19T17:39:23.000Z",
-      "snippet": "Quickly, let’s run through these.Consider subscribing to Cassandra Unchained for Trading Posts like this one as well as Feature articles including the Heretic’s Guide to AI, History Rhymes, Foundations articles, Short Thoughts and the best chat discussions around.",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "31636dd5",
-      "title": "Eight Thoughts On Anthropic’s IPO (And What Comes Next)",
-      "url": "https://bigtechnology.com/p/eight-thoughts-on-anthropics-ipo",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-11-19T16:48:08.000Z",
-      "snippet": "The most successful IPO all time. Now comes the hard part.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -24418,20 +24441,6 @@
       "kind": "article"
     },
     {
-      "id": "0ffbe82c",
-      "title": "US moves to cut China’s remote access to AI chips",
-      "url": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "publishedAt": "2026-11-16T19:10:09.000Z",
-      "snippet": "Trump bets China won’t mind US blocking remote access to AI chips.",
-      "authors": [
-        "Ashley Belanger"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "77909fde",
       "title": "The open-source movement wants Jensen Huang back",
       "url": "https://technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back",
@@ -24443,20 +24452,6 @@
         "James O'Donnell"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "be3646cd",
-      "title": "Trading Post November 16, 2026",
-      "url": "https://michaeljburry.substack.com/p/trading-post-november-16-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-16T17:54:10.000Z",
-      "snippet": "Adobe (ADBE), Oracle (ORCL), Caterpillar (CAT), lululemon (LULU), Alphabet (GOOG, GOOGL) and more.",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -24630,20 +24625,6 @@
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "snippet": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "a6ea720f",
-      "title": "How NVIDIA’s Changed Asian Revenue Reporting “Disappeared” Singapore - and What Else?",
-      "url": "https://michaeljburry.substack.com/p/how-nvidias-changed-asian-revenue",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-15T17:28:46.000Z",
-      "snippet": "Short Thoughts November 15, 2026 A Farewell to Arms",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -25811,17 +25792,6 @@
       "kind": "article"
     },
     {
-      "id": "abd238fc",
-      "title": "Granite Switch 4.1.1 — Update models like you update software",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-      "source": "Hugging Face",
-      "sourceId": "huggingface-blog",
-      "publishedAt": "2026-10-29T13:37:07.000Z",
-      "snippet": "",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "7b52e3c8",
       "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
       "url": "https://mistral.ai/news/mistral-large-4-oss",
@@ -25844,17 +25814,6 @@
         "Madhulika Srikumar, Claire Leibowicz"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "e4158cfe",
-      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-      "url": "https://huggingface.co/blog/announcing-project-protostar",
-      "source": "Hugging Face",
-      "sourceId": "huggingface-blog",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "snippet": "",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -26151,20 +26110,6 @@
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "snippet": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "86bfa8a6",
-      "title": "Sundar Pichai: Google’s Frontier Imperative, Compute Scarcity Dilemmas, Future AI Products and Businesses",
-      "url": "https://bigtechnology.com/p/sundar-pichai-googles-frontier-imperative",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-10-20T17:47:40.000Z",
-      "snippet": "Google’s CEO on sacrificing cloud revenue for AI research, the future of personal agents, and why he remains confident in the compute buildout.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -26651,20 +26596,6 @@
       "kind": "article"
     },
     {
-      "id": "75398f50",
-      "title": "The Key Anthropic Numbers You Need To Know Ahead Of Its IPO",
-      "url": "https://bigtechnology.com/p/the-key-anthropic-numbers-you-need",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-10-05T21:55:07.000Z",
-      "snippet": "We now know the size of Anthropic’s business. But how about the trajectory of its products? We dig in.",
-      "authors": [
-        "Marty Swant"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "9152e707",
       "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
       "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
@@ -26673,20 +26604,6 @@
       "publishedAt": "2026-10-05T21:08:00.000Z",
       "snippet": "Generative AI",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "b8883fae",
-      "title": "Anthropic’s IPO and Our Collective Leap Of Faith",
-      "url": "https://bigtechnology.com/p/anthropics-ipo-and-our-collective",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-10-02T18:10:13.000Z",
-      "snippet": "The markets rest on the AI story fulfilling its potential. This week, we saw how tenuous that could be.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -27155,17 +27072,6 @@
       "kind": "article"
     },
     {
-      "id": "a3ffe83e",
-      "title": "DevFest is back",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026",
-      "source": "Google AI",
-      "sourceId": "google-ai",
-      "publishedAt": "2026-09-14T16:00:00.000Z",
-      "snippet": "DevFest 2026 is back and here’s how you can connect with one of the more than 800 global events to build, secure, and scale in the agentic AI era.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "0678d35d",
       "title": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
       "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients",
@@ -27518,17 +27424,6 @@
       "kind": "article"
     },
     {
-      "id": "f5511c8d",
-      "title": "Putting sign language AI into users’ hands",
-      "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
-      "source": "Google DeepMind",
-      "sourceId": "deepmind",
-      "publishedAt": "2026-08-12T14:01:59.000Z",
-      "snippet": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "674a55c5",
       "title": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
       "url": "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality",
@@ -27606,20 +27501,6 @@
       "publishedAt": "2026-08-04T00:00:00.000Z",
       "snippet": "Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "c6ae2e35",
-      "title": "When Artificial Intelligence Is Too Valuable To Sell",
-      "url": "https://bigtechnology.com/p/when-artificial-intelligence-is-too",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-07-31T19:30:17.000Z",
-      "snippet": "Just because the AI labs have sold models on a meter until now doesn't mean they'll always do so.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -27752,17 +27633,6 @@
       "publishedAt": "2026-07-08T12:00:59.000Z",
       "snippet": "Introducing Robostral Navigate: 8B model achieving 76.6% on R2R-CE with just a single RGB camera. No depth sensors, LiDAR, or multiple cameras needed.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "581e47df",
-      "title": "The power of collaboration: How we can reduce traffic congestion",
-      "url": "https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion",
-      "source": "Google Research",
-      "sourceId": "google-research",
-      "publishedAt": "2026-07-07T16:42:08.000Z",
-      "snippet": "Algorithms & Theory",
-      "panel": "research",
       "kind": "article"
     },
     {
