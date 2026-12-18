@@ -1,13 +1,27 @@
 {
-  "generatedAt": "2026-12-18T06:33:09.197Z",
+  "generatedAt": "2026-12-18T12:32:04.996Z",
   "items": [
     {
-      "id": "b6258e58",
-      "title": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
-      "url": "https://investing.com/news/stock-market-news/huawei-targets-doubling-ai-chip-shipments-in-2027-reuters-reports-5094293",
+      "id": "1bc3f855",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "snippet": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "authors": [
+        "Miles Klee"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "279a51ee",
+      "title": "Tech stocks dip as Micron outlook underwhelms, denting AI trade enthusiasm",
+      "url": "https://investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-18T06:02:24.000Z",
+      "publishedAt": "2026-12-18T11:40:21.000Z",
       "snippet": "",
       "authors": [
         "Investing.com"
@@ -16,16 +30,175 @@
       "kind": "article"
     },
     {
-      "id": "68ed143a",
-      "title": "Exclusive-Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-      "url": "https://investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
+      "id": "524e4bd7",
+      "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+      "url": "https://marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-18T11:40:00.000Z",
+      "snippet": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
+      "authors": [
+        "Nora Redmond"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e16aa050",
+      "title": "From AI euphoria to anxiety: Nvidia’s turbulent 2026 in five charts",
+      "url": "https://investing.com/news/stock-market-news/from-ai-euphoria-to-anxiety-nvidias-turbulent-2026-in-five-charts-5094837",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-18T05:42:19.000Z",
+      "publishedAt": "2026-12-18T11:36:37.000Z",
       "snippet": "",
       "authors": [
         "Reuters"
       ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "559b1939",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://wired.com/story/the-20-most-wired-books-of-all-time",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "snippet": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "authors": [
+        "WIRED Staff"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "aa4b0922",
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "url": "https://wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-18T10:30:00.000Z",
+      "snippet": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "authors": [
+        "Tess Owen, Maddy Varner"
+      ],
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "728592ab",
+      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+      "url": "https://marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-18T09:07:00.000Z",
+      "snippet": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+      "authors": [
+        "Christine Ji"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "915d3d59",
+      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+      "url": "https://theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+      "source": "The Guardian — Politics",
+      "sourceId": "guardian-politics",
+      "publishedAt": "2026-12-18T09:00:02.000Z",
+      "snippet": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in…",
+      "authors": [
+        "Kaamil Ahmed"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "5b4f5e90",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://bbc.co.uk/news/articles/cq8e00j065nro?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-18T07:06:04.000Z",
+      "snippet": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "authors": [],
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "c7a11c19",
+      "title": "Anthropic or SpaceX: If You'd Invested $10,000 at Each IPO, Here's How Much You'd Have Today",
+      "url": "https://fool.com/investing/2026/12/18/anthropic-or-spacex-if-you-d-invested-10000-at-each-ipo-heres-how-much-you-d-have-today?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T06:20:02.000Z",
+      "snippet": "Anthropic's stock has thrived after its IPO.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "639d60f8",
+      "title": "Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up",
+      "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-amazon-stock-break-out-ai-growth-new-york-city-delivery-bill/cNddXn5RaP0?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T06:14:25.000Z",
+      "snippet": "Jim Cramer sees an impending breakout for Amazon on AI and cloud growth.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d700eba8",
+      "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+      "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T05:54:50.000Z",
+      "snippet": "The PHLX Semiconductor Index (SOX) is up 21% from its recent low.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "baa15fc9",
+      "title": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-sp500-target-7500-santa-rally-nvda-crwv-bears-profit-ai-rout-s3-founder/cNddfpdRaPg?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T05:40:48.000Z",
+      "snippet": "S3 Partners founder Bob Sloan believes short covering could fuel further rallies as bearish investors buy back shares to lock in profits.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "05a61e17",
+      "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?",
+      "url": "https://fool.com/investing/2026/12/18/is-nvidia-stock-worth-selling-for-a-tax-loss-before-the-year-ends?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T05:24:01.000Z",
+      "snippet": "Claiming the loss means going a month without a stock that jumped 31% in one day in November.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d40b9ee9",
+      "title": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/claude-hr-ai-could-game-051413865.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T05:14:13.000Z",
+      "snippet": "Paychex recently made its WISE workforce intelligence engine available as a connector for Claude, allowing clients to query HCM data in natural language, generate reports and communications, and automate recurring HR and payroll workflows while keeping existing role based permissions in place. The move signals…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "42070871",
+      "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-050757517.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T05:07:57.000Z",
+      "snippet": "Deepwater Asset Management’s Gene Munster has turned more optimistic on Alphabet Inc. (NASDAQ:GOOG) after Google moved to tighten access to its Workspace services for third-party AI agents. Gene Munster Reassesses Google’s AI Agent Strategy On Thursday, Munster said he was moving from a cautious to a “cautiously…",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -38,6 +211,17 @@
       "publishedAt": "2026-12-18T05:01:01.000Z",
       "snippet": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
       "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "6e8daa34",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "sourceId": "huggingface-blog",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "snippet": "",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -18197,15 +18381,91 @@
       "kind": "paper"
     },
     {
-      "id": "5b4f5e90",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "url": "https://bbc.co.uk/news/articles/cq8e00j065nro?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-18T03:17:44.000Z",
-      "snippet": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "authors": [],
-      "panel": "research",
+      "id": "4aa80698",
+      "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
+      "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-ai-downward-spiral-risks-recession-nvidia-chip-demand-defies-dot-com-fears/cNddaWbRaPJ?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:51:13.000Z",
+      "snippet": "He cautioned against abandoning AI too soon, highlighting how Google and Amazon shares averaged 146 times their August 2004 prices at their respective 2026 peaks.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bde3dd84",
+      "title": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
+      "url": "https://finance.yahoo.com/markets/options/articles/nvidia-options-went-wild-during-043546698.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:35:46.000Z",
+      "snippet": "Nvidia Corp. (NASDAQ:NVDA) options volume reportedly jumped during Commerce Secretary Howard Lutnick‘s Senate testimony on Thursday, well above the subdued session when CEO Jensen Huang testified. A Tale of Two Hearings About 3.5 million Nvidia options traded during Lutnick’s testimony, compared with about 2 million…",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "e28856b5",
+      "title": "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
+      "url": "https://thestreet.com/investing/stocks/elon-musk-denies-plans-for-broadcom-chip-changes-spacex-story?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:33:00.000Z",
+      "snippet": "Elon Musk’s brief response has added another layer to an already complicated technology story.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "7ef974db",
+      "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-benchmarks-mostly-rise-ai-042327101.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:23:27.000Z",
+      "snippet": "TOKYO (AP) — Asian shares were mostly higher Friday following a sharp rally on Wall Street as prices for stock in Nvidia and other companies tied to the artificial intelligence boom surged.Japan's benchmark Nikkei 225 jumped 1.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "31f345eb",
+      "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-puts-finishing-touches-on-chip-rental-plan/cNdd9nxRaPI?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:22:54.000Z",
+      "snippet": "Nvidia has reportedly proposed taking roughly the first $5 per hour and the overseas cloud providers would keep revenue above that level, Bloomberg reported.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "aca4acf8",
+      "title": "Morgan Stanley rethinks Nvidia stock after key filing",
+      "url": "https://thestreet.com/investing/stocks/morgan-stanley-rethinks-nvidia-stock-after-key-filing?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:17:00.000Z",
+      "snippet": "Here is what Morgan Stanley says could happen to Nvidia shares next.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "839cb09b",
+      "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:05:05.000Z",
+      "snippet": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e1ffebc2",
+      "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
+      "url": "https://finance.yahoo.com/technology/ai/articles/foxconn-cooperating-probe-report-nvidia-040237510.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-18T04:02:37.000Z",
+      "snippet": "Taiwanese tech giant Foxconn has said it is cooperating with an investigation following a media report its employees stole advanced Nvidia chips and diverted them to China.In response to the media report, Foxconn said it \"reported the case to the police immediately upon discovering the anomaly\" and \"has cooperated…",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -18223,8 +18483,8 @@
       "kind": "article"
     },
     {
-      "id": "480ddca6",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "id": "e3a9b643",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
@@ -18248,29 +18508,6 @@
         "Jagmeet Singh"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "bf0082f5",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "url": "https://bbc.co.uk/news/articles/cm879zv1v791o?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-18T00:32:48.000Z",
-      "snippet": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "authors": [],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "fa9e8559",
-      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
-      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T00:27:30.000Z",
-      "snippet": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -18418,17 +18655,6 @@
       "publishedAt": "2026-12-17T23:07:28.000Z",
       "snippet": "Today, Dec. 17, 2026, Apple edged higher as the broader tech rally pulled investors toward chip and AI names, with memory giant Micron's deal in view.",
       "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "7b42c9d0",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face",
-      "sourceId": "huggingface-blog",
-      "publishedAt": "2026-12-17T22:51:03.000Z",
-      "snippet": "",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -18830,17 +19056,6 @@
       "kind": "article"
     },
     {
-      "id": "b78e7dab",
-      "title": "CoreWeave Stocks Soar 11% as AI Cloud Names Lead Thursday's Rebound",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-soar-11-ai-175432467.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-17T17:54:32.000Z",
-      "snippet": "The AI cloud provider leads the rebound days after closing a $4.3 billion investment-grade loan that cuts its funding costs.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "117193ac",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -18931,7 +19146,7 @@
     },
     {
       "id": "0b29d7ee",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
@@ -19214,28 +19429,6 @@
       "kind": "article"
     },
     {
-      "id": "ce313193",
-      "title": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-buy-17-bln-054520701.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-17T05:45:20.000Z",
-      "snippet": "Investing.com-- Anthropic is in talks with lenders to raise $17 billion to buy advanced artificial intelligence chips from Nvidia, Bloomberg reported on Wednesday, citing people familiar with the matter.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "a6ebc064",
-      "title": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
-      "url": "https://fool.com/investing/2026/12/17/the-big-short-s-michael-burry-just-went-long-nvidia-should-you-buy-the-ai-stock-now?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-17T05:20:02.000Z",
-      "snippet": "After cheering Nvidia's sell-off, Burry is now betting on its recovery.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "bb6b1c4b",
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
@@ -19247,50 +19440,6 @@
         "Kate Park"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "bb84710d",
-      "title": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
-      "url": "https://fool.com/investing/2026/12/16/nvidia-stock-has-dropped-48-is-it-time-to-buy?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-17T04:50:02.000Z",
-      "snippet": "The world's leading AI chipmaker is now relatively cheap.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0c982fff",
-      "title": "SanDisk (SNDK) Is Turning Heads Again. Here’s Why",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-turning-heads-again-044106420.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-17T04:41:06.000Z",
-      "snippet": "SanDisk Corp. (NASDAQ:SNDK) is one of the 10 Stocks Racking Up Double-Digit Gains. SanDisk bounced back by 11.87 percent on Wednesday to finish at $92.01 apiece, mirroring a broader market rally over potential improvements in the US-China semiconductor trade relations. This followed a report from China’s state-owned…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "68854f69",
-      "title": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-chinas-ai-chips-2-043004294.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-17T04:30:04.000Z",
-      "snippet": "Quick Read Counterpoint Research says China’s AI chips are about two years behind Nvidia, but its AI models trail U.S. rivals by only two to four months. Polymarket traders give Nvidia a 17% chance of resuming AI chip shipments to...",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "65a86950",
-      "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-china-chip-sales-bessent-export-approvals/cNdc25URach?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-17T04:08:31.000Z",
-      "snippet": "Nvidia reportedly stopped sales of U.S.-approved chips to China as scrutiny mounts.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -19519,18 +19668,6 @@
       "publishedAt": "2026-12-16T21:50:44.000Z",
       "snippet": "Earth AI",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "2b7b361e",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "url": "https://bbc.co.uk/news/articles/cr782p8756ggo?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-16T21:15:58.000Z",
-      "snippet": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "authors": [],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -20436,20 +20573,6 @@
       "kind": "article"
     },
     {
-      "id": "d7e65f10",
-      "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-      "url": "https://marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-15T15:28:00.000Z",
-      "snippet": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
-      "authors": [
-        "Britney Nguyen"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "97958d08",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
@@ -20738,17 +20861,6 @@
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "snippet": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "16d48e83",
-      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "url": "https://cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-14T22:27:41.000Z",
-      "snippet": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -23572,20 +23684,6 @@
       "kind": "article"
     },
     {
-      "id": "587ef2b5",
-      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-      "url": "https://wired.com/story/blade-runner-2099-behind-the-scenes",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-01T11:00:00.000Z",
-      "snippet": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-      "authors": [
-        "Angela Watercutter"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "15d4e834",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "url": "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
@@ -23807,20 +23905,6 @@
       "kind": "article"
     },
     {
-      "id": "654ff1df",
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "url": "https://wired.com/story/anthropic-lattice-post-quantum-encryption-research",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-11-30T18:02:03.000Z",
-      "snippet": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-      "authors": [
-        "Andy Greenberg, Lily Hay Newman"
-      ],
-      "panel": "research",
-      "kind": "article"
-    },
-    {
       "id": "54f64bb8",
       "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
       "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
@@ -23967,20 +24051,6 @@
       "sourceId": "openai",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "snippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "cbb3bafc",
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "snippet": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-      "authors": [
-        "Andy Greenberg"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
