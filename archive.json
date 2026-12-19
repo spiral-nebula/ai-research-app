@@ -1,6 +1,195 @@
 {
-  "generatedAt": "2026-12-18T18:29:52.198Z",
+  "generatedAt": "2026-12-19T00:29:35.798Z",
   "items": [
+    {
+      "id": "bf272a50",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-18T23:32:00.000Z",
+      "snippet": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+      "authors": [
+        "Quentin Fottrell"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "ddbd2df4",
+      "title": "Nvidia board consulted US national security officials before Huang’s return",
+      "url": "https://investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-18T23:30:37.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "b5b12c61",
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "url": "https://marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-18T23:12:00.000Z",
+      "snippet": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+      "authors": [
+        "Claudia Assis"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "254213d8",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-18T22:13:40.000Z",
+      "snippet": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "6d00f5aa",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "source": "Google Research",
+      "sourceId": "google-research",
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "snippet": "Machine Intelligence",
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "07ffdbc2",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "url": "https://marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-18T22:01:00.000Z",
+      "snippet": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "authors": [
+        "Christine Ji"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "062a1c4b",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "source": "Ars Technica",
+      "sourceId": "ars",
+      "publishedAt": "2026-12-18T21:59:31.000Z",
+      "snippet": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "authors": [
+        "Cyrus Farivar"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "c21da41e",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "url": "https://marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-18T21:47:00.000Z",
+      "snippet": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+      "authors": [
+        "Britney Nguyen"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "0f1795f6",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "url": "https://cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-18T21:38:05.000Z",
+      "snippet": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "ae7fb124",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "url": "https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-18T21:26:06.000Z",
+      "snippet": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "1654ad15",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation",
+      "source": "Ars Technica — Security",
+      "sourceId": "ars-security",
+      "publishedAt": "2026-12-18T20:48:59.000Z",
+      "snippet": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "authors": [
+        "Nick Indge"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "7a543928",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "snippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b7a3b30c",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "url": "https://cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-18T19:58:58.000Z",
+      "snippet": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "7dd854de",
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "source": "Google Research",
+      "sourceId": "google-research",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "snippet": "Algorithms & Theory",
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "321777e0",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "url": "https://cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-18T19:20:57.000Z",
+      "snippet": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
     {
       "id": "9a914106",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -13,20 +202,6 @@
         "Jeremy Hsu"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "85b87432",
-      "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-      "url": "https://investing.com/news/stock-market-news/microsoft-speeds-up-postquantum-encryption-overhaul-after-nsa-warning-on-ai-threats-5095413",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-18T17:12:30.000Z",
-      "snippet": "",
-      "authors": [
-        "Reuters"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -44,20 +219,6 @@
       "kind": "article"
     },
     {
-      "id": "bf272a50",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-18T16:56:00.000Z",
-      "snippet": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-      "authors": [
-        "Quentin Fottrell"
-      ],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
       "id": "e71105a9",
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
@@ -66,17 +227,6 @@
       "publishedAt": "2026-12-18T16:53:57.000Z",
       "snippet": "Health & Bioscience",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "321777e0",
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "url": "https://cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-18T16:35:38.000Z",
-      "snippet": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -91,6 +241,17 @@
         "Ryan Whitwam"
       ],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "6a99bff0",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI",
+      "sourceId": "google-ai",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "snippet": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "panel": "research",
       "kind": "article"
     },
     {
@@ -119,6 +280,20 @@
         "Lauren Goode"
       ],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "3daf42f4",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "source": "MIT News",
+      "sourceId": "mit-news",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "snippet": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "authors": [
+        "Zach Winn | MIT News"
+      ],
+      "panel": "research",
       "kind": "article"
     },
     {
@@ -156,17 +331,6 @@
       "publishedAt": "2026-12-18T13:49:13.000Z",
       "snippet": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "ae7fb124",
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "url": "https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-18T13:33:23.000Z",
-      "snippet": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -341,6 +505,17 @@
         "Nora Redmond"
       ],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "50eed5e9",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "snippet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "panel": "research",
       "kind": "article"
     },
     {
@@ -18783,6 +18958,17 @@
       "kind": "article"
     },
     {
+      "id": "c1f5bc6b",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "snippet": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "f710c0bd",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -18791,6 +18977,17 @@
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "snippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "fe3b9172",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "snippet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -18925,7 +19122,7 @@
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "publishedAt": "2026-12-17T22:16:36.000Z",
-      "snippet": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "snippet": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "authors": [
         "Amanda Silberling"
       ],
@@ -19045,7 +19242,7 @@
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "publishedAt": "2026-12-17T20:52:29.000Z",
-      "snippet": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "snippet": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "authors": [
         "Amanda Silberling"
       ],
@@ -19059,7 +19256,7 @@
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "publishedAt": "2026-12-17T19:55:41.000Z",
-      "snippet": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "snippet": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "authors": [
         "Julie Bort"
       ],
@@ -19079,12 +19276,12 @@
     },
     {
       "id": "79e01e1b",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "publishedAt": "2026-12-17T19:30:32.000Z",
-      "snippet": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the…",
+      "snippet": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines —…",
       "authors": [
         "Tim Fernholz"
       ],
@@ -19145,8 +19342,8 @@
       "kind": "article"
     },
     {
-      "id": "ac67e295",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "id": "48cb2dbd",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
@@ -19232,7 +19429,7 @@
       "source": "TechCrunch",
       "sourceId": "techcrunch",
       "publishedAt": "2026-12-17T18:00:08.000Z",
-      "snippet": "Claude can also now live translate a conversation with another person",
+      "snippet": "Claude can also now live translate a conversation with another person.",
       "authors": [
         "Ivan Mehta"
       ],
@@ -19340,6 +19537,20 @@
         "Ivan Mehta"
       ],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "1a0c4161",
+      "title": "History Rhymes: My Scion Capital Letters to Investors, 2000-2003",
+      "url": "https://michaeljburry.substack.com/p/history-rhymes-my-scion-capital-letters",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-17T16:11:41.000Z",
+      "snippet": "Plus, Buffett’s Berkshire Letters, Buffett’ partnership letters, and a fantasy book recommendation.",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -20041,6 +20252,20 @@
       "kind": "article"
     },
     {
+      "id": "0f6b68f7",
+      "title": "The Trading Post, December 16, 2026",
+      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-16T15:44:17.000Z",
+      "snippet": "Fannie Mae & Freddie Mac, NVIDIA, and more",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "acfb52f2",
       "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
       "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
@@ -20251,20 +20476,6 @@
       "kind": "article"
     },
     {
-      "id": "b2f79b5d",
-      "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
-      "url": "https://marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-16T10:49:00.000Z",
-      "snippet": "Todd Combs, former Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett.",
-      "authors": [
-        "Barbara Kollmeyer"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "6dc589a8",
       "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
       "url": "https://cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
@@ -20345,17 +20556,6 @@
         "Sarah Perez"
       ],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "79078551",
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "url": "https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-15T23:41:39.000Z",
-      "snippet": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -20739,17 +20939,6 @@
         "Sarah Perez"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "8c7cdadd",
-      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "url": "https://cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-15T13:30:01.000Z",
-      "snippet": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -21190,6 +21379,20 @@
       "kind": "article"
     },
     {
+      "id": "168e4c32",
+      "title": "Trading Post December 14, 2026 + All Map & Master Ranking",
+      "url": "https://michaeljburry.substack.com/p/trading-post-december-14-2026-all",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-14T16:37:40.000Z",
+      "snippet": "Hong Kong Stocks,",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "593ea366",
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
       "url": "https://theverge.com/tech/1055677/meta-project-vellum-book-scanning",
@@ -21299,13 +21502,27 @@
       "kind": "article"
     },
     {
-      "id": "52fe1559",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "8eecf4f1",
+      "title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
+      "url": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-14T04:45:14.000Z",
+      "snippet": "Year-end 2026 - Who Wants to Show They Own Hong Kong Stocks? JD.com, JD Logistics, Meituan, Xiaomi, and more",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2f9ec96d",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "sourceId": "openai",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "snippet": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21321,13 +21538,13 @@
       "kind": "article"
     },
     {
-      "id": "2f9ec96d",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "id": "52fe1559",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "sourceId": "openai",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "snippet": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21343,48 +21560,6 @@
         "Anthony Ha"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "80e415a9",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-13T19:33:17.000Z",
-      "snippet": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "authors": [
-        "Anthony Ha"
-      ],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "3249c30f",
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "authors": [
-        "Amanda Silberling"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "0d512303",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "authors": [
-        "Anthony Ha"
-      ],
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -22103,6 +22278,20 @@
       "kind": "article"
     },
     {
+      "id": "8cf1c766",
+      "title": "Trading Post December 9, 2026",
+      "url": "https://michaeljburry.substack.com/p/trading-post-december-9-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-09T21:04:18.000Z",
+      "snippet": "A Single New Buy and Adobe - Check the December Thought Pad for My Live Commentary on Earnings and the Call",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "151ad425",
       "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
       "url": "https://wired.com/story/openai-power-users-water-and-energy-use",
@@ -22481,6 +22670,20 @@
       "kind": "article"
     },
     {
+      "id": "1dcf6773",
+      "title": "Trading Post December 8, 2026",
+      "url": "https://michaeljburry.substack.com/p/trading-post-december-8-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-08T18:27:58.000Z",
+      "snippet": "Putting Money Where My Mouth Is, Two New Shorts, Two New Longs",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "e175235e",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -22737,6 +22940,20 @@
       "kind": "article"
     },
     {
+      "id": "c9a6b624",
+      "title": "2026 Year-End Cassandra Unchained Stock Universe & Review with Updated Master Rankings & All Map",
+      "url": "https://michaeljburry.substack.com/p/2026-year-end-cassandra-unchained",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-07T18:17:59.000Z",
+      "snippet": "Plus, The Price of Growth, and, by Request, Added Nike (NKE), Tencent (700 HK), Sallie Mae (SLM), Updated others",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "f0640a2a",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
@@ -22936,6 +23153,20 @@
       "kind": "article"
     },
     {
+      "id": "c475f4c4",
+      "title": "Build-A-Bear Part III: After the Fall, My Analysis",
+      "url": "https://michaeljburry.substack.com/p/build-a-bear-part-iii-after-the-fall",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-04T11:11:12.000Z",
+      "snippet": "Not taking an L Just Yet",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "9bbd2895",
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
       "url": "https://wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
@@ -23078,6 +23309,20 @@
         "Cara Giaimo | MIT Laboratory for Information and Decision Systems"
       ],
       "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "bf5b0178",
+      "title": "CU Universe Valuation Master Ranking with Complete All Map Update, December 3, 2026",
+      "url": "https://michaeljburry.substack.com/p/cu-universe-valuation-master-ranking",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-03T20:58:08.000Z",
+      "snippet": "Where Stocks Discusssed on CU during its First Year Rank Against Each Other Today",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -23442,17 +23687,6 @@
       "kind": "article"
     },
     {
-      "id": "7acd34e1",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "snippet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "48d1bbbc",
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -23460,6 +23694,17 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "snippet": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "7acd34e1",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "snippet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -23957,6 +24202,20 @@
       "kind": "article"
     },
     {
+      "id": "172334f4",
+      "title": "Big, Safe Stocks? Ranking the Stock Market’s Generals",
+      "url": "https://michaeljburry.substack.com/p/big-safe-stocks-ranking-the-stock",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-30T18:40:29.000Z",
+      "snippet": "Foundations: A Forensic Ranking & Examination of the U.S. Market’s Most Respected Stocks",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "3e817754",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
@@ -24267,6 +24526,20 @@
       "kind": "article"
     },
     {
+      "id": "49943e20",
+      "title": "Portpourri November 25, 2026",
+      "url": "https://michaeljburry.substack.com/p/portpourri-november-25-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-25T07:28:27.000Z",
+      "snippet": "Welcome to the Second Edition of Portpourri, CU's Portfolio Review Feature",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "4a03e244",
       "title": "Migrating our Messages API to Rust",
       "url": "https://anthropic.com/research/migrating-api-to-rust",
@@ -24341,6 +24614,20 @@
       "kind": "article"
     },
     {
+      "id": "718fb295",
+      "title": "Short Thoughts & Trading Post November 24, 2026",
+      "url": "https://michaeljburry.substack.com/p/short-thoughts-and-trading-post-november",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-24T14:44:38.000Z",
+      "snippet": "Jonathan Krinsky is my favorite technical analyst in part because he really likes history.",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "e04a910a",
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
@@ -24349,17 +24636,6 @@
       "publishedAt": "2026-11-24T13:07:53.000Z",
       "snippet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "b39939e0",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "snippet": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -24374,28 +24650,6 @@
         "Dan Goodin"
       ],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "d68fab17",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "snippet": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "0cc0ebcb",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "snippet": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -24671,6 +24925,20 @@
       "kind": "article"
     },
     {
+      "id": "4e83aa80",
+      "title": "Trading Post November 20, 2026 - Turn! Turn! Turn! -- Now a Free Post!",
+      "url": "https://michaeljburry.substack.com/p/trading-post-november-20-2026-turn",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-20T16:35:12.000Z",
+      "snippet": "A Time to Cast Away Stones, A Time to Gather Stones Together",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "c2f05930",
       "title": "Cathie Wood’s Ark Invest was a big buyer of Anthropic as she tells CNBC she’s ‘quite optimistic’",
       "url": "https://cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html",
@@ -24818,6 +25086,34 @@
       "kind": "article"
     },
     {
+      "id": "66e42f36",
+      "title": "Trading Post November 19, 2026",
+      "url": "https://michaeljburry.substack.com/p/trading-post-november-19-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-19T17:39:23.000Z",
+      "snippet": "Quickly, let’s run through these.Consider subscribing to Cassandra Unchained for Trading Posts like this one as well as Feature articles including the Heretic’s Guide to AI, History Rhymes, Foundations articles, Short Thoughts and the best chat discussions around.",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "31636dd5",
+      "title": "Eight Thoughts On Anthropic’s IPO (And What Comes Next)",
+      "url": "https://bigtechnology.com/p/eight-thoughts-on-anthropics-ipo",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-11-19T16:48:08.000Z",
+      "snippet": "The most successful IPO all time. Now comes the hard part.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "f9a23b03",
       "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
       "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026",
@@ -24890,20 +25186,6 @@
       "publishedAt": "2026-11-18T19:54:56.000Z",
       "snippet": "",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "d9106984",
-      "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-      "url": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "publishedAt": "2026-11-18T19:19:33.000Z",
-      "snippet": "Erratic Muse outputs sharing random bank, bitcoin balances aren’t real, Meta says.",
-      "authors": [
-        "Ashley Belanger"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -25194,6 +25476,20 @@
       "kind": "article"
     },
     {
+      "id": "be3646cd",
+      "title": "Trading Post November 16, 2026",
+      "url": "https://michaeljburry.substack.com/p/trading-post-november-16-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-16T17:54:10.000Z",
+      "snippet": "Adobe (ADBE), Oracle (ORCL), Caterpillar (CAT), lululemon (LULU), Alphabet (GOOG, GOOGL) and more.",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "8781ec86",
       "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
       "url": "https://microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
@@ -25364,6 +25660,20 @@
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "snippet": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
       "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "a6ea720f",
+      "title": "How NVIDIA’s Changed Asian Revenue Reporting “Disappeared” Singapore - and What Else?",
+      "url": "https://michaeljburry.substack.com/p/how-nvidias-changed-asian-revenue",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-15T17:28:46.000Z",
+      "snippet": "Short Thoughts November 15, 2026 A Farewell to Arms",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -26794,6 +27104,20 @@
       "kind": "article"
     },
     {
+      "id": "86bfa8a6",
+      "title": "Sundar Pichai: Google’s Frontier Imperative, Compute Scarcity Dilemmas, Future AI Products and Businesses",
+      "url": "https://bigtechnology.com/p/sundar-pichai-googles-frontier-imperative",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-10-20T17:47:40.000Z",
+      "snippet": "Google’s CEO on sacrificing cloud revenue for AI research, the future of personal agents, and why he remains confident in the compute buildout.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "5ac31d1e",
       "title": "Voxtral 3",
       "url": "https://mistral.ai/news/voxtral-3",
@@ -26940,20 +27264,6 @@
       "publishedAt": "2026-10-15T12:00:00.000Z",
       "snippet": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "6dc6cfbb",
-      "title": "Q&A: The “collision” between AI, your brain, and society",
-      "url": "https://news.mit.edu/2026/collision-between-ai-your-brain-and-society-eric-so-book-1015",
-      "source": "MIT News",
-      "sourceId": "mit-news",
-      "publishedAt": "2026-10-15T04:00:00.000Z",
-      "snippet": "In a new book, Professor Eric So explores how the technology affects our thinking skills.",
-      "authors": [
-        "Peter Dizikes | MIT News"
-      ],
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -27263,6 +27573,20 @@
       "kind": "article"
     },
     {
+      "id": "75398f50",
+      "title": "The Key Anthropic Numbers You Need To Know Ahead Of Its IPO",
+      "url": "https://bigtechnology.com/p/the-key-anthropic-numbers-you-need",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-10-05T21:55:07.000Z",
+      "snippet": "We now know the size of Anthropic’s business. But how about the trajectory of its products? We dig in.",
+      "authors": [
+        "Marty Swant"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "9152e707",
       "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
       "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
@@ -27271,6 +27595,20 @@
       "publishedAt": "2026-10-05T21:08:00.000Z",
       "snippet": "Generative AI",
       "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "b8883fae",
+      "title": "Anthropic’s IPO and Our Collective Leap Of Faith",
+      "url": "https://bigtechnology.com/p/anthropics-ipo-and-our-collective",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-10-02T18:10:13.000Z",
+      "snippet": "The markets rest on the AI story fulfilling its potential. This week, we saw how tenuous that could be.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -27680,17 +28018,6 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-09-15T16:00:00.000Z",
       "snippet": "Explore this collection to see how experts and local leaders are using AI breakthroughs to ensure everyone can share the opportunity of AI.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "8f671e33",
-      "title": "Building AI to accelerate science and improve lives",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people",
-      "source": "Google AI",
-      "sourceId": "google-ai",
-      "publishedAt": "2026-09-15T16:00:00.000Z",
-      "snippet": "The true measure of AI is who it helps. Here’s how it’s impacting lives today. We're focused on key areas where advanced technology can help make extraordinary progress …",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -28116,6 +28443,20 @@
       "kind": "article"
     },
     {
+      "id": "c6ae2e35",
+      "title": "When Artificial Intelligence Is Too Valuable To Sell",
+      "url": "https://bigtechnology.com/p/when-artificial-intelligence-is-too",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-07-31T19:30:17.000Z",
+      "snippet": "Just because the AI labs have sold models on a meter until now doesn't mean they'll always do so.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "7e389a09",
       "title": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
       "url": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence",
@@ -28171,17 +28512,6 @@
       "kind": "article"
     },
     {
-      "id": "7edaa733",
-      "title": "Towards a quantum computer that learns from its errors",
-      "url": "https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors",
-      "source": "Google Research",
-      "sourceId": "google-research",
-      "publishedAt": "2026-07-22T18:40:21.000Z",
-      "snippet": "Machine Intelligence",
-      "panel": "research",
-      "kind": "article"
-    },
-    {
       "id": "7b11031c",
       "title": "A research agenda for the Economic Futures Research Fund",
       "url": "https://anthropic.com/news/economic-futures-research-fund-agenda",
@@ -28189,17 +28519,6 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-07-22T00:00:00.000Z",
       "snippet": "A research agenda for the Economic Futures Research Fund",
-      "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "59aa94c8",
-      "title": "Towards demystifying the creativity of diffusion models",
-      "url": "https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models",
-      "source": "Google Research",
-      "sourceId": "google-research",
-      "publishedAt": "2026-07-15T18:06:00.000Z",
-      "snippet": "Algorithms & Theory",
       "panel": "research",
       "kind": "article"
     },
