@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-19T06:28:14.737Z",
+  "generatedAt": "2026-12-19T12:26:32.049Z",
   "items": [
+    {
+      "id": "11b1cc1d",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://wired.com/story/dune-ai-weapons-warfare",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "snippet": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "authors": [
+        "Jonathan Bratten"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "5d4e40af",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "url": "https://cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-19T09:46:52.000Z",
+      "snippet": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0af7d78d",
+      "title": "Taiwan’s record AI fundraising boom faces growing risks in 2027",
+      "url": "https://investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-19T07:10:56.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "21dda727",
       "title": "Rising Cybersecurity spending: How much does Indian IT benefit?",
@@ -60,20 +99,6 @@
         "Quentin Fottrell"
       ],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "ddbd2df4",
-      "title": "Nvidia board consulted US national security officials before Huang’s return",
-      "url": "https://investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-18T23:30:37.000Z",
-      "snippet": "",
-      "authors": [
-        "Reuters"
-      ],
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -671,20 +696,6 @@
         "Tess Owen, Maddy Varner"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "915d3d59",
-      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-      "url": "https://theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-      "source": "The Guardian — Politics",
-      "sourceId": "guardian-politics",
-      "publishedAt": "2026-12-18T09:00:02.000Z",
-      "snippet": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in…",
-      "authors": [
-        "Kaamil Ahmed"
-      ],
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -1448,17 +1459,6 @@
         "Tim Fernholz"
       ],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "6afc62ed",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "url": "https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-17T15:15:08.000Z",
-      "snippet": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -2496,10 +2496,11 @@
       "id": "0da2ee98",
       "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
       "url": "https://cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
+      "source": "CNBC Markets Insider",
+      "sourceId": "cnbc-markets-insider",
       "publishedAt": "2026-12-15T20:25:57.000Z",
       "snippet": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+      "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
@@ -5652,20 +5653,6 @@
       "snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.…",
       "authors": [
         "MIT Technology Review Insights"
-      ],
-      "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "65bf0279",
-      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "url": "https://wired.com/story/youtube-year-end-recaps-generative-ai",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "snippet": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
-      "authors": [
-        "Reece Rogers"
       ],
       "panel": "research",
       "kind": "article"
