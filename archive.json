@@ -1,6 +1,191 @@
 {
-  "generatedAt": "2026-12-20T06:31:06.190Z",
+  "generatedAt": "2026-12-20T12:26:29.097Z",
   "items": [
+    {
+      "id": "7a491fc2",
+      "title": "OpenAI faces harsher demands from lenders, FT reports",
+      "url": "https://investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-20T12:06:23.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f2ada483",
+      "title": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ",
+      "url": "https://investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-20T11:01:29.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "cc625aec",
+      "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+      "url": "https://investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-20T09:00:10.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "9e178659",
+      "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-jensen-huang-90-safe-ceo-after-testimony-dan-ives/cNdBAYRRada?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T06:05:48.000Z",
+      "snippet": "During a Bloomberg podcast, Ives cautioned that the political battle surrounding Nvidia is far from over and warned of tougher scrutiny and potential subpoenas.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "0b61eafc",
+      "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
+      "url": "https://fool.com/investing/2026/12/20/should-you-buy-nvidia-stock-before-jensen-huang-s-next-keynote-here-s-the-price-where-i-d-load-up?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T05:20:02.000Z",
+      "snippet": "Nvidia's stock moves after past GTC keynotes have been driven mostly by rates, tariffs, and AI-spending fears, not by the keynotes themselves.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "18782ca0",
+      "title": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
+      "url": "https://fool.com/investing/2026/12/20/the-5-biggest-risks-nvidia-faces-over-the-next-5-years?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T05:20:02.000Z",
+      "snippet": "Nvidia faces some big potential risks over the next several years.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "42070871",
+      "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+      "url": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-043005569.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T04:30:05.000Z",
+      "snippet": "Quick Read Deepwater Asset Management’s Gene Munster has turned \"cautiously optimistic\" on Google after the company moved to restrict third-party AI agents, including Elon Musk’s Grok and Meta’s Muse, from accessing Gmail, Drive and other Workspace services. The new restrictions...",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "12e4a508",
+      "title": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
+      "url": "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T04:12:41.000Z",
+      "snippet": "Vistra has entered long-term power deals with Meta for 2,609 MW of carbon-free supply and joined a $2.3b Midland data center and generation campus with Diamondback and KKR's Helix Digital Infrastructure, tying its fleet more tightly to technology-driven demand. These commitments give Vistra greater revenue visibility…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "78e27c68",
+      "title": "Microsoft has a $33 billion business investors may overlook",
+      "url": "https://thestreet.com/investing/microsoft-has-a-33-billion-business-investors-may-overlook?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T03:33:00.000Z",
+      "snippet": "The software giant could benefit from a growing challenge facing businesses as they embrace artificial intelligence.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b4c14a3e",
+      "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+      "url": "https://fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T02:50:01.000Z",
+      "snippet": "The stock is down 40% from its all-time high.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3a3fb202",
+      "title": "Wells Fargo resets Nvidia stock price target",
+      "url": "https://thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T02:47:00.000Z",
+      "snippet": "Here is what Wells Fargo says could happen to Nvidia shares next.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "04ec9619",
+      "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "url": "https://thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T02:03:00.000Z",
+      "snippet": "Broadcom’s latest results tell one story. Its CEO’s comments add another.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "fc6325c4",
+      "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+      "url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T01:39:17.000Z",
+      "snippet": "Some might point to the Nvidia scandal to make a case that capitalism has failed, but step back and you realize that our system, when left alone, does just fine.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "9541cfdb",
+      "title": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T01:30:04.000Z",
+      "snippet": "Quick Read Jim Cramer says he was caught off guard when Nvidia CEO Jensen Huang’s executive team reportedly urged the company to distance itself from the CNBC host. The episode highlights the growing tension between Nvidia’s public-facing leadership and influential...",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b877c65f",
+      "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
+      "url": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T01:16:26.000Z",
+      "snippet": "Vistra shares have slid even as AI power demand surges, and Texas data center doubts are a big reason why. A reported Pennsylvania nuclear deal with a familiar customer could shift the story, but only if investors read the fine print correctly.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ccaf335d",
+      "title": "Bank of America rethinks Anthropic stock ahead of 2027",
+      "url": "https://thestreet.com/investing/stocks/bank-of-america-rethinks-anthropic-stock-ahead-of-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T01:03:00.000Z",
+      "snippet": "Bank of America sizes up Anthropic stock, and one prediction carries most of the weight",
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "1a9f5f82",
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -11,6 +196,17 @@
       "snippet": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "authors": [],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "63e0635d",
+      "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-20T00:25:00.000Z",
+      "snippet": "Investing.com -- Yorkville Ives & Co. remains bullish on technology stocks heading into 2027, arguing that markets are pricing in an overly pessimistic outlook for artificial intelligence demand.",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -32,20 +228,6 @@
       "sourceId": "yahoo-finance",
       "publishedAt": "2026-12-20T00:01:53.000Z",
       "snippet": "CoreWeave (NASDAQ:CRWV) is one of the 10 Stocks With Monster Gains of 29-70% in Just Five Days. CoreWeave surged by 36.2 percent week-on-week, as renewed optimism surrounding the broader artificial intelligence sector spilled over to its stock. The upbeat sentiment can be primarily attributed to the improving…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "63e0635d",
-      "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
-      "url": "https://investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-19T23:55:00.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
       "panel": "stock-market",
       "kind": "article"
     },
@@ -301,17 +483,6 @@
       "kind": "article"
     },
     {
-      "id": "4500b52d",
-      "title": "Alibaba’s Qwen3.8 Flash Beats Qwen4 Max and Claude Fable 5.1 on the DualEntry Accounting AI Benchmark",
-      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen3-8-flash-beats-120700138.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-19T12:07:00.000Z",
-      "snippet": "NEW YORK, December 19, 2026--Alibaba’s Qwen3.8 Flash scored 87.1% on the DualEntry Accounting AI Benchmark, getting 88 of 101 accounting tasks right and placing sixth among [37] leading AI models tested, level with DeepSeek’s V4.1 Flash 1214.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "2c1da106",
       "title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027?",
       "url": "https://fool.com/investing/2026/12/19/broadcom-is-down-28-from-its-high-is-it-a-buy-for-2027?.tsrc=rss",
@@ -319,17 +490,6 @@
       "sourceId": "yahoo-finance",
       "publishedAt": "2026-12-19T11:35:02.000Z",
       "snippet": "Broadcom stock has slipped on AI spending fears, but each new generation of its custom chips commands a higher price.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "649275b1",
-      "title": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-19T11:29:33.000Z",
-      "snippet": "Investing.com -- Taiwan will investigate local companies recently added to a U.S. trade blacklist over alleged AI chip smuggling to determine whether they also violated domestic export regulations.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -403,39 +563,6 @@
       "kind": "article"
     },
     {
-      "id": "c4391f27",
-      "title": "Meta's AI ambitions circle back to advertising",
-      "url": "https://axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-19T00:00:06.000Z",
-      "snippet": "Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for its advertising business, with a move being announced late Friday.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "57ee5c3c",
-      "title": "Warren Buffett’s Timeless Wisdom and AI’s Reality Check",
-      "url": "https://fool.com/investing/2026/12/18/warren-buffetts-timeless-wisdom-and-ais-reality-check?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T23:50:02.000Z",
-      "snippet": "A reflection on Warren Buffett’s incredible investing legacy, the lessons that will stand the test of time, and what’s next for Berkshire Hathaway.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d223d527",
-      "title": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
-      "url": "https://fool.com/investing/2026/12/18/heres-how-much-anthropic-stock-will-be-worth-by-year-end-2027-according-to-wall-street-analysts?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T23:37:02.000Z",
-      "snippet": "The AI lab could see revenue soar over the next five years.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "b5b12c61",
       "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
       "url": "https://marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
@@ -446,61 +573,6 @@
       "authors": [
         "Claudia Assis"
       ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "592be244",
-      "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
-      "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T23:08:14.000Z",
-      "snippet": "The frontier AI lab reached $155.07 a share as investors rushed to buy into discounted tech stocks, capping off a three-day rebound for a sector that has been hit hard by AI fears.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "fbb22995",
-      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-      "url": "https://fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T23:05:01.000Z",
-      "snippet": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "31fc5d6a",
-      "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-next-nvidia-cio-230004663.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T23:00:04.000Z",
-      "snippet": "Quick Read Eli Lilly is being compared to Nvidia as one wealth manager sees its weight-loss drug opportunity as still in the early innings, despite the company’s massive valuation. Morgan Stanley raised its price target on Lilly to $1,795, implying...",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "fa9175f0",
-      "title": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
-      "url": "https://tikr.com/blog/forget-nvidia-spacex-has-more-to-lose-from-anthropics-possible-17-billion-chip-borrowing?.tsrc=rss&tlnk=yf-261218-85x4ccw8",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T22:48:36.000Z",
-      "snippet": "Key TakeawaysAnthropic (ANT) is reportedly in talks to borrow $17 billion to purchase chips from Nvidia (NVDA). SpaceX (SPCX) has more to lose because Anthropic rents computing capacity from the company for $1.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "706149f9",
-      "title": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stands-tsmc-tsm-63-5-223736319.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T22:37:36.000Z",
-      "snippet": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Taiwan Semiconductor Manufacturing Company Limited (NYSE:TSM) ranked 6th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street…",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -516,17 +588,6 @@
         "Jay Peters"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "5e76b591",
-      "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-      "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-18T22:23:29.000Z",
-      "snippet": "Broadcom shares recovered from early selling pressure as strong AI chip demand and an ambitious $125 billion revenue outlook helped investors look past fresh concerns about the semiconductor industry.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -5511,20 +5572,6 @@
         "Ian Buck"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "5250f628",
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "url": "https://wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-01T17:35:16.000Z",
-      "snippet": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "authors": [
-        "Will Knight"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
