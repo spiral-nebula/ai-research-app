@@ -1,6 +1,73 @@
 {
-  "generatedAt": "2026-12-20T12:26:29.097Z",
+  "generatedAt": "2026-12-20T18:35:56.271Z",
   "items": [
+    {
+      "id": "364aca84",
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-20T17:39:54.000Z",
+      "snippet": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "9435ada0",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-20T17:26:34.000Z",
+      "snippet": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "authors": [
+        "Anthony Ha"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "bf272a50",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-20T17:05:00.000Z",
+      "snippet": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "authors": [
+        "Quentin Fottrell"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "1892bb94",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-20T16:10:00.000Z",
+      "snippet": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "authors": [
+        "Julie Bort"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "75669c80",
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "url": "https://marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-20T15:01:00.000Z",
+      "snippet": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "authors": [
+        "Emily Bary"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "7a491fc2",
       "title": "OpenAI faces harsher demands from lenders, FT reports",
@@ -13,6 +80,20 @@
         "Reuters"
       ],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "1ebfc429",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "snippet": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling…",
+      "authors": [
+        "Robert Hart"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -296,20 +377,6 @@
       "publishedAt": "2026-12-19T21:30:04.000Z",
       "snippet": "Quick Read Apollo Global Management and Goldman Sachs secured approximately $44 billion in financing for SpaceX to acquire Nvidia’s next-generation AI chips, in a deal that drew strong institutional investor demand. The transaction highlights the growing role of private credit...",
       "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "bf272a50",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-19T21:30:00.000Z",
-      "snippet": "“I’m referring to banks and other institutions being cyber attacked.”",
-      "authors": [
-        "Quentin Fottrell"
-      ],
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -2365,17 +2432,6 @@
       "kind": "article"
     },
     {
-      "id": "6dc589a8",
-      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "url": "https://cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-16T10:21:11.000Z",
-      "snippet": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "6192ad76",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
@@ -3062,34 +3118,6 @@
       "publishedAt": "2026-12-14T20:00:00.000Z",
       "snippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "c3918af9",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-14T19:38:11.000Z",
-      "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "authors": [
-        "Tim Fernholz"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "0747e382",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-14T19:32:28.000Z",
-      "snippet": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "authors": [
-        "Sarah Perez"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -3876,20 +3904,6 @@
       "publishedAt": "2026-12-10T15:00:00.000Z",
       "snippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "18f83545",
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "url": "https://theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "snippet": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism…",
-      "authors": [
-        "Nilay Patel"
-      ],
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -6571,18 +6585,6 @@
       "sourceId": "cnbc-markets-insider",
       "publishedAt": "2026-11-20T15:12:40.000Z",
       "snippet": "Anthropic options list Monday. They will likely be expensive",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "a0310699",
-      "title": "Anthropic was supposed to save the AI trade. What went wrong?",
-      "url": "https://cnbc.com/2026/11/19/anthropic-ipo-ai-stocks-selloff.html",
-      "source": "CNBC Markets Insider",
-      "sourceId": "cnbc-markets-insider",
-      "publishedAt": "2026-11-20T00:00:38.000Z",
-      "snippet": "Technology stocks tanked despite one of the most hotly anticipated tech IPOs in years. Why Anthropic couldn't revive AI animal spirits.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
