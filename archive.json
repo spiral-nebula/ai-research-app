@@ -1,6 +1,88 @@
 {
-  "generatedAt": "2026-12-19T18:21:42.403Z",
+  "generatedAt": "2026-12-20T00:20:22.844Z",
   "items": [
+    {
+      "id": "63e0635d",
+      "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
+      "url": "https://investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-19T23:55:00.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "72fe6829",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "url": "https://bbc.co.uk/news/articles/cwgklldrp8lko?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-19T23:05:29.000Z",
+      "snippet": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "authors": [],
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "bf272a50",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-19T21:30:00.000Z",
+      "snippet": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "authors": [
+        "Quentin Fottrell"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "36e32a1b",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "snippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "authors": [
+        "Anthony Ha"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "a379cb1b",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "authors": [
+        "Anthony Ha"
+      ],
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "07ffdbc2",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "url": "https://marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-19T19:31:00.000Z",
+      "snippet": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "authors": [
+        "Christine Ji"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "fee1e162",
       "title": "The year AI got better, and the backlash got worse",
@@ -24,20 +106,6 @@
       "publishedAt": "2026-12-19T14:59:19.000Z",
       "snippet": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "bf272a50",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-19T14:30:00.000Z",
-      "snippet": "“I’m referring to banks and other institutions being cyber attacked.”",
-      "authors": [
-        "Quentin Fottrell"
-      ],
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -370,20 +438,6 @@
       "publishedAt": "2026-12-18T22:05:00.000Z",
       "snippet": "Machine Intelligence",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "07ffdbc2",
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "url": "https://marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-18T22:01:00.000Z",
-      "snippet": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-      "authors": [
-        "Christine Ji"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -1729,18 +1783,6 @@
       "kind": "article"
     },
     {
-      "id": "efbb12f4",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://bbc.co.uk/news/articles/c3pw4glkp202o?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-17T01:19:32.000Z",
-      "snippet": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "f4fee662",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
@@ -1885,20 +1927,6 @@
       "kind": "article"
     },
     {
-      "id": "893de7b0",
-      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-      "url": "https://marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-16T21:13:00.000Z",
-      "snippet": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
-      "authors": [
-        "William Gavin"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "1191cb6d",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
@@ -1971,20 +1999,6 @@
         "Jeremy Hsu"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "a48615b7",
-      "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-      "url": "https://marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-16T18:30:00.000Z",
-      "snippet": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
-      "authors": [
-        "Mark Hulbert"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -2214,17 +2228,6 @@
         "MIT Technology Review Insights"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "7f8291e8",
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "url": "https://cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-16T12:55:28.000Z",
-      "snippet": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -3388,20 +3391,6 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "snippet": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "966cc2ce",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-13T21:51:05.000Z",
-      "snippet": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "authors": [
-        "Anthony Ha"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
