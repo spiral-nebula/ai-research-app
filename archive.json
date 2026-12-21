@@ -1,37 +1,55 @@
 {
-  "generatedAt": "2026-12-21T12:41:39.607Z",
+  "generatedAt": "2026-12-21T18:30:35.154Z",
   "items": [
     {
-      "id": "6aa43da7",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "url": "https://bbc.co.uk/news/articles/cqp88nw0nxyyo?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-21T12:40:14.000Z",
-      "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "authors": [],
-      "panel": "politics",
+      "id": "fca6b76b",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-21T18:13:37.000Z",
+      "snippet": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "research",
       "kind": "article"
     },
     {
-      "id": "038204b5",
-      "title": "Here are the biggest ETF holders of Anthropic as it joins Nasdaq-100",
-      "url": "https://seekingalpha.com/news/4685010-here-are-the-biggest-etf-holders-of-anthropic-as-it-joins-nasdaq-100?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
-      "source": "Seeking Alpha",
-      "sourceId": "seeking-alpha",
-      "publishedAt": "2026-12-21T12:24:38.000Z",
+      "id": "e66b1215",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-21T18:05:35.000Z",
+      "snippet": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "authors": [
+        "Tim Fernholz"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "914e4278",
+      "title": "Wall Street pares gains, Nasdaq flat as Anthropic drags down AI stocks",
+      "url": "https://investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-21T17:14:10.000Z",
       "snippet": "",
-      "authors": [],
+      "authors": [
+        "Investing.com"
+      ],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "4a8cccfb",
-      "title": "Nvidia’s troubles spur shareholder push for boardroom changes",
-      "url": "https://investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787",
+      "id": "b023040f",
+      "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
+      "url": "https://investing.com/news/stock-market-news/us-shale-deals-to-top-100-billion-in-1218-months-as-ai-and-lng-spur-bets-5098681",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-21T12:18:24.000Z",
+      "publishedAt": "2026-12-21T17:12:55.000Z",
       "snippet": "",
       "authors": [
         "Reuters"
@@ -40,17 +58,202 @@
       "kind": "article"
     },
     {
-      "id": "9d836e12",
-      "title": "Why is NVIDIA stock climbing today?",
-      "url": "https://investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5098008",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-21T12:05:04.000Z",
+      "id": "3775fb17",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "sourceId": "huggingface-blog",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
       "snippet": "",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "40559560",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "snippet": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
       "authors": [
-        "Investing.com"
+        "Tim Fernholz"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "5a7c2fe4",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-21T16:42:11.000Z",
+      "snippet": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "eca9b200",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://bbc.co.uk/news/articles/cqp88nw0nxyyo?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-21T15:54:41.000Z",
+      "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "ead2f9d4",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "url": "https://cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-21T15:53:48.000Z",
+      "snippet": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "97d07779",
+      "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+      "url": "https://marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-21T15:33:00.000Z",
+      "snippet": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
+      "authors": [
+        "William Gavin"
       ],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f4c2fc3f",
+      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "url": "https://cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-21T15:16:25.000Z",
+      "snippet": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "e08d9866",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "snippet": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay…",
+      "authors": [
+        "Nilay Patel"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "dbba7ce2",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://bbc.co.uk/news/articles/ckqxxjdl92l7o?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-21T14:53:39.000Z",
+      "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f5175bd7",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "snippet": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "authors": [
+        "Sarah Perez"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "e91a7586",
+      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "url": "https://cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-21T14:37:49.000Z",
+      "snippet": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "684348c5",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-21T14:34:10.000Z",
+      "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "authors": [
+        "Aditya Mehta"
+      ],
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "1f80d744",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "snippet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "panel": "research",
+      "kind": "article"
+    },
+    {
+      "id": "2ffc03d2",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "snippet": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including…",
+      "authors": [
+        "Jess Weatherbed"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "52f6e323",
+      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+      "url": "https://cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-21T13:15:01.000Z",
+      "snippet": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "8be4c732",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "url": "https://cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-21T12:26:24.000Z",
+      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -68,6 +271,20 @@
       "kind": "article"
     },
     {
+      "id": "d6ed8685",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "snippet": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling…",
+      "authors": [
+        "Elizabeth Lopatto"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "07b6772b",
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "url": "https://wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers",
@@ -79,20 +296,6 @@
         "John Semley"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "54ba0e68",
-      "title": "Global chip stocks climb as Asian gains spark hopes for AI rebound",
-      "url": "https://investing.com/news/stock-market-news/global-chip-stocks-climb-as-asian-gains-spark-hopes-for-ai-rebound-5097734",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-21T11:50:39.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -152,40 +355,6 @@
       "kind": "article"
     },
     {
-      "id": "f4c2fc3f",
-      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-      "url": "https://cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-21T10:55:35.000Z",
-      "snippet": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "dbba7ce2",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://bbc.co.uk/news/articles/ckqxxjdl92l7o?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-21T10:22:56.000Z",
-      "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "8be4c732",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "url": "https://cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-21T08:28:12.000Z",
-      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "aaf20bb5",
       "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
       "url": "https://marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
@@ -230,6 +399,17 @@
       "publishedAt": "2026-12-21T05:49:19.000Z",
       "snippet": "Eisman warned that an AI-driven credit crunch could trigger a recession and a deeper consumer crisis.",
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "29de9b29",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "snippet": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -17631,17 +17811,6 @@
       "kind": "article"
     },
     {
-      "id": "6e8daa34",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "sourceId": "huggingface-blog",
-      "publishedAt": "2026-12-18T05:00:13.000Z",
-      "snippet": "",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "626f690e",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
@@ -17684,6 +17853,17 @@
       "kind": "article"
     },
     {
+      "id": "f710c0bd",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "snippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "panel": "research",
+      "kind": "article"
+    },
+    {
       "id": "62e08045",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -17703,17 +17883,6 @@
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "snippet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "f710c0bd",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "snippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -18186,34 +18355,6 @@
       "kind": "article"
     },
     {
-      "id": "b959a846",
-      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-      "url": "https://marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-17T16:11:00.000Z",
-      "snippet": "The social-media platform has been ordered to pay the largest fine ever under the European Union’s Digital Services Act.",
-      "authors": [
-        "Nora Redmond"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "b205d0c1",
-      "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-      "url": "https://marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-17T15:57:00.000Z",
-      "snippet": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
-      "authors": [
-        "Jeffry Bartash"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "72f165b7",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
@@ -18307,20 +18448,6 @@
       "sourceId": "cnbc-tech",
       "publishedAt": "2026-12-17T12:40:35.000Z",
       "snippet": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "c1e4c678",
-      "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-      "url": "https://marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-17T12:15:00.000Z",
-      "snippet": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billion a year.",
-      "authors": [
-        "Mark DeCambre"
-      ],
       "panel": "politics",
       "kind": "article"
     },
@@ -18678,17 +18805,6 @@
       "kind": "article"
     },
     {
-      "id": "32b4e2a9",
-      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-      "url": "https://cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-16T16:39:42.000Z",
-      "snippet": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
       "id": "14f16af5",
       "title": "OpenAI thinks AI agents need to get simpler",
       "url": "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
@@ -18752,17 +18868,6 @@
       "authors": [
         "Ivan Mehta"
       ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "bc910822",
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "url": "https://cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-16T14:58:27.000Z",
-      "snippet": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19081,20 +19186,6 @@
       "kind": "article"
     },
     {
-      "id": "4fc0e97f",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T20:28:45.000Z",
-      "snippet": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "authors": [
-        "Tim Fernholz"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "0da2ee98",
       "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
       "url": "https://cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
@@ -19116,20 +19207,6 @@
       "snippet": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
       "authors": [],
       "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "c6ead372",
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T19:48:51.000Z",
-      "snippet": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "authors": [
-        "Russell Brandom"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -19336,20 +19413,6 @@
       "kind": "article"
     },
     {
-      "id": "9f674a08",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T15:11:14.000Z",
-      "snippet": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "authors": [
-        "Rebecca Bellan"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "4f5a07c7",
       "title": "How scientists really use AI, according to new data",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
@@ -19368,48 +19431,6 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-12-15T14:00:00.000Z",
       "snippet": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "683539c7",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "snippet": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "authors": [
-        "Sarah Perez"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "63b4c54d",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T12:41:58.000Z",
-      "snippet": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "authors": [
-        "Ivan Mehta"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "7e662893",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "snippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "authors": [
-        "Tim De Chant"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19873,17 +19894,6 @@
       "kind": "article"
     },
     {
-      "id": "52fe1559",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "81fe5e67",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -19891,6 +19901,17 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "snippet": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "52fe1559",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20185,34 +20206,6 @@
       "kind": "article"
     },
     {
-      "id": "b7a8e179",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-10T21:59:56.000Z",
-      "snippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based…",
-      "authors": [
-        "Jay Peters"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "9fa1a6f6",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-10T21:28:16.000Z",
-      "snippet": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers,…",
-      "authors": [
-        "Emma Roth"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "23afc491",
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
       "url": "https://wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
@@ -20236,20 +20229,6 @@
       "snippet": "Panos Panay hints at smart glasses and various form factors.",
       "authors": [
         "Scharon Harding"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "62b37a00",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-10T19:29:32.000Z",
-      "snippet": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google…",
-      "authors": [
-        "Jay Peters"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -21809,17 +21788,6 @@
       "kind": "article"
     },
     {
-      "id": "7acd34e1",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "snippet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "48d1bbbc",
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -21827,6 +21795,17 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "snippet": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "7acd34e1",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "snippet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21994,17 +21973,6 @@
       "publishedAt": "2026-12-01T16:58:29.000Z",
       "snippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "11bba8a5",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-01T16:30:00.000Z",
-      "snippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -22421,17 +22389,6 @@
       "kind": "article"
     },
     {
-      "id": "11abe1ed",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "snippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "b4c041b8",
       "title": "A new model helps AI and humans team up effectively",
       "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
@@ -22443,17 +22400,6 @@
         "Adam Zewe | MIT News"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "f1df0000",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "snippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -22938,18 +22884,6 @@
       "kind": "article"
     },
     {
-      "id": "c2f05930",
-      "title": "Cathie Wood’s Ark Invest was a big buyer of Anthropic as she tells CNBC she’s ‘quite optimistic’",
-      "url": "https://cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html",
-      "source": "CNBC Markets Insider",
-      "sourceId": "cnbc-markets-insider",
-      "publishedAt": "2026-11-20T16:18:04.000Z",
-      "snippet": "Wood's firm bought $90.8 million worth of Anthropic in six funds, according to a trade notification from the firm.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "1ebe1468",
       "title": "Following the “mathocalypse,” mathematicians consider the future",
       "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
@@ -22961,18 +22895,6 @@
         "Jennifer Chu | MIT News"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "5e906b21",
-      "title": "As Anthropic shares tank, investors scramble to hedge. It could be very expensive",
-      "url": "https://cnbc.com/2026/11/20/as-anthropic-shares-tank-investors-scramble-to-hedge-it-could-be-very-expensive.html",
-      "source": "CNBC Markets Insider",
-      "sourceId": "cnbc-markets-insider",
-      "publishedAt": "2026-11-20T15:12:40.000Z",
-      "snippet": "Anthropic options list Monday. They will likely be expensive",
-      "authors": [],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
