@@ -1,31 +1,256 @@
 {
-  "generatedAt": "2026-12-21T06:56:03.370Z",
+  "generatedAt": "2026-12-21T12:41:39.607Z",
   "items": [
     {
-      "id": "f3f20147",
-      "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-      "url": "https://investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+      "id": "6aa43da7",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "url": "https://bbc.co.uk/news/articles/cqp88nw0nxyyo?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-21T12:40:14.000Z",
+      "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "038204b5",
+      "title": "Here are the biggest ETF holders of Anthropic as it joins Nasdaq-100",
+      "url": "https://seekingalpha.com/news/4685010-here-are-the-biggest-etf-holders-of-anthropic-as-it-joins-nasdaq-100?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
+      "source": "Seeking Alpha",
+      "sourceId": "seeking-alpha",
+      "publishedAt": "2026-12-21T12:24:38.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "4a8cccfb",
+      "title": "Nvidia’s troubles spur shareholder push for boardroom changes",
+      "url": "https://investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-21T06:42:21.000Z",
+      "publishedAt": "2026-12-21T12:18:24.000Z",
       "snippet": "",
       "authors": [
         "Reuters"
       ],
-      "panel": "cyber-safety",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "8bf34d46",
-      "title": "Nscale data center suffers collapse at Anthropic project site - report",
-      "url": "https://investing.com/news/stock-market-news/nscale-data-center-suffers-collapse-at-anthropic-project-site--report-93CH-5097497",
+      "id": "9d836e12",
+      "title": "Why is NVIDIA stock climbing today?",
+      "url": "https://investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5098008",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-21T06:12:49.000Z",
+      "publishedAt": "2026-12-21T12:05:04.000Z",
       "snippet": "",
       "authors": [
         "Investing.com"
       ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ad46d6c7",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+      "source": "Ars Technica",
+      "sourceId": "ars",
+      "publishedAt": "2026-12-21T12:00:51.000Z",
+      "snippet": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "authors": [
+        "Ashley Belanger"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "07b6772b",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "url": "https://wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "snippet": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "authors": [
+        "John Semley"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "54ba0e68",
+      "title": "Global chip stocks climb as Asian gains spark hopes for AI rebound",
+      "url": "https://investing.com/news/stock-market-news/global-chip-stocks-climb-as-asian-gains-spark-hopes-for-ai-rebound-5097734",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-21T11:50:39.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ac1993a6",
+      "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
+      "url": "https://marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-21T11:08:00.000Z",
+      "snippet": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+      "authors": [
+        "Nora Redmond"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e14a08ef",
+      "title": "When millionaires and billionaires say we should pay more tax, we’re called hypocrites. Well, so be it | Nick Marple",
+      "url": "https://theguardian.com/commentisfree/2026/dec/21/millionaires-billionaires-pay-more-tax-elon-musk-lewis-hamilton",
+      "source": "The Guardian — Politics",
+      "sourceId": "guardian-politics",
+      "publishedAt": "2026-12-21T11:00:32.000Z",
+      "snippet": "Elon Musk attacked Lewis Hamilton for being rich and addressing inequality. But why? Rich people who can speak out should do so ‘There are kids that are starving today when there’s a trillionaire out there today,” said Lewis Hamilton . “[There’s] more billionaires than ever before. There’s clearly plenty of money,…",
+      "authors": [
+        "Nick Marple"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "9e5959d0",
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "snippet": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "authors": [
+        "Molly Taft"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "abb199ec",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "snippet": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "authors": [
+        "Caroline Haskins"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f4c2fc3f",
+      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "url": "https://cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-21T10:55:35.000Z",
+      "snippet": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "dbba7ce2",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://bbc.co.uk/news/articles/ckqxxjdl92l7o?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-21T10:22:56.000Z",
+      "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "8be4c732",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "url": "https://cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-21T08:28:12.000Z",
+      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "aaf20bb5",
+      "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+      "url": "https://marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-21T08:26:00.000Z",
+      "snippet": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "authors": [
+        "Emily Bary"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "6b35ef9a",
+      "title": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race — Here’s Why She Sees AI Networking As A Trickier Bet Than Memory",
+      "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-nvda-avgo-2027-ai-race-ai-networking-trickier-bet-than-memory/cNdfzBrRa3T?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T06:22:03.000Z",
+      "snippet": "Beth Kindig sees 2027 as a pivotal year for AI networking, with major deployments expected within four to 12 months.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c45911fd",
+      "title": "Anthropic Wants To Control Who Builds AI With Claude — And Is Using It To Build Its Own Software Empire",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-wants-to-control-who-builds-ai-with-claude/cNdfU1cRa3b?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T05:53:40.000Z",
+      "snippet": "Anthropic will restrict its next Claude Opus from being used to develop other AI models.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "caf7b8a0",
+      "title": "‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against Its Debt",
+      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-coreweave-bankrupt-how-wall-street-bet-100m-debt/cNdfUg9Ra3G?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T05:49:19.000Z",
+      "snippet": "Eisman warned that an AI-driven credit crunch could trigger a recession and a deeper consumer crisis.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "560dd287",
+      "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing",
+      "url": "https://finance.yahoo.com/technology/ai/articles/trying-restrict-research-confuses-us-053455166.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T05:34:55.000Z",
+      "snippet": "Nvidia Corp. (NASDAQ:NVDA) has backed the growing backlash against Anthropic PBC’s (NASDAQ:ANT) decision to restrict external research access to future Claude models, joining Elon Musk and other technology leaders in defending open AI development. Nvidia Takes Jab At Anthropic Over Claude Research Restrictions On…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d849c80e",
+      "title": "Nvidia stock faces an $80 billion question",
+      "url": "https://thestreet.com/investing/stocks/nvidia-stock-faces-an-80-billion-question?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T05:03:00.000Z",
+      "snippet": "Behind booming chip sales lies one big catch.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -16381,16 +16606,35 @@
       "kind": "article"
     },
     {
-      "id": "8e5e08dc",
-      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-      "url": "https://marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-21T04:11:00.000Z",
-      "snippet": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
-      "authors": [
-        "Emily Bary"
-      ],
+      "id": "5e0a176f",
+      "title": "Advanced Micro Devices (AMD) Forms Enterprise AI And Hybrid Cloud Alliance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-forms-042151469.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T04:21:51.000Z",
+      "snippet": "Advanced Micro Devices (NasdaqGS:AMD) and Deloitte LLP announced a new AI and hybrid cloud alliance focused on enterprises. The collaboration combines AMD compute products with Deloitte consulting and integration services for AI and hybrid IT deployments. The alliance targets sectors such as financial services and…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "547eb034",
+      "title": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-compared-ai-labs-041327214.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T04:13:27.000Z",
+      "snippet": "Microsoft Corp. (NASDAQ:MSFT) CEO Satya Nadella warned that defenders cannot keep up as artificial intelligence makes cyberattacks cheaper and faster, and called for a structural edge to close the gap. Attackers Move Faster Than Fixes In a post on X Sunday, Nadella pointed to JPMorgan Chase & Co. CEO Jamie Dimon‘s…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c88706ce",
+      "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T03:42:04.000Z",
+      "snippet": "Investing.com -- Asian stocks edged higher on Monday, tracking Wall Street’s recovery as renewed optimism around artificial intelligence supported technology shares, while investors largely looked past fresh US efforts to restrict China’s access to advanced chips.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -16406,6 +16650,72 @@
       "kind": "article"
     },
     {
+      "id": "6da3178e",
+      "title": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-chips-rental-model-could-offer-substantially-more-attractive-economics-bernstein-says-as-ai-export-rules-face-house-test-on-monday/cNdfuYSRadM?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T03:31:09.000Z",
+      "snippet": "Bernstein said Nvidia would see several advantages over cloud players if it rented its own chips.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2e6ef49a",
+      "title": "Bernie Sanders Says 'Extraordinary Danger' to Humanity Demands AI Nationalization: Calls Out 'Irresponsible and Greedy Big Tech Oligarchs'",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bernie-sanders-says-extraordinary-danger-033004064.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T03:30:04.000Z",
+      "snippet": "Quick Read Sen. Bernie Sanders (I-Vt.) is calling for nationalizing the artificial intelligence industry, arguing that its rapid growth poses an extraordinary danger to society and that its benefits should extend beyond wealthy technology executives. Sanders amplified an argument from...",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "87eb2cbd",
+      "title": "OpenAI pauses experimental AI model after agents started pursuing their own goals",
+      "url": "https://finance.yahoo.com/markets/article/openai-pauses-expermitanal-ai-model-after-agents-started-pursuing-their-own-goals-025137558.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T02:51:37.000Z",
+      "snippet": "OpenAI pauses experimental AI model after agents prioritzied own goals.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bd3e9a87",
+      "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
+      "url": "https://fool.com/investing/2026/12/20/nvidia-stock-is-down-48-is-it-a-no-brainer-buy-at-usd125-or-a-value-trap?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T02:31:01.000Z",
+      "snippet": "Nvidia is a beaten-down stock, but is it worth buying?",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3e2ac6a9",
+      "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T02:20:58.000Z",
+      "snippet": "SpaceX called off Starship's major test, Nvidia got pulled deeper into Washington's chip fight, and Micron and Oracle served up record numbers with caveats.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "52ef28a5",
+      "title": "Citadel Turns ‘Bull-ai-sh’ On AI For First Time Since Summer – Sees AI Agents Driving 2027",
+      "url": "https://stocktwits.com/news-articles/markets/equity/citadel-turns-bull-ai-sh-on-ai-for-first-time-since-summer-sees-ai-agents-driving-2027/cNdfsuPRadn?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-21T02:20:48.000Z",
+      "snippet": "AI-related stocks’ valuations better reflect risks amid an improving fundamental picture.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "3214a75e",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "url": "https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -16416,17 +16726,6 @@
       "authors": [
         "Richard Lawler"
       ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "8be4c732",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "url": "https://cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-21T01:35:58.000Z",
-      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -16716,149 +17015,6 @@
       "kind": "article"
     },
     {
-      "id": "9e178659",
-      "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-jensen-huang-90-safe-ceo-after-testimony-dan-ives/cNdBAYRRada?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T06:05:48.000Z",
-      "snippet": "During a Bloomberg podcast, Ives cautioned that the political battle surrounding Nvidia is far from over and warned of tougher scrutiny and potential subpoenas.",
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "0b61eafc",
-      "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
-      "url": "https://fool.com/investing/2026/12/20/should-you-buy-nvidia-stock-before-jensen-huang-s-next-keynote-here-s-the-price-where-i-d-load-up?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T05:20:02.000Z",
-      "snippet": "Nvidia's stock moves after past GTC keynotes have been driven mostly by rates, tariffs, and AI-spending fears, not by the keynotes themselves.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "18782ca0",
-      "title": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
-      "url": "https://fool.com/investing/2026/12/20/the-5-biggest-risks-nvidia-faces-over-the-next-5-years?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T05:20:02.000Z",
-      "snippet": "Nvidia faces some big potential risks over the next several years.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "42070871",
-      "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
-      "url": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-043005569.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T04:30:05.000Z",
-      "snippet": "Quick Read Deepwater Asset Management’s Gene Munster has turned \"cautiously optimistic\" on Google after the company moved to restrict third-party AI agents, including Elon Musk’s Grok and Meta’s Muse, from accessing Gmail, Drive and other Workspace services. The new restrictions...",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "12e4a508",
-      "title": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
-      "url": "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T04:12:41.000Z",
-      "snippet": "Vistra has entered long-term power deals with Meta for 2,609 MW of carbon-free supply and joined a $2.3b Midland data center and generation campus with Diamondback and KKR's Helix Digital Infrastructure, tying its fleet more tightly to technology-driven demand. These commitments give Vistra greater revenue visibility…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "78e27c68",
-      "title": "Microsoft has a $33 billion business investors may overlook",
-      "url": "https://thestreet.com/investing/microsoft-has-a-33-billion-business-investors-may-overlook?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T03:33:00.000Z",
-      "snippet": "The software giant could benefit from a growing challenge facing businesses as they embrace artificial intelligence.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "b4c14a3e",
-      "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
-      "url": "https://fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T02:50:01.000Z",
-      "snippet": "The stock is down 40% from its all-time high.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "3a3fb202",
-      "title": "Wells Fargo resets Nvidia stock price target",
-      "url": "https://thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T02:47:00.000Z",
-      "snippet": "Here is what Wells Fargo says could happen to Nvidia shares next.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "04ec9619",
-      "title": "Broadcom CEO sends a strong warning to Nvidia investors",
-      "url": "https://thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T02:03:00.000Z",
-      "snippet": "Broadcom’s latest results tell one story. Its CEO’s comments add another.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "fc6325c4",
-      "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
-      "url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T01:39:17.000Z",
-      "snippet": "Some might point to the Nvidia scandal to make a case that capitalism has failed, but step back and you realize that our system, when left alone, does just fine.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "9541cfdb",
-      "title": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T01:30:04.000Z",
-      "snippet": "Quick Read Jim Cramer says he was caught off guard when Nvidia CEO Jensen Huang’s executive team reportedly urged the company to distance itself from the CNBC host. The episode highlights the growing tension between Nvidia’s public-facing leadership and influential...",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "b877c65f",
-      "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
-      "url": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T01:16:26.000Z",
-      "snippet": "Vistra shares have slid even as AI power demand surges, and Texas data center doubts are a big reason why. A reported Pennsylvania nuclear deal with a familiar customer could shift the story, but only if investors read the fine print correctly.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "ccaf335d",
-      "title": "Bank of America rethinks Anthropic stock ahead of 2027",
-      "url": "https://thestreet.com/investing/stocks/bank-of-america-rethinks-anthropic-stock-ahead-of-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T01:03:00.000Z",
-      "snippet": "Bank of America sizes up Anthropic stock, and one prediction carries most of the weight",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "1a9f5f82",
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
       "url": "https://bbc.co.uk/news/articles/cm0eve81dlxro?amp%3Bat_campaign=rss&at_medium=RSS",
@@ -16868,17 +17024,6 @@
       "snippet": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "authors": [],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "63e0635d",
-      "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-20T00:25:00.000Z",
-      "snippet": "Investing.com -- Yorkville Ives & Co. remains bullish on technology stocks heading into 2027, arguing that markets are pricing in an overly pessimistic outlook for artificial intelligence demand.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -18233,20 +18378,6 @@
       "kind": "article"
     },
     {
-      "id": "f366f144",
-      "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
-      "url": "https://marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-17T11:26:00.000Z",
-      "snippet": "Investors in bonds are getting far too little compensation for the risks they’re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
-      "authors": [
-        "Steve Goldstein"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "4e5e6812",
       "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
       "url": "https://cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
@@ -18297,18 +18428,6 @@
         "Kate Park"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "216837f3",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "url": "https://bbc.co.uk/news/articles/cq98xxl48wy6o?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-17T03:28:01.000Z",
-      "snippet": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "authors": [],
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -18729,17 +18848,6 @@
         "MIT Technology Review Insights"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "d1ee99c7",
-      "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-      "url": "https://cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-16T12:50:01.000Z",
-      "snippet": "Congress is grappling with the emerging threat of AI, as Democrats vow to make regulation a priority in the 120th Congress.",
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -21618,20 +21726,6 @@
       "kind": "article"
     },
     {
-      "id": "7d9ab5f4",
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "url": "https://wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-02T19:38:13.000Z",
-      "snippet": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-      "authors": [
-        "Will Knight"
-      ],
-      "panel": "research",
-      "kind": "article"
-    },
-    {
       "id": "6ba7e0cf",
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
@@ -21646,20 +21740,6 @@
       "kind": "article"
     },
     {
-      "id": "4f06a535",
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "url": "https://wired.com/story/deepfake-nude-ban-in-europe-not-working",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-02T16:53:30.000Z",
-      "snippet": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-      "authors": [
-        "Joel Khalili"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "033dae38",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -21667,20 +21747,6 @@
       "sourceId": "huggingface-blog",
       "publishedAt": "2026-12-02T15:06:47.000Z",
       "snippet": "",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "cc104002",
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "url": "https://wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-02T11:00:00.000Z",
-      "snippet": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-      "authors": [
-        "Anthony Lydgate"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21854,20 +21920,6 @@
         "Alex Shipps | MIT CSAIL"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "c847d19b",
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "url": "https://wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-01T20:42:45.000Z",
-      "snippet": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "authors": [
-        "Emily Mullin"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -22968,20 +23020,6 @@
         "Bwiza Gihana Deborah | Institute for Medical Engineering and Science"
       ],
       "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "b27a58b9",
-      "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-      "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "publishedAt": "2026-11-19T20:19:28.000Z",
-      "snippet": "Lawsuit: Over 99% of school system’s AI gun alerts were false positives.",
-      "authors": [
-        "Ashley Belanger"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
