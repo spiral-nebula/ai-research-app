@@ -1,6 +1,328 @@
 {
-  "generatedAt": "2026-12-22T12:37:04.331Z",
+  "generatedAt": "2026-12-22T18:32:03.828Z",
   "items": [
+    {
+      "id": "f7503384",
+      "title": "Factbox-AI firms seek to shape US rules before Democrats take control of Congress",
+      "url": "https://investing.com/news/stock-market-news/factboxai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress-5099917",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-22T18:12:54.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "a8ffa33a",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-22T18:00:43.000Z",
+      "snippet": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "authors": [
+        "Lily Hay Newman"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "dc08aaa1",
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "url": "https://marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-22T17:30:00.000Z",
+      "snippet": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "authors": [
+        "Steve Goldstein"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f4bca166",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+      "source": "Ars Technica",
+      "sourceId": "ars",
+      "publishedAt": "2026-12-22T17:20:26.000Z",
+      "snippet": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "authors": [
+        "Ashley Belanger"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "13ec3934",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "snippet": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "authors": [
+        "Sarah Perez"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "9039a17b",
+      "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+      "url": "https://marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-22T16:40:00.000Z",
+      "snippet": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
+      "authors": [
+        "Claudia Assis"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "3749bb76",
+      "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+      "url": "https://marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-22T16:25:00.000Z",
+      "snippet": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
+      "authors": [
+        "William Gavin"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ec751ba4",
+      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+      "url": "https://marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-22T16:10:00.000Z",
+      "snippet": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
+      "authors": [
+        "Andrew Keshner"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ca312fc1",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "source": "Google Research",
+      "sourceId": "google-research",
+      "publishedAt": "2026-12-22T15:57:40.000Z",
+      "snippet": "Machine Intelligence",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "2b1a870e",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "snippet": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "authors": [
+        "Sarah Perez"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "308ded90",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "snippet": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "authors": [
+        "Lucas Ropek"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "253341a2",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "snippet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "63308b5f",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
+      "snippet": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "authors": [
+        "Jagmeet Singh"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "8e90aea9",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
+      "snippet": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that…",
+      "authors": [
+        "Jess Weatherbed"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "c70a2b4a",
+      "title": "3 AI Beneficiaries With Big Buyback Plans and Something to Prove",
+      "url": "https://marketbeat.com/articles/3-ai-beneficiaries-with-big-buyback-plans-and-something-to-prove?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T13:10:00.000Z",
+      "snippet": "Cummins, Johnson Controls, and Ciena have authorized a combined $17 billion in buybacks after shares fell from highs, even as AI-driven data center demand boosts their sales and backlogs.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "054cff1a",
+      "title": "Nebius Bags $778M AI Computing Deal In Israel – Set To Offer Access To Nvidia’s AI Accelerators",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nebius-bags-778-m-ai-computing-deal-in-israel-set-to-offer-access-to-nvidia-s-ai-accelerators/cNdhiccRa4M?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T13:00:48.000Z",
+      "snippet": "Nebius will offer access to advanced GPUs manufactured by Nvidia for 6 years.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "37d565ec",
+      "title": "CoreWeave Expands Data Center Security With Wireless Intrusion Detection",
+      "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-expands-data-center-security-130000062.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "snippet": "LIVINGSTON, N.J., December 22, 2026--CoreWeave, Inc. (Nasdaq: CRWV), The Essential Cloud for AI®, today announced a relationship with Bastille to implement wireless intrusion detection systems (WIDS) in select data center locations. The capability will extend CoreWeave’s physical and logical security offering with…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bab148db",
+      "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+      "url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "snippet": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "130201aa",
+      "title": "LG ELECTRONICS EXPANDS AUTOMOTIVE SOFTWARE COLLABORATION WITH GOOGLE",
+      "url": "https://finance.yahoo.com/technology/articles/lg-electronics-expands-automotive-software-130000535.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "snippet": "Global mobility innovator LG Electronics is expanding its strategic collaboration with Google to bring automotive software capabilities to LG's automotive platforms. The two companies are implementing and testing in-vehicle features, including 3D rendering and Gemini app functionality. LG plans to present the…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "fdffe944",
+      "title": "Nvidia Stock: Bargain or Governance Trap?",
+      "url": "https://trefis.com/stock/nvda/articles/637441/nvidia-stock-bargain-or-governance-trap/2026-12-22?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T12:53:59.000Z",
+      "snippet": "Nvidia's (NVDA) revenue more than doubled, yet the stock fell 24.3% in 2026 through December 18, the weakest of the Magnificent Seven. A $10,000 investment on January 1 was worth about $7,600.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "81464576",
+      "title": "‘I Let You Down,’ Jensen Huang Just Told Nvidia Employees. The Same Day, Investors Got a Warning From Washington. The First 5 Times Chip Export Rules Tightened, the Stock Was Higher a Year Later",
+      "url": "https://247wallst.com/investing/2026/12/22/i-let-you-down-jensen-huang-just-told-nvidia-employees-the-same-day-investors-got-a-warning-from-washington-the-first-5-times-chip-export-rules-tightened-the-stock-was-higher-a-year-later?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T12:52:00.000Z",
+      "snippet": "Jensen Huang told Nvidia employees 'I let you down' on the day the House passed a chip export control bill 331 to 0. What the bill does, what the stock did after the first five crackdowns, and the math for a holder with 1,000 shares.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3e0b855a",
+      "title": "How Far Could Oracle Stock Fall If Cash Arrives Late?",
+      "url": "https://trefis.com/stock/orcl/articles/637561/how-far-could-oracle-stock-fall-if-cash-arrives-late/2026-12-22?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T12:50:32.000Z",
+      "snippet": "Oracle is spending on AI data centers far faster than its business brings in cash, and it has told investors when it expects that to change. If you own the stock, the worry worth sizing is what happens if the cash arrives later than planned. The shares have already lost about a third of their value over the past…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "4071b69f",
+      "title": "Self-improving AI to arrive by next summer, Anthropic expects",
+      "url": "https://uk.finance.yahoo.com/news/self-improving-ai-arrive-next-124844814.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T12:48:44.000Z",
+      "snippet": "AI that can independently build more powerful models of itself could arrive as soon as next summer, according to executives at Anthropic.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e74d69d5",
+      "title": "Meta Is Up 18% in a Month and Has 55 Buy Ratings With Just One Sell. Here’s What Wall Street Expects",
+      "url": "https://247wallst.com/investing/2026/12/22/meta-is-up-18-in-a-month-and-has-55-buy-ratings-with-just-one-sell-heres-what-wall-street-expects?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T12:46:02.000Z",
+      "snippet": "Meta's rally has Wall Street almost unanimous, yet soaring capex, negative free cash flow, and regulators in Brussels threaten the story. One new AI product may decide whether the bulls or the bears are right.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "56b2816a",
+      "title": "Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big Share of It",
+      "url": "https://247wallst.com/investing/2026/12/22/sundar-pichai-and-mark-zuckerberg-are-spending-125-billion-broadcom-is-collecting-a-big-share-of-it?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T12:39:08.000Z",
+      "snippet": "Alphabet and Meta are each spending record sums on AI, and one chip designer sits behind both budgets. The rally has already been big, though, and the customers' own cash flows are starting to look strained. Is there still room to run?",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "0c7d5ca6",
+      "title": "Latest News In Cloud AI - Golden Sun Boosts AI Growth With $30M Investment",
+      "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-cloud-ai-golden-123743910.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-22T12:37:43.000Z",
+      "snippet": "Golden Sun Technology Group Limited has announced the receipt of $30 million in strategic private placement proceeds, aimed at enhancing its artificial intelligence strategy. The capital infusion will accelerate the commercialization of the company's AI-driven initiatives, notably the DreamMirror AI Agent Platform,…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "cf577d82",
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -24,20 +346,6 @@
       "kind": "article"
     },
     {
-      "id": "d894c060",
-      "title": "Analysis-Chastened by the US midterms, data center industry tries to win over wary Americans",
-      "url": "https://investing.com/news/stock-market-news/analysischastened-by-the-us-midterms-data-center-industry-tries-to-win-over-wary-americans-5099958",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-22T11:42:41.000Z",
-      "snippet": "",
-      "authors": [
-        "Reuters"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "aa3c75e7",
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
       "url": "https://wired.com/story/expired-tired-wired-hollywood-ai",
@@ -52,17 +360,17 @@
       "kind": "article"
     },
     {
-      "id": "b003ed90",
-      "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "url": "https://marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-22T10:57:00.000Z",
-      "snippet": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating.",
+      "id": "6e18e6c1",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-22T10:41:22.000Z",
+      "snippet": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties…",
       "authors": [
-        "Steve Goldstein"
+        "Jess Weatherbed"
       ],
-      "panel": "stock-market",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -76,7 +384,21 @@
       "authors": [
         "Daniel Grushkin"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0a502344",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source": "MIT News",
+      "sourceId": "mit-news",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "snippet": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "authors": [
+        "Zach Winn | MIT News"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -36947,6 +37269,17 @@
       "kind": "article"
     },
     {
+      "id": "ae6cd36f",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "snippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "e04afe59",
       "title": "OpenAI offers some partners advanced AI models unavailable to public",
       "url": "https://finance.yahoo.com/technology/ai/articles/openai-offers-partners-advanced-ai-235902522.html?.tsrc=rss",
@@ -37061,17 +37394,6 @@
       "kind": "article"
     },
     {
-      "id": "7e34b703",
-      "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-      "url": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T22:20:15.000Z",
-      "snippet": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "68cd3f29",
       "title": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths",
       "url": "https://finance.yahoo.com/technology/ai/articles/tenable-demonstrates-power-anthropic-claude-221900909.html?.tsrc=rss",
@@ -37080,17 +37402,6 @@
       "publishedAt": "2026-12-21T22:19:00.000Z",
       "snippet": "In Tenable’s early testing, Claude Opus 5.6 ranked dangerous attack paths more accurately and in a fraction of the steps than other Anthropic models evaluated Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize and Disrupt Critical Cyber Attack Paths Tenable Demonstrates the Power of…",
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "e2347f20",
-      "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters.",
-      "url": "https://fool.com/investing/2026/12/21/micron-moving-beyond-memory-chips-custom-hbm-why-matters?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T22:09:02.000Z",
-      "snippet": "Micron is moving beyond selling memory chips and developing customized HBM solutions with major AI customers. Could this make its products harder to replace and transform its long-term business economics?",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -37240,20 +37551,6 @@
       "kind": "article"
     },
     {
-      "id": "bf272a50",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-21T20:00:00.000Z",
-      "snippet": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "authors": [
-        "Quentin Fottrell"
-      ],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
       "id": "bbd5a17f",
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
@@ -37278,7 +37575,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37292,7 +37589,7 @@
       "authors": [
         "Hayden Field"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37307,17 +37604,6 @@
       "kind": "article"
     },
     {
-      "id": "21bb0057",
-      "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
-      "url": "https://fool.com/investing/2026/12/21/prediction-this-artificial-intelligence-ai-chipmaker-will-be-the-top-performing-semiconductor-stock-in-2027-hint-it-s-not-nvidia?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T18:20:02.000Z",
-      "snippet": "Micron's $71 billion stock buyback program could unlock a powerful earnings growth catalyst that Wall Street is overlooking.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "fca6b76b",
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
@@ -37328,29 +37614,7 @@
       "authors": [
         "Rebecca Bellan"
       ],
-      "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "8a7e08be",
-      "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
-      "url": "https://fool.com/investing/2026/12/21/nvidia-vs-broadcom-which-is-the-better-ai-chip-stock-for-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T18:12:59.000Z",
-      "snippet": "Nvidia looks like a mess right now.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "003da63e",
-      "title": "What Supermicro's Petascale Storage Launch Means For Shareholders",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/supermicros-petascale-storage-launch-means-181127147.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T18:11:27.000Z",
-      "snippet": "Super Micro Computer recently introduced a Petascale all-flash storage server powered by AMD EPYC 9005 Series processors, packing up to 160 NVMe SSDs and about 20PB of raw capacity into a 4U chassis for AI, analytics, and data warehousing workloads. The new system targets power and space constrained AI data centers,…",
-      "panel": "stock-market",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37365,94 +37629,6 @@
         "Tim Fernholz"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "8b23103d",
-      "title": "Can Anthropic's numbers justify its valuation hype?",
-      "url": "https://finance.yahoo.com/video/can-anthropics-numbers-justify-its-valuation-hype-180516238.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T18:05:16.000Z",
-      "snippet": "Tema ETFs Chief Investment Strategist Paisley Nardini joins Market Hang to examine Anthropic's (ANT) rapid stock gains, lofty valuation, and revenue projections, warning that soaring share prices are raising the bar for the AI giant to deliver on Wall Street's expectations. Today's Market Hang panels include Yahoo…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "21e4168f",
-      "title": "Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry?",
-      "url": "https://247wallst.com/investing/2026/12/21/jeff-bezos-calls-ai-a-bubble-while-amazon-spends-77-billion-a-quarter-should-shareholders-worry?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T18:03:53.000Z",
-      "snippet": "Bezos says AI is an industrial bubble, yet Amazon keeps pouring record money into data centers and burning cash to do it. One cloud number and one looming risk decide whether shareholders should cheer or flinch.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "367d8e85",
-      "title": "Anthropic's AI Hiring Spree Sends Signal to Stock Investors",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-ai-hiring-spree-sends-175942407.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T17:59:42.000Z",
-      "snippet": "Silicon Valley's biggest challenge extends well beyond computing power.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "17fcc59c",
-      "title": "Cathie Wood’s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-      "url": "https://247wallst.com/investing/2026/12/21/cathie-woods-ark-boosted-its-amd-stake-by-14-in-two-weeks-the-chip-stock-just-fell-3-today-after-an-18-weekly-surge?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T17:58:28.000Z",
-      "snippet": "While ARK quietly loaded up on AMD and dumped nearly half its NVIDIA shares, a record quarter and a red-hot rally collided with rising rates. Why is Cathie Wood leaning toward the challenger, and what could trip it up?",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "6d8b871f",
-      "title": "Top Bank Picks Palantir, Microsoft and Other 3 as AI Winners for 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T17:54:29.000Z",
-      "snippet": "Yorkville Ives Names 5 Tech Stocks Poised to Win Big From the Next AI Boom",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "97d5ddf1",
-      "title": "Tom Gardner Thinks Anthropic Stock Can Top $250 Within 5 Years",
-      "url": "https://fool.com/investing/2026/12/21/tom-gardner-thinks-anthropic-stock-can-top-usd250-within-5-years?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T17:53:33.000Z",
-      "snippet": "The biggest winners of the internet boom weren't the companies that built its infrastructure. The Motley Fool's CEO sees a similar opportunity emerging with artificial intelligence.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "676abf64",
-      "title": "Billionaire has blunt response to Timothée Chalamet’s AI warning",
-      "url": "https://thestreet.com/crypto/markets/billionaire-has-blunt-response-to-timothee-chalamets-ai-warning?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T17:52:20.000Z",
-      "snippet": "Gemini co-founder Cameron Winklevoss accused supporters of AI regulation of promoting a campaign designed to benefit Anthropic.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "93e9a9d0",
-      "title": "Grieve Says “95% of Sales Engineers” at Trane Skip Data Centers. An AI Pullback Would Hit It Less Than Vertiv",
-      "url": "https://tikr.com/blog/grieve-says-95-of-sales-engineers-at-trane-skip-data-centers-an-ai-pullback-would-hit-it-less-than-vertiv?.tsrc=rss&tlnk=yf-261221-r64pfww9",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-21T17:51:11.000Z",
-      "snippet": "Key TakeawaysKyle Grieve said on We Study Billionaires that about 95% of Trane Technologies’ sales engineers don’t target data center accounts, a figure CEO Dave Regnery gave on Trane’s first-quarter call. That leaves Trane’s core business far less tied to AI spending than Vertiv’s, whose revenue doubled from 2021 to…",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -37578,7 +37754,7 @@
       "authors": [
         "Aditya Mehta"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37589,7 +37765,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-21T14:00:00.000Z",
       "snippet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37699,20 +37875,6 @@
       "kind": "article"
     },
     {
-      "id": "9e5959d0",
-      "title": "Why People Hate Data Centers This Time Around",
-      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "snippet": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "authors": [
-        "Molly Taft"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "abb199ec",
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
@@ -37722,6 +37884,20 @@
       "snippet": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
       "authors": [
         "Caroline Haskins"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "9e5959d0",
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "snippet": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "authors": [
+        "Molly Taft"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -37809,7 +37985,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "snippet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37820,7 +37996,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "snippet": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37842,7 +38018,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "snippet": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37853,7 +38029,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "snippet": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -37983,7 +38159,7 @@
       "publishedAt": "2026-12-19T23:05:29.000Z",
       "snippet": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
       "authors": [],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38011,7 +38187,7 @@
       "authors": [
         "Anthony Ha"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38184,7 +38360,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-18T22:05:00.000Z",
       "snippet": "Machine Intelligence",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38284,7 +38460,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-18T19:40:00.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38323,7 +38499,7 @@
       "authors": [
         "Emily Mullin, Wired.com"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38334,7 +38510,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-18T16:53:57.000Z",
       "snippet": "Health & Bioscience",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38359,7 +38535,7 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-12-18T16:00:00.000Z",
       "snippet": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38401,7 +38577,7 @@
       "authors": [
         "Zach Winn | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38449,7 +38625,7 @@
       "authors": [
         "Robert Hart"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38460,7 +38636,7 @@
       "sourceId": "cnbc-tech",
       "publishedAt": "2026-12-18T12:36:59.000Z",
       "snippet": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38478,20 +38654,6 @@
       "kind": "article"
     },
     {
-      "id": "78a1d23a",
-      "title": "AI profits are ‘on steroids,’ and bad news is around the corner if there’s a decline in spending, says famed short seller",
-      "url": "https://marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-18T11:40:00.000Z",
-      "snippet": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
-      "authors": [
-        "Nora Redmond"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "50eed5e9",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
@@ -38499,7 +38661,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-18T11:30:00.000Z",
       "snippet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38527,7 +38689,7 @@
       "authors": [
         "Tess Owen, Maddy Varner"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38561,7 +38723,7 @@
       "publishedAt": "2026-12-18T07:06:04.000Z",
       "snippet": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "authors": [],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -38607,6 +38769,28 @@
       "kind": "article"
     },
     {
+      "id": "62e08045",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "snippet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f710c0bd",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "snippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "c1f5bc6b",
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
@@ -38626,28 +38810,6 @@
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "snippet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "62e08045",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "snippet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "f710c0bd",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "snippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -38761,7 +38923,7 @@
       "authors": [
         "Alex Shipps | MIT CSAIL"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39079,7 +39241,7 @@
       "authors": [
         "Nilay Patel"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39240,7 +39402,7 @@
       "authors": [
         "Michelle Kim"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39304,7 +39466,7 @@
       "sourceId": "huggingface-blog",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39326,7 +39488,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "snippet": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39362,7 +39524,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-16T21:50:44.000Z",
       "snippet": "Earth AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39486,20 +39648,6 @@
       "kind": "article"
     },
     {
-      "id": "a0bb8ab7",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-16T15:54:58.000Z",
-      "snippet": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "authors": [
-        "Rebecca Bellan"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "5b7d3125",
       "title": "Photoshop and Lightroom will let you disable generative AI",
       "url": "https://theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
@@ -39509,34 +39657,6 @@
       "snippet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who…",
       "authors": [
         "Jess Weatherbed"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "acfb52f2",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-16T15:34:04.000Z",
-      "snippet": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "authors": [
-        "Ivan Mehta"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "74d85537",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "snippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "authors": [
-        "Ivan Mehta"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -39552,7 +39672,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39566,7 +39686,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39608,7 +39728,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39674,20 +39794,6 @@
       "snippet": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
       "authors": [
         "Paresh Dave"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "6192ad76",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-16T03:42:00.000Z",
-      "snippet": "The Muse app will be available only on iOS in India at launch.",
-      "authors": [
-        "Jagmeet Singh"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -39770,7 +39876,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-15T20:59:00.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -39919,7 +40025,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-15T17:53:30.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40008,7 +40114,7 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-12-15T15:00:00.000Z",
       "snippet": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40086,7 +40192,7 @@
       "authors": [
         "Pulkit Agrawal"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40163,7 +40269,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "snippet": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40174,7 +40280,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "snippet": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40185,7 +40291,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "snippet": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40196,7 +40302,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T20:00:00.000Z",
       "snippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40252,7 +40358,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40274,7 +40380,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "snippet": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40288,7 +40394,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40316,7 +40422,7 @@
       "authors": [
         "Mark Russinovich"
       ],
-      "panel": "research",
+      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -40330,7 +40436,7 @@
       "authors": [
         "Joey Conway"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40372,7 +40478,7 @@
       "authors": [
         "Emma Roth"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40411,7 +40517,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T12:00:00.000Z",
       "snippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40467,17 +40573,6 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "2f9ec96d",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "snippet": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -40500,6 +40595,17 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "snippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "2f9ec96d",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "snippet": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -40542,7 +40648,7 @@
       "authors": [
         "Justine Calma"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40637,7 +40743,7 @@
       "authors": [
         "Tariq Shaukat"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40648,20 +40754,6 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-11T17:00:02.000Z",
       "snippet": "Health & Bioscience",
-      "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "c2c7a3f8",
-      "title": "The minimalist phones are starting to figure it out",
-      "url": "https://theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-11T15:00:00.000Z",
-      "snippet": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-      "authors": [
-        "David Pierce"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -40677,20 +40769,6 @@
       "kind": "article"
     },
     {
-      "id": "bc2cddd8",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "url": "https://theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-11T13:00:00.000Z",
-      "snippet": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-      "authors": [
-        "Allison Johnson"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "acfdc6e0",
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "url": "https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
@@ -40701,7 +40779,7 @@
       "authors": [
         "Microsoft Research Team"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40873,7 +40951,7 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "snippet": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -40981,7 +41059,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41047,7 +41125,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "snippet": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41086,7 +41164,7 @@
       "authors": [
         "Stefanie Koperniak | Institute for Data, Systems, and Society"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41142,7 +41220,7 @@
       "authors": [
         "Jennifer Chu | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41175,7 +41253,7 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "snippet": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41189,7 +41267,7 @@
       "authors": [
         "Rachel Gordon | MIT CSAIL"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41200,7 +41278,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-09T16:00:00.000Z",
       "snippet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41214,7 +41292,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41228,7 +41306,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41284,7 +41362,7 @@
       "authors": [
         "Abby Abazorius | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41298,7 +41376,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41309,7 +41387,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "snippet": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41323,7 +41401,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41345,7 +41423,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "snippet": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41368,7 +41446,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-08T22:34:04.000Z",
       "snippet": "Climate & Sustainability",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41382,7 +41460,7 @@
       "authors": [
         "School of Science"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41511,7 +41589,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41589,7 +41667,7 @@
       "authors": [
         "Isabella Ward"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41636,7 +41714,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "snippet": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41664,7 +41742,7 @@
       "authors": [
         "Ming-Yu Liu"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41692,7 +41770,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41703,7 +41781,7 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-12-07T18:00:00.000Z",
       "snippet": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41745,7 +41823,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41759,7 +41837,7 @@
       "authors": [
         "Will Douglas Heaven"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41781,7 +41859,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "snippet": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41831,7 +41909,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-12-05T00:00:00.000Z",
       "snippet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41880,7 +41958,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-04T16:05:00.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41919,7 +41997,7 @@
       "authors": [
         "Isabella Ward"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -41952,7 +42030,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "snippet": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42008,7 +42086,7 @@
       "authors": [
         "Lucie McCormick | Abdul Latif Jameel Clinic for Machine Learning in Health"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42036,7 +42114,7 @@
       "authors": [
         "Cara Giaimo | MIT Laboratory for Information and Decision Systems"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42086,7 +42164,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-03T17:11:00.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42147,7 +42225,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42160,20 +42238,6 @@
       "snippet": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.…",
       "authors": [
         "MIT Technology Review Insights"
-      ],
-      "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "b6ef694e",
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "url": "https://wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "snippet": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-      "authors": [
-        "Jason Parham"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -42197,7 +42261,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-03T12:00:00.000Z",
       "snippet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42233,7 +42297,7 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-02T20:00:00.000Z",
       "snippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42305,7 +42369,7 @@
       "authors": [
         "NVIDIA Writers"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42338,7 +42402,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "snippet": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42394,7 +42458,7 @@
       "authors": [
         "Benjamin Daniel | School of Humanities, Arts, and Social Sciences"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42408,7 +42472,7 @@
       "authors": [
         "Alex Shipps | MIT CSAIL"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42434,7 +42498,7 @@
       "authors": [
         "Dan Goodin"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42460,7 +42524,7 @@
       "authors": [
         "Ian Buck"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42471,7 +42535,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-01T17:01:46.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42482,7 +42546,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-01T16:58:29.000Z",
       "snippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42496,7 +42560,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42510,7 +42574,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42535,7 +42599,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42549,7 +42613,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42591,7 +42655,7 @@
       "authors": [
         "Chris Porter"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42605,7 +42669,7 @@
       "authors": [
         "Rory Kelleher"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42647,7 +42711,7 @@
       "authors": [
         "Kari Briski"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42661,7 +42725,7 @@
       "authors": [
         "Sam Stanwyck"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42717,7 +42781,7 @@
       "authors": [
         "Amanda Stoll DiCristofaro | MIT.nano"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42742,7 +42806,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-30T19:25:53.000Z",
       "snippet": "Climate & Sustainability",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42756,7 +42820,7 @@
       "authors": [
         "Will Douglas Heaven"
       ],
-      "panel": "research",
+      "panel": "politics",
       "kind": "article"
     },
     {
@@ -42770,7 +42834,7 @@
       "authors": [
         "Kyle Orland"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42784,7 +42848,7 @@
       "authors": [
         "Ayush Gupta, Hima Varshini Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42809,7 +42873,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42831,7 +42895,7 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-11-30T15:00:00.000Z",
       "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42859,7 +42923,7 @@
       "authors": [
         "Greater Zurich Area"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42895,7 +42959,7 @@
       "authors": [
         "Grace Huckins"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42909,7 +42973,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42955,7 +43019,7 @@
       "sourceId": "huggingface-blog",
       "publishedAt": "2026-11-26T11:37:17.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -42977,7 +43041,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-25T17:10:27.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43019,7 +43083,7 @@
       "authors": [
         "Matthew King"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43030,7 +43094,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "snippet": "How we migrated our Messages API from Python to Rust.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43068,7 +43132,7 @@
       "authors": [
         "Alex Shipps | MIT CSAIL"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43104,7 +43168,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-24T13:07:53.000Z",
       "snippet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43158,7 +43222,7 @@
       "authors": [
         "Rubina Veerakone | McGovern Institute for Brain Research"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43172,7 +43236,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43183,7 +43247,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-23T17:21:12.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43197,7 +43261,7 @@
       "authors": [
         "NVIDIA Writers"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43219,7 +43283,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-23T16:59:40.000Z",
       "snippet": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43237,20 +43301,6 @@
       "kind": "article"
     },
     {
-      "id": "a53dc049",
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai",
-      "source": "Ars Technica",
-      "sourceId": "ars",
-      "publishedAt": "2026-11-23T12:00:00.000Z",
-      "snippet": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "authors": [
-        "Ryan Whitwam"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "4953a709",
       "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
       "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
@@ -43261,7 +43311,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43272,7 +43322,7 @@
       "sourceId": "huggingface-blog",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43283,7 +43333,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "snippet": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43294,7 +43344,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-20T23:30:30.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43308,7 +43358,7 @@
       "authors": [
         "Lauren Hinkel | MIT-IBM Computing Research Lab"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43336,7 +43386,7 @@
       "authors": [
         "David Chandler | Laboratory for Information and Decision Systems"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43362,7 +43412,7 @@
       "authors": [
         "Grace Huckins"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43376,7 +43426,7 @@
       "authors": [
         "Jennifer Chu | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43423,7 +43473,7 @@
       "authors": [
         "Bwiza Gihana Deborah | Institute for Medical Engineering and Science"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43434,7 +43484,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-19T20:03:00.000Z",
       "snippet": "Quantum",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43487,7 +43537,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43534,7 +43584,7 @@
       "sourceId": "huggingface-blog",
       "publishedAt": "2026-11-18T19:54:56.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43548,7 +43598,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43584,7 +43634,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43612,7 +43662,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43626,7 +43676,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43684,7 +43734,7 @@
       "authors": [
         "Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43698,7 +43748,7 @@
       "authors": [
         "MIT Technology Review"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43726,7 +43776,7 @@
       "authors": [
         "Brian Caulfield"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43754,7 +43804,7 @@
       "authors": [
         "Abby Abazorius | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43768,7 +43818,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43779,7 +43829,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "snippet": "Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43793,7 +43843,7 @@
       "authors": [
         "Allen Bourgoyne"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43821,7 +43871,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43835,7 +43885,7 @@
       "authors": [
         "Aaron J. Li, Weijia Xu, Chandan Singh, Jeevana Priya Inala, Bin Yu, Ion Stoica, Michel Galley, Jianfeng Gao"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43849,7 +43899,7 @@
       "authors": [
         "Sudhi Sinha"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43877,7 +43927,7 @@
       "authors": [
         "Sam Stanwyck"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43891,7 +43941,7 @@
       "authors": [
         "Shruti Koparkar"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43905,7 +43955,7 @@
       "authors": [
         "Kibibi Moseley"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43919,7 +43969,7 @@
       "authors": [
         "Brett Murray"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43933,7 +43983,7 @@
       "authors": [
         "Dan Ernst"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43958,7 +44008,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -43994,7 +44044,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "snippet": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
-      "panel": "research",
+      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -44005,7 +44055,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-13T20:47:18.000Z",
       "snippet": "Education Innovation",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44019,7 +44069,7 @@
       "authors": [
         "NVIDIA Writers"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44033,7 +44083,7 @@
       "authors": [
         "Zach Winn | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44047,7 +44097,7 @@
       "authors": [
         "Zach Winn | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44058,7 +44108,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "snippet": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44072,7 +44122,7 @@
       "authors": [
         "Anson Ho"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44086,7 +44136,7 @@
       "authors": [
         "Kylie Foy | MIT Lincoln Laboratory"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44100,7 +44150,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44161,7 +44211,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44183,7 +44233,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-11T19:54:00.000Z",
       "snippet": "Health & Bioscience",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44277,7 +44327,7 @@
       "sourceId": "huggingface-blog",
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44305,7 +44355,7 @@
       "authors": [
         "Dimitris Papailiopoulos"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44374,7 +44424,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-10T11:13:04.000Z",
       "snippet": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44388,7 +44438,7 @@
       "authors": [
         "Anne Trafton | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44432,7 +44482,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-09T20:29:39.000Z",
       "snippet": "Natural Language Processing",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44457,7 +44507,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44471,7 +44521,7 @@
       "authors": [
         "Grace Huckins"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44485,7 +44535,7 @@
       "authors": [
         "Sasa Docca"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44499,7 +44549,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44580,7 +44630,7 @@
       "authors": [
         "Amr Elmeleegy"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44594,7 +44644,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44608,7 +44658,7 @@
       "authors": [
         "Jennifer Chu | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44633,7 +44683,7 @@
       "authors": [
         "David L. Chandler | Department of Chemical Engineering"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44658,7 +44708,7 @@
       "authors": [
         "Soma Velayutham"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44672,7 +44722,7 @@
       "authors": [
         "Grace Huckins"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44694,7 +44744,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "snippet": "In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44705,7 +44755,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "snippet": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44738,7 +44788,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-05T16:01:08.000Z",
       "snippet": "Health & Bioscience",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44752,7 +44802,7 @@
       "authors": [
         "Alex Lavaee, Matthai Philipose"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44777,7 +44827,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44788,7 +44838,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "snippet": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44802,7 +44852,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44813,7 +44863,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-11-04T18:07:05.000Z",
       "snippet": "Data Mining & Modeling",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44827,7 +44877,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44838,21 +44888,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "snippet": "We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.",
-      "panel": "research",
-      "kind": "article"
-    },
-    {
-      "id": "9d848446",
-      "title": "Building connections across the research infrastructure",
-      "url": "https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
-      "source": "MIT News",
-      "sourceId": "mit-news",
-      "publishedAt": "2026-11-03T19:30:00.000Z",
-      "snippet": "MIT.nano and the Northeast Microelectronics Coalition gathered facility leaders and technology professionals from across the nation to explore ways to make shared-access facilities more connected.",
-      "authors": [
-        "MIT.nano"
-      ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44877,7 +44913,7 @@
       "authors": [
         "Weishung Liu, Mike Walker"
       ],
-      "panel": "research",
+      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -44902,7 +44938,7 @@
       "authors": [
         "Amit Katwala"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44916,7 +44952,7 @@
       "authors": [
         "James O'Donnell"
       ],
-      "panel": "research",
+      "panel": "politics",
       "kind": "article"
     },
     {
@@ -44941,7 +44977,7 @@
       "authors": [
         "Leda Zimmerman | MIT Energy Initiative"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44966,7 +45002,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -44980,7 +45016,7 @@
       "authors": [
         "Affan Syed"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45008,7 +45044,7 @@
       "authors": [
         "Grace Huckins"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45022,7 +45058,7 @@
       "authors": [
         "Alex Ouyang | Abdul Latif Jameel Clinic for Machine Learning in Health"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45036,7 +45072,7 @@
       "authors": [
         "Amanda Moore | Jane Halpern | MIT Laboratory for Information and Decision Systems | Department of Electrical Engineering and Computer Science"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45050,7 +45086,7 @@
       "authors": [
         "Abby Abazorius | MIT News"
       ],
-      "panel": "research",
+      "panel": "politics",
       "kind": "article"
     },
     {
@@ -45075,7 +45111,7 @@
       "authors": [
         "Somya Chatterjee, Harshita Sahijwani, Min Chen, Sushmitha Rajeswari Muppa, Dayquan Julienne, Irene Shaffer, Chandra Inguva, Jenny Chen, Minha Hwang, Sam Ade Jacobs"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45089,7 +45125,7 @@
       "authors": [
         "Sowbhagya Suresh"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45114,7 +45150,7 @@
       "authors": [
         "Madhulika Srikumar, Claire Leibowicz"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45128,7 +45164,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45153,7 +45189,7 @@
       "authors": [
         "MIT Technology Review Insights"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45167,7 +45203,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45178,7 +45214,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "snippet": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45189,7 +45225,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-27T17:35:00.000Z",
       "snippet": "Education Innovation",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45214,7 +45250,7 @@
       "authors": [
         "Michael MacKenzie"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45236,7 +45272,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-27T00:00:00.000Z",
       "snippet": "As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code. On each key decision, we randomly assigned which of two defensible…",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45269,7 +45305,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-23T18:51:33.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45283,7 +45319,7 @@
       "authors": [
         "Adam Zewe | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45294,7 +45330,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "snippet": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45308,7 +45344,7 @@
       "authors": [
         "Chenglong Wang, Yuwei Xiao, Alper Sarikaya, Michel Galley, Chris Quirk, Jianfeng Gao"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45341,7 +45377,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "snippet": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45352,7 +45388,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "snippet": "Formal verification can prove that code is free of certain bugs, but historically it has only been feasible for small codebases. With AI models, however, this is beginning to change. Here, we used Claude to prove security properties in over one hundred real-world open-source libraries over the span of a few weeks.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45363,7 +45399,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-21T16:23:53.000Z",
       "snippet": "Health & Bioscience",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45396,7 +45432,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "snippet": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45418,7 +45454,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "snippet": "We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45432,7 +45468,7 @@
       "authors": [
         "Zach Winn | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45454,7 +45490,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-16T18:11:00.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45468,7 +45504,7 @@
       "authors": [
         "Zach Winn | MIT News"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45479,7 +45515,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "snippet": "We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45490,7 +45526,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "snippet": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45501,7 +45537,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "snippet": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45512,7 +45548,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "snippet": "We gave Claude plain-language specifications for eight quantum circuits, along with an automated evaluator to check and score its designs. Working largely on its own, Claude improved on the best published circuits, in some cases by an order of magnitude or more, which could bring practical quantum computers closer…",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45523,7 +45559,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "snippet": "How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45556,7 +45592,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-14T16:14:00.000Z",
       "snippet": "Earth AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45567,7 +45603,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-14T16:14:00.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45578,7 +45614,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-14T16:14:00.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45655,7 +45691,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "snippet": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45669,7 +45705,7 @@
       "authors": [
         "Ke Yang, Chenglong Wang, Michel Galley, Jeevana Priya Inala, ChengXiang Zhai, Jianfeng Gao"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45691,7 +45727,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-12T00:00:00.000Z",
       "snippet": "Our experiments suggest that small AI models may be only months away from being capable enough to self-replicate on commercial IoT devices, like Android TVs and smart ovens.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45702,7 +45738,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-09T00:00:00.000Z",
       "snippet": "This report describes examples of unintended model actions we’ve observed during evaluations and internal use of Claude.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45735,7 +45771,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-08T00:00:00.000Z",
       "snippet": "Brice Ménard, an astrophysicist at Johns Hopkins University and a researcher at Anthropic, explains how he worked with Claude Science to produce the first complete map of the sky in UV light.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45746,7 +45782,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-08T00:00:00.000Z",
       "snippet": "We’re making available OSS Scanner, an opt-in vulnerability scanner for the open-source ecosystem that’s informed by our experience using Claude to find vulnerabilities during Project Glasswing.",
-      "panel": "research",
+      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -45757,7 +45793,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-07T20:19:57.000Z",
       "snippet": "",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45771,7 +45807,7 @@
       "authors": [
         "Zhiyuan He, Yuqing Yang"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45818,7 +45854,7 @@
       "authors": [
         "Chad Atalla, Jennifer Neville"
       ],
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45829,7 +45865,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-06T15:05:11.000Z",
       "snippet": "Earth AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45862,7 +45898,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-05T21:08:00.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45884,7 +45920,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-10-02T14:57:41.000Z",
       "snippet": "Mobile Systems",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45917,7 +45953,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "snippet": "Guest author Prof. Matthew Schwartz describes what happened when he stopped fighting Claude and allowed Claude to find “Claude-shaped” problems: ones best suited to the capabilities of the current generation of LLM tools. This led him to build BootLoops, a toolkit for exact calculations in quantitative science, which…",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45950,7 +45986,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-09-30T00:00:00.000Z",
       "snippet": "We built an index of how well today’s robots can perform US job tasks. Robots can already do three-quarters of physical tasks, mostly in limited settings, but are cost-competitive for just 0.3% of them.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45961,7 +45997,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-29T18:38:27.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45972,7 +46008,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-09-29T00:00:00.000Z",
       "snippet": "We’re launching a new study using Anthropic Interviewer to learn from your experiences with AI.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -45983,7 +46019,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-09-29T00:00:00.000Z",
       "snippet": "Like Claude Mythos Preview, GLM-5.3 has strong capabilities for autonomously building end-to-end cyber exploits. But GLM-5.3 is unlike other frontier models in that it has been released without meaningful safeguards to limit misuse.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46005,7 +46041,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-09-28T15:57:59.000Z",
       "snippet": "Mistral opens a Munich hub for Physics AI and Industrial AI research, partnering with German industry.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46027,7 +46063,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-09-25T00:00:00.000Z",
       "snippet": "Guest writer and physicist Matt von Hippel shares what happened when he issued a challenge to AI companies to solve a problem in his former subfield of theoretical physics.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46038,7 +46074,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-24T19:40:00.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46060,7 +46096,7 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-09-24T00:00:00.000Z",
       "snippet": "To see what works and what breaks when agents are sent into a market, we made a miniature market of Claudes.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46137,7 +46173,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-18T17:46:09.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46148,7 +46184,7 @@
       "sourceId": "google-ai",
       "publishedAt": "2026-09-18T14:00:00.000Z",
       "snippet": "We are expanding our AI & Economy team with world-class academic advisors, fellows, and core internal researchers.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46184,7 +46220,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-17T20:45:00.000Z",
       "snippet": "Education Innovation",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46228,7 +46264,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-15T20:00:00.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46250,7 +46286,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-09-15T00:00:00.000Z",
       "snippet": "They’re the world’s most advanced models for coding and knowledge work—and their research capabilities offer an early glimpse of how AI models will contribute to scientific progress.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46261,7 +46297,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-10T22:50:22.000Z",
       "snippet": "Machine Intelligence",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46316,7 +46352,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-03T18:20:31.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46327,7 +46363,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-03T16:00:00.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46371,7 +46407,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-09-01T18:40:00.000Z",
       "snippet": "Climate & Sustainability",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46404,7 +46440,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-31T17:19:00.000Z",
       "snippet": "Data Management",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46426,7 +46462,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-27T17:37:00.000Z",
       "snippet": "Earth AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46459,7 +46495,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-08-27T00:00:00.000Z",
       "snippet": "We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46470,7 +46506,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-08-27T00:00:00.000Z",
       "snippet": "Starting today, 10,000 scientists around the world can get Claude at no cost to start. Verified principal investigators qualify for a Claude Team subscription plan and then add their research team to Standard seats for free, or Premium seats for $15 per month, for up to a year.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46481,7 +46517,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-26T18:42:43.000Z",
       "snippet": "Health & Bioscience",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46503,7 +46539,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-25T19:10:59.000Z",
       "snippet": "Human-Computer Interaction and Visualization",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46514,7 +46550,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-08-25T00:00:00.000Z",
       "snippet": "We’re launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46536,7 +46572,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-21T17:02:24.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46547,7 +46583,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-21T10:54:00.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46569,7 +46605,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-17T10:34:00.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46580,7 +46616,7 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-08-14T00:00:00.000Z",
       "snippet": "In this article, we share answers to some of the questions we’ve received about how our chosen watermarking method works, whether it affects Claude’s outputs, and why we’re making this change.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46591,7 +46627,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-12T09:51:00.000Z",
       "snippet": "Generative AI",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46602,7 +46638,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-11T17:04:00.000Z",
       "snippet": "Health & Bioscience",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46671,7 +46707,7 @@
       "sourceId": "google-research",
       "publishedAt": "2026-07-30T20:36:36.000Z",
       "snippet": "General Science",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -46683,17 +46719,6 @@
       "publishedAt": "2026-07-30T00:00:00.000Z",
       "snippet": "Investigating three real-world incidents in our cybersecurity evaluations",
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "f2c4a1b5",
-      "title": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
-      "url": "https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment",
-      "source": "Google Research",
-      "sourceId": "google-research",
-      "publishedAt": "2026-07-22T21:32:00.000Z",
-      "snippet": "General Science",
-      "panel": "research",
       "kind": "article"
     },
     {
@@ -46845,7 +46870,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-27T12:00:05.000Z",
       "snippet": "Published breakthroughs pushing the state of the art.",
-      "panel": "research",
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
