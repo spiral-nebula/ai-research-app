@@ -7,9 +7,6 @@ import type { Item, Panel } from "./types";
 const STOCK_TITLE_RE =
   /\b(stocks?|shares|equities|equity|ipo|ipos|initial public offering|nasdaq|s&p ?500|dow jones|wall street|earnings|price targets?|market caps?|market capitali[sz]ation|tickers?|nyse|russell 1000|lock-?ups?|share unlock|share price|stock price|sell-?off|rally|bear market|bull market|valuation|valued at|credit rating|credit outlook|bond|debt|analysts?)\b/i;
 
-const RESEARCH_RE =
-  /\b(research(?:ers|paper|papers)?|stud(?:y|ies)|papers?|preprints?|arxiv|universit(?:y|ies)|academ(?:ia|ic)|scientists?|researchers?|professors?|laborator(?:y|ies)|benchmarks?|datasets?|technical reports?|workshops?|neurips|iclr|icml|acl|cvpr|journal|published|scientific|method|methods|algorithm|algorithms|training|evaluation)\b/i;
-
 const AI_RE =
   /\b(ai|artificial intelligence|machine learning|deep learning|llm|llms|gpt|neural|transformer|generative|foundation model|multimodal|openai|anthropic|xai|grok|deepmind|gemini|claude|copilot|chatbot|diffusion|language model|nvidia|gpu|gpus|tpu|ai chips?|chipmaker|semiconductor|data cent(?:er|re)|hugging face|llama|mistral|deepseek|cohere|databricks|sam altman|elon musk|dario amodei|jensen huang|ai act|digital services act|digital markets act|gdpr|deepfakes?|nudification|algorithmic|cybersecurity|cyber ?attacks?|zero-?days?|ransomware|prompt injection|jailbreaks?|rogue agents?|ai safety|misalignment)\b/i;
 
@@ -60,17 +57,6 @@ const MARKET_SOURCE_IDS = new Set([
   "big-technology",
 ]);
 
-/** Sources whose output is primarily papers or academic research. */
-const RESEARCH_SOURCE_IDS = new Set([
-  "arxiv",
-  "hf-papers",
-  "google-research",
-  "microsoft-research",
-  "anthropic-research",
-  "mit-news",
-  "mit-tech-review",
-]);
-
 export function mentionsAi(text: string): boolean {
   return AI_RE.test(text);
 }
@@ -101,12 +87,8 @@ export function classifyPanel(input: {
   const text = `${input.title} ${input.snippet ?? ""}`;
   const marketHeadline = STOCK_TITLE_RE.test(input.title);
 
-  // Papers and research-desk feeds belong in Research even when they touch policy.
-  if (
-    input.kind === "paper" ||
-    RESEARCH_SOURCE_IDS.has(input.sourceId) ||
-    input.defaultPanel === "research"
-  ) {
+  // Explicit papers belong in Research.
+  if (input.kind === "paper") {
     return "research";
   }
 
@@ -142,10 +124,6 @@ export function classifyPanel(input: {
 
   if (marketHeadline) {
     return "stock-market";
-  }
-
-  if (RESEARCH_RE.test(text)) {
-    return "research";
   }
 
   // Everyone else is a company, startup, founder or personality story from Silicon Valley.
