@@ -1,6 +1,104 @@
 {
-  "generatedAt": "2026-12-24T12:38:02.350Z",
+  "generatedAt": "2026-12-24T18:28:30.248Z",
   "items": [
+    {
+      "id": "8124c3f8",
+      "title": "Trump says he will sign law restricting China’s access to US AI chips, NBC News reports",
+      "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-24T18:24:22.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "c45601ad",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "url": "https://marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-24T16:55:00.000Z",
+      "snippet": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "authors": [
+        "Emily Bary"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b4fff9f4",
+      "title": "Cyberattacks are driving the next big AI trade",
+      "url": "https://marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-24T16:45:00.000Z",
+      "snippet": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
+      "authors": [
+        "Philip van Doorn"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "00af203f",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "d2d296b6",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "snippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "authors": [
+        "Sarah Perez"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "22092d10",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-24T13:08:03.000Z",
+      "snippet": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta…",
+      "authors": [
+        "Dominic Preston"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "897d409a",
+      "title": "The night sky is not your server farm",
+      "url": "https://theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "snippet": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received…",
+      "authors": [
+        "Georgina Torbet"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
     {
       "id": "1dd6f7ab",
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
@@ -30,6 +128,20 @@
       "kind": "article"
     },
     {
+      "id": "774a1aee",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-24T10:50:37.000Z",
+      "snippet": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames…",
+      "authors": [
+        "Dominic Preston"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "84172097",
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
@@ -49,7 +161,7 @@
       "url": "https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "source": "CNBC Tech",
       "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-24T06:29:15.000Z",
+      "publishedAt": "2026-12-24T06:41:17.000Z",
       "snippet": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
       "panel": "silicon-valley",
       "kind": "article"
@@ -17705,20 +17817,6 @@
       "kind": "article"
     },
     {
-      "id": "c244a04b",
-      "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-      "url": "https://theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-      "source": "The Guardian — Politics",
-      "sourceId": "guardian-politics",
-      "publishedAt": "2026-12-23T18:00:38.000Z",
-      "snippet": "Campaigners push for curbs on outside income as senior Tories shown to be among big earners More than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, with some of Kemi Badenoch’s senior team making money from lobbying, financial services and AI firms. More than two years…",
-      "authors": [
-        "Rowena Mason Whitehall editor"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "05ee936c",
       "title": "Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally",
       "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-back-near-gf-175802089.html?.tsrc=rss",
@@ -18786,20 +18884,6 @@
       "kind": "article"
     },
     {
-      "id": "ef0fa49b",
-      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "url": "https://marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-21T22:07:00.000Z",
-      "snippet": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-      "authors": [
-        "Victor Reklaitis"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "f6eb11d3",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
@@ -18825,20 +18909,6 @@
         "Paresh Dave"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "1d8b00f9",
-      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-      "url": "https://marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-21T21:47:00.000Z",
-      "snippet": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.",
-      "authors": [
-        "William Gavin"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -20534,34 +20604,6 @@
       "kind": "article"
     },
     {
-      "id": "f4fee662",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "snippet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "authors": [
-        "Lucas Ropek"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "e28da768",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "snippet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "authors": [
-        "Rebecca Bellan"
-      ],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
       "id": "e5347399",
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
@@ -21378,34 +21420,6 @@
       "kind": "article"
     },
     {
-      "id": "9b2d67dc",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-14T18:32:19.000Z",
-      "snippet": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger…",
-      "authors": [
-        "Jess Weatherbed"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "b1c93908",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "url": "https://theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-14T18:16:12.000Z",
-      "snippet": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader…",
-      "authors": [
-        "Victoria Song"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "05ffc52d",
       "title": "We might be easier to clone than we think",
       "url": "https://technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
@@ -21451,20 +21465,6 @@
       "snippet": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
       "authors": [
         "Adam Zewe | MIT News"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "1c21281e",
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-14T17:37:01.000Z",
-      "snippet": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
-      "authors": [
-        "Stevie Bonifield"
       ],
       "panel": "silicon-valley",
       "kind": "article"
