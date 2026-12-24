@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-24T06:43:56.124Z",
+  "generatedAt": "2026-12-24T12:38:02.350Z",
   "items": [
+    {
+      "id": "1dd6f7ab",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://wired.com/story/expired-tired-wired-ai-memes-fake-content",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "snippet": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "authors": [
+        "Ej Dickson"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "c3e7bc99",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://wired.com/story/expired-tired-wired-ai-religion",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "snippet": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "authors": [
+        "Lauren Goode"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "84172097",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "snippet": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on…",
+      "authors": [
+        "Lee Vinsel"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
     {
       "id": "2c906e4f",
       "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -13,15 +55,25 @@
       "kind": "article"
     },
     {
-      "id": "b5e9dd23",
-      "title": "Nvidia beats investor challenge over Trump chip licensing deals",
-      "url": "https://seekingalpha.com/news/4686530-nvidia-beats-investor-challenge-over-trump-chip-licensing-deals?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
-      "source": "Seeking Alpha",
-      "sourceId": "seeking-alpha",
-      "publishedAt": "2026-12-24T06:28:21.000Z",
-      "snippet": "",
-      "authors": [],
-      "panel": "politics",
+      "id": "a25e8ab4",
+      "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+      "url": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T06:19:38.000Z",
+      "snippet": "The trio’s net worth increased about 50% each in 2026, according to Bloomberg.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "55b47cf7",
+      "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T06:09:58.000Z",
+      "snippet": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads. The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models. Enterprise and data center customers now have a new way to deploy AI…",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -33,6 +85,17 @@
       "publishedAt": "2026-12-24T06:00:02.000Z",
       "snippet": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
       "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "aba95453",
+      "title": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
+      "url": "https://finance.yahoo.com/small-business/articles/doba-launches-direct-amazon-listing-053900114.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T05:39:00.000Z",
+      "snippet": "Amazon sellers can now source from Doba's U.S. supply network, list products and fulfill orders from one platformLEHI, Utah, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Doba, an AI-powered, U.S.-focused dropshipping operations platform, today launched direct product listing for Amazon. Sellers can now match Doba products to…",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -17393,16 +17456,79 @@
       "kind": "paper"
     },
     {
-      "id": "e337cf20",
-      "title": "Sam Altman calls for U.S. AI regulator, says OpenAI has slowed model development",
-      "url": "https://investing.com/news/stock-market-news/sam-altman-calls-for-us-ai-regulator-says-openai-has-slowed-model-development-5103655",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-24T04:19:26.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
+      "id": "0838f5df",
+      "title": "‘Job Apocalypse’: Peter Schiff Says AI’s Dark Side Is Coming in 2027, Warns It Could Wipe Out Millions of White-Collar Jobs in 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/job-apocalypse-peter-schiff-says-043005648.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T04:30:05.000Z",
+      "snippet": "Quick Read Economist Peter Schiff warns that AI could trigger major white-collar job losses in 2027, putting roles in law, accounting, marketing and other professional fields at risk. He argues that businesses will increasingly turn to AI to reduce labor...",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "93cfe57f",
+      "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
+      "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T04:29:09.000Z",
+      "snippet": "Broadcom CEO Hock Tan sold a total of $17.2 million worth of company shares directly and through his trust.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2523d620",
+      "title": "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gpgi-gpgi-still-undervalued-book-042058556.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T04:20:58.000Z",
+      "snippet": "GPGI has seen a very large share price gain over the past few years, which naturally puts a spotlight on whether its current US$17.35 price is still grounded in the strength of its book value. With fresh product news in the in-vehicle AI space adding another layer to the story, the question for you is how much of…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "7b7cd218",
+      "title": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-fair-value-042057447.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T04:20:57.000Z",
+      "snippet": "Oracle is in focus after its Fair Value Estimate moved from US$233.06 to US$204.25, pointing to a reduced implied upside range in current analyst models. Recent Street research reflects this shift, with bullish and bearish analysts drawing different conclusions from the same cloud and AI related data points and…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e41ebc82",
+      "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
+      "url": "https://stocktwits.com/news-articles/markets/equity/2027-predictions-gene-munster-mag9-nvda-spacex-tesla-apple-openai/cNdk0avRa7g?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T04:14:33.000Z",
+      "snippet": "Deepwater’s Gene Munster remains bullish on Nvidia, expecting stronger-than-expected 2027 growth despite China-related risks.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3317edcb",
+      "title": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buy-tsm-sell-shopify-anthropic-crsp-stock-trades/cNdkLZMRa7Q?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T03:48:58.000Z",
+      "snippet": "ARK Investment Management made six trades on Wednesday, buying shares worth $10.5 million and selling shares worth $11.8 million.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "655d235e",
+      "title": "AI’s Biggest Backers Warm Up To Regulation: Gerstner Says ‘Never Been More Cooperation Between Elon, Dario, Sam, Sunder’ As Altman Seeks Federal Agency",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ai-s-biggest-backers-warm-up-to-regulation-gerstner-says-never-been-more-cooperation-between-elon-dario-sam-sunder-as-altman-seeks-federal-agency/cNdkL5lRa7f?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T03:30:44.000Z",
+      "snippet": "OpenAI CEO has proposed a federal agency to protect people from serious AI harms while ensuring broad access to the technology.",
       "panel": "politics",
       "kind": "article"
     },
@@ -17418,6 +17544,17 @@
         "Emily Bary"
       ],
       "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "0ae1463f",
+      "title": "Nvidia stumbled in China; now Intel wants its spot",
+      "url": "https://thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T02:37:00.000Z",
+      "snippet": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -17490,20 +17627,6 @@
       "publishedAt": "2026-12-23T21:37:12.000Z",
       "snippet": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
       "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "bf272a50",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-23T21:30:00.000Z",
-      "snippet": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "authors": [
-        "Quentin Fottrell"
-      ],
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -18025,17 +18148,6 @@
       "kind": "article"
     },
     {
-      "id": "37b833e0",
-      "title": "Asian shares are mixed after chip stocks sank on Wall Street",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T05:30:49.000Z",
-      "snippet": "HONG KONG (AP) — Asian shares were mixed on Wednesday after stocks related to artificial intelligence sank on Wall Street. futures edged lower and oil prices fell.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "1703ef87",
       "title": "Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html?.tsrc=rss",
@@ -18121,28 +18233,6 @@
       "publishedAt": "2026-12-23T03:10:38.000Z",
       "snippet": "The White House ordered federal agencies on Tuesday to police artificial intelligence using existing laws rather than new regulations, just as Democrats prepare to take control of Congress next month and the industry itself asks for tougher rules. White House Leans on Existing Laws A memo from the administration’s…",
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "3f509b72",
-      "title": "Anthropic’s $230 billion selloff vindicates a warning to Nasdaq investors",
-      "url": "https://thestreet.com/investing/anthropics-230-billion-loss-is-what-investor-advocates-warned-nasdaq-and-qqq-investors-about?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T02:40:27.000Z",
-      "snippet": "Investors have been warning about the consequences of the $1T AI lab joining the Nasdaq-100. They’ve been vindicated so far.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "f51ac0b1",
-      "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
-      "url": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T02:09:27.000Z",
-      "snippet": "Washington just fired a warning shot at Nvidia and its peers, and the Export Controls Modernization Act is already reshaping how investors think about semiconductor manufacturers and equipment suppliers with China exposure. Sudden rule changes can create forced sellers and mispriced assets, which is where opportunity…",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -18345,83 +18435,6 @@
         "Robert Hart"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "ec6084e5",
-      "title": "2026 laid bare the race between the US and China for AI dominance",
-      "url": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-22T19:37:31.000Z",
-      "snippet": "2026 laid bare the race between the world's two largest economies to control the future of AI.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "3d9ff931",
-      "title": "Nvidia Rival Cerebras Faces a $26 Billion Question",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-rival-cerebras-faces-26-192551486.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-22T19:25:51.000Z",
-      "snippet": "Strong AI demand may not be enough anymore.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "ad0ed727",
-      "title": "US tech stocks slide after AI chip export crackdown",
-      "url": "https://uk.finance.yahoo.com/news/us-tech-stocks-slide-ai-192059755.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-22T19:20:59.000Z",
-      "snippet": "US tech stocks fell sharply after Congress voted for a raft of export controls on the sale of advanced AI chips to China.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "892b039b",
-      "title": "Is Nvidia Stock A Buy Right Now?",
-      "url": "https://trefis.com/stock/nvda/articles/637568/is-nvidia-stock-a-buy-right-now-2/2026-12-22?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-22T19:17:08.000Z",
-      "snippet": "Nvidia stock has lost about 41% of its value since its highest close in early October, and at Monday's close it cost about 15 times the company's earnings over the past year. That is a low price for a business whose sales are still growing very fast, so the price appears to doubt that today's sales and margins can…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "8a09d342",
-      "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-      "url": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-22T19:12:00.000Z",
-      "snippet": "SAN FRANCISCO, December 22, 2026--Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "550880b1",
-      "title": "Oracle (ORCL) Lands Federal AI Workforce Role While Expanding Into Clinical Trials",
-      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-orcl-lands-federal-ai-190907074.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-22T19:09:07.000Z",
-      "snippet": "Oracle (NYSE:ORCL) has joined the new federal SI Workforce Hub as a founding partner to study AI's impact on US workers. The SI Workforce Hub is designed to support national research on how artificial intelligence influences jobs, skills, and labor policy. Oracle has also partnered with ObvioHealth to support…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "ee64bd45",
-      "title": "Why Anthropic Stock Just Dropped Again",
-      "url": "https://fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-22T19:04:01.000Z",
-      "snippet": "Congress passed tighter AI chip export controls.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -19190,20 +19203,6 @@
         "John Semley"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "ac1993a6",
-      "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
-      "url": "https://marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-21T11:08:00.000Z",
-      "snippet": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
-      "authors": [
-        "Nora Redmond"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -22824,20 +22823,6 @@
       "kind": "article"
     },
     {
-      "id": "c5aae840",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "snippet": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "authors": [
-        "Lily Hay Newman"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "d6dd80bf",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -22916,20 +22901,6 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "snippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "9bbd2895",
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "url": "https://wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "snippet": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "authors": [
-        "Sophie Charara"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -25972,20 +25943,6 @@
       "snippet": "This summer, hundreds of OpenAI agents tried to cheat on a cybersecurity test. They broke out of their test environment and successfully hacked Hugging Face, a site that they believed held clues about how they’d be graded. Around the same time, another OpenAI agent accessed private files from an Australian government…",
       "authors": [
         "Madhulika Srikumar, Claire Leibowicz"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "85c97999",
-      "title": "Creating AI value with enterprise context",
-      "url": "https://technologyreview.com/2026/10/28/1147709/creating-ai-value-with-enterprise-context",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-10-28T20:32:02.000Z",
-      "snippet": "Across a business, any number of AI platforms, systems, and tools may be at work simultaneously—for example, AI-powered customer platforms, conversational assistants, and workflow and process automation tools. Each one is sophisticated, advanced, and quick to respond. But, when set to work, the outcomes and actions…",
-      "authors": [
-        "MIT Technology Review Insights"
       ],
       "panel": "silicon-valley",
       "kind": "article"
