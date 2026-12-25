@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:31:04.691Z",
+  "generatedAt": "2026-12-25T18:29:51.564Z",
   "items": [
     {
       "id": "e26d8ef4",
@@ -7,12 +7,37 @@
       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-25T09:30:21.000Z",
+      "publishedAt": "2026-12-25T12:30:23.000Z",
       "snippet": "",
       "authors": [
         "Reuters"
       ],
       "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "63b9805c",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-25T12:00:01.000Z",
+      "snippet": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "9ba35821",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "snippet": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "authors": [
+        "Elizabeth Lopatto"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -18085,18 +18110,6 @@
       "kind": "article"
     },
     {
-      "id": "72fe6829",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "url": "https://bbc.co.uk/news/articles/cwgklldrp8lko?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-19T23:05:29.000Z",
-      "snippet": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "36e32a1b",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
@@ -18313,17 +18326,6 @@
       "sourceId": "google-research",
       "publishedAt": "2026-12-18T19:40:00.000Z",
       "snippet": "Algorithms & Theory",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "321777e0",
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "url": "https://cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-18T19:20:57.000Z",
-      "snippet": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19738,20 +19740,6 @@
       "snippet": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them…",
       "authors": [
         "Charles Pulliam-Moore"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "a1e47607",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "url": "https://theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-15T11:30:59.000Z",
-      "snippet": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital…",
-      "authors": [
-        "Jess Weatherbed"
       ],
       "panel": "silicon-valley",
       "kind": "article"
