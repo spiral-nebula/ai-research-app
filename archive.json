@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-25T06:46:39.934Z",
+  "generatedAt": "2026-12-25T12:31:04.691Z",
   "items": [
+    {
+      "id": "e26d8ef4",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-25T09:30:21.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "7ef7ed1e",
+      "title": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
+      "url": "https://theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai",
+      "source": "The Guardian — Politics",
+      "sourceId": "guardian-politics",
+      "publishedAt": "2026-12-25T07:00:47.000Z",
+      "snippet": "Our cartoonists look back at a year of covering a new PM and emerging tech threats – along with old favourites Trump and Farage If it has been a tumultuous year for writers, Guardian cartoonists have also been obliged to draw on all their ingenuity and dexterity to keep up with an unceasing news agenda. Today four of…",
+      "authors": [
+        "Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "3eaf5595",
+      "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+      "url": "https://fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T06:31:02.000Z",
+      "snippet": "If the investor is right about artificial intelligence, who's going to fuel the chipmaker's growth?",
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "0da2978c",
       "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
@@ -11,20 +50,6 @@
       "snippet": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus…",
       "authors": [
         "Rowena Mason Whitehall editor"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "e26d8ef4",
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-25T05:00:21.000Z",
-      "snippet": "",
-      "authors": [
-        "Reuters"
       ],
       "panel": "politics",
       "kind": "article"
@@ -15908,6 +15933,72 @@
       "kind": "paper"
     },
     {
+      "id": "06eb8aae",
+      "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
+      "url": "https://beincrypto.com/google-stock-red-year-rebound-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T03:45:03.000Z",
+      "snippet": "Google stock is set for its first losing year since 2022 as Alphabet's AI spending strains cash heading into 2027.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2f6a7530",
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T03:02:33.000Z",
+      "snippet": "Asian markets were mixed Friday as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays keeping trade volumes thin.Markets in Hong Kong, Seoul and several other regional financial hubs were closed for Christmas, leaving…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b993915d",
+      "title": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock.",
+      "url": "https://fool.com/investing/2026/12/24/jensen-huang-just-said-nvidia-s-chip-rental-plan-will-turn-out-fantastic-for-shareholders-here-s-where-i-stand-on-the-stock?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T02:37:01.000Z",
+      "snippet": "The chipmaker could ultimately make more money renting out its systems than it does selling them.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3959fe71",
+      "title": "‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops",
+      "url": "https://finance.yahoo.com/technology/ai/articles/not-doing-much-damage-trump-021922448.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T02:19:22.000Z",
+      "snippet": "President Donald Trump on Thursday brushed aside reports that Nvidia Corp. (NASDAQ:NVDA) chips powered Iranian drones used to attack U.S. forces in the Middle East. “Well, then the chips aren’t very good because they’re not doing much damage,” Trump told reporters after taking NORAD Santa tracker calls, where he was…",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "e2ee3c6e",
+      "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T02:10:21.000Z",
+      "snippet": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "6b3fbc54",
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "url": "https://cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-25T01:00:01.000Z",
+      "snippet": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "d8330b43",
       "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
       "url": "https://thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
@@ -16176,17 +16267,6 @@
       "kind": "article"
     },
     {
-      "id": "1620ab59",
-      "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T17:38:28.000Z",
-      "snippet": "Google's custom AI chips are becoming a business themselves.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "b4fff9f4",
       "title": "Cyberattacks are driving the next big AI trade",
       "url": "https://marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
@@ -16360,28 +16440,6 @@
       "kind": "article"
     },
     {
-      "id": "a25e8ab4",
-      "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
-      "url": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T06:19:38.000Z",
-      "snippet": "The trio’s net worth increased about 50% each in 2026, according to Bloomberg.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "55b47cf7",
-      "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
-      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T06:09:58.000Z",
-      "snippet": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads. The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models. Enterprise and data center customers now have a new way to deploy AI…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "a7a1a9a1",
       "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
       "url": "https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
@@ -16390,72 +16448,6 @@
       "publishedAt": "2026-12-24T06:00:02.000Z",
       "snippet": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "aba95453",
-      "title": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
-      "url": "https://finance.yahoo.com/small-business/articles/doba-launches-direct-amazon-listing-053900114.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T05:39:00.000Z",
-      "snippet": "Amazon sellers can now source from Doba's U.S. supply network, list products and fulfill orders from one platformLEHI, Utah, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Doba, an AI-powered, U.S.-focused dropshipping operations platform, today launched direct product listing for Amazon. Sellers can now match Doba products to…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "93cfe57f",
-      "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
-      "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T04:29:09.000Z",
-      "snippet": "Broadcom CEO Hock Tan sold a total of $17.2 million worth of company shares directly and through his trust.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "7b7cd218",
-      "title": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-fair-value-042057447.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T04:20:57.000Z",
-      "snippet": "Oracle is in focus after its Fair Value Estimate moved from US$233.06 to US$204.25, pointing to a reduced implied upside range in current analyst models. Recent Street research reflects this shift, with bullish and bearish analysts drawing different conclusions from the same cloud and AI related data points and…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "e41ebc82",
-      "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
-      "url": "https://stocktwits.com/news-articles/markets/equity/2027-predictions-gene-munster-mag9-nvda-spacex-tesla-apple-openai/cNdk0avRa7g?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T04:14:33.000Z",
-      "snippet": "Deepwater’s Gene Munster remains bullish on Nvidia, expecting stronger-than-expected 2027 growth despite China-related risks.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "3317edcb",
-      "title": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buy-tsm-sell-shopify-anthropic-crsp-stock-trades/cNdkLZMRa7Q?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T03:48:58.000Z",
-      "snippet": "ARK Investment Management made six trades on Wednesday, buying shares worth $10.5 million and selling shares worth $11.8 million.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "655d235e",
-      "title": "AI’s Biggest Backers Warm Up To Regulation: Gerstner Says ‘Never Been More Cooperation Between Elon, Dario, Sam, Sunder’ As Altman Seeks Federal Agency",
-      "url": "https://stocktwits.com/news-articles/markets/equity/ai-s-biggest-backers-warm-up-to-regulation-gerstner-says-never-been-more-cooperation-between-elon-dario-sam-sunder-as-altman-seeks-federal-agency/cNdkL5lRa7f?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T03:30:44.000Z",
-      "snippet": "OpenAI CEO has proposed a federal agency to protect people from serious AI harms while ensuring broad access to the technology.",
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -18451,17 +18443,6 @@
       "snippet": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
       "authors": [],
       "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d5a296d5",
-      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-      "url": "https://cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-18T13:49:13.000Z",
-      "snippet": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-      "panel": "politics",
       "kind": "article"
     },
     {
