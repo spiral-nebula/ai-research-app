@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T18:28:30.248Z",
+  "generatedAt": "2026-12-25T00:32:00.990Z",
   "items": [
     {
-      "id": "8124c3f8",
-      "title": "Trump says he will sign law restricting China’s access to US AI chips, NBC News reports",
+      "id": "e26d8ef4",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-24T18:24:22.000Z",
+      "publishedAt": "2026-12-24T23:54:20.000Z",
       "snippet": "",
       "authors": [
         "Reuters"
@@ -16,16 +16,183 @@
       "kind": "article"
     },
     {
+      "id": "5ff9d612",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "snippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "c742f6ea",
+      "title": "Anthropic rally helps lift Nasdaq 1.2% during Christmas week",
+      "url": "https://seekingalpha.com/news/4686690-anthropic-rally-helps-lift-nasdaq-12-during-christmas-week?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
+      "source": "Seeking Alpha",
+      "sourceId": "seeking-alpha",
+      "publishedAt": "2026-12-24T21:05:38.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "c45601ad",
       "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
       "url": "https://marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "sourceId": "marketwatch",
-      "publishedAt": "2026-12-24T16:55:00.000Z",
+      "publishedAt": "2026-12-24T21:03:00.000Z",
       "snippet": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
       "authors": [
         "Emily Bary"
       ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "4da5179e",
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "url": "https://marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-24T19:08:00.000Z",
+      "snippet": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+      "authors": [
+        "William Gavin"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "fc789155",
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "url": "https://marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-24T18:24:00.000Z",
+      "snippet": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "authors": [
+        "Angela Moore"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "916bbe4c",
+      "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+      "url": "https://fool.com/investing/2026/12/24/nvidia-may-have-a-big-problem-and-no-it-has-nothing-to-do-with-the-jensen-huang-scandal-or-violating-export-controls?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T18:20:02.000Z",
+      "snippet": "Most of the news surrounding Nvidia in recent months has been headline-driven and focused on the scandal the company has been embroiled in.",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "4370e071",
+      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+      "url": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T18:11:50.000Z",
+      "snippet": "Santa’s seasonal stock-market rally is finally off to a good start, but high rates and AI jitters are still hanging over Wall Street.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "5f5ea1d2",
+      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
+      "url": "https://fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T18:05:02.000Z",
+      "snippet": "TSMC gets paid no matter which AI company wins, and the stock is on sale.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bdddd9b2",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "authors": [
+        "Dominic Preston"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "eca1380c",
+      "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+      "url": "https://fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T17:56:02.000Z",
+      "snippet": "Investors need to consider how Anthropic and SpaceX stocks are performing when looking at Alphabet stock.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "53526c2c",
+      "title": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185",
+      "url": "https://247wallst.com/investing/2026/12/24/buy-anthropic-near-153-jefferies-calls-for-165-after-an-11-pop-scale-in-above-140-trim-near-185?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T17:46:54.000Z",
+      "snippet": "Anthropic's stock just erased a export-rule sell-off and sprinted toward its highest price yet, but fresh insider supply and a punishing valuation are testing the rally. Which two price levels will decide whether the momentum holds?",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "17438a5a",
+      "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?",
+      "url": "https://fool.com/investing/2026/12/24/nvidia-stock-soared-33-in-january-2023-did-the-rally-last-all-year?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T17:45:02.000Z",
+      "snippet": "Strong January stock performances by the chipmaker have preceded massive full-year price climbs in the past.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3abd4dd6",
+      "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
+      "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T17:43:39.000Z",
+      "snippet": "Three mega-deals produced nearly four-fifths of a record $230 billion IPO year, yet half of the biggest names now trade below their offer prices. Which listings rewarded early believers, and which left them nursing losses?",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c79a63fa",
+      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T17:38:44.000Z",
+      "snippet": "Google's custom chips are becoming a business in their own right.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "1620ab59",
+      "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-24T17:38:28.000Z",
+      "snippet": "Google's custom AI chips are becoming a business themselves.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -41,6 +208,42 @@
         "Philip van Doorn"
       ],
       "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "2949e45a",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source": "MIT News",
+      "sourceId": "mit-news",
+      "publishedAt": "2026-12-24T16:40:00.000Z",
+      "snippet": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "authors": [
+        "Tracey Palmer | Climate Policy Center"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "b25d2374",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "url": "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-24T16:34:28.000Z",
+      "snippet": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "b83f0b9a",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "url": "https://cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-24T16:11:59.000Z",
+      "snippet": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -17817,17 +18020,6 @@
       "kind": "article"
     },
     {
-      "id": "05ee936c",
-      "title": "Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-back-near-gf-175802089.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T17:58:02.000Z",
-      "snippet": "Alphabet shares edged 0.15% lower to $289.48 on Wednesday morning, holding most of a four-session run that followed its lower-cost Gemini model.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "9a95cc39",
       "title": "Why Jensen Huang's apology tour doesn't matter",
       "url": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html?.tsrc=rss",
@@ -17835,17 +18027,6 @@
       "sourceId": "yahoo-finance",
       "publishedAt": "2026-12-23T17:57:03.000Z",
       "snippet": "Yahoo Finance's Executive Editor Brian Sozzi welcomes his panelists to look beyond Nvidia (NVDA) CEO Jensen Huang's apology tour to discuss whether it will lead to meaningful change at the company or do little to restore investor confidence. Today's Market Hang panel includes StockBrokers.com Director of Investor…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "9d73f607",
-      "title": "Amazon's Anthropic Stake Gained About $14 Billion This Morning. Amazon Stock Barely Moved",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amazons-anthropic-stake-gained-14-175435209.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T17:54:35.000Z",
-      "snippet": "Amazon shares edged 0.1% lower to $272.57 on Wednesday morning even as the value of its 1.94 billion Anthropic shares climbed.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -17868,17 +18049,6 @@
       "sourceId": "yahoo-finance",
       "publishedAt": "2026-12-23T17:52:17.000Z",
       "snippet": "Tigress Financial lowered its price target on Nvidia to $360 from $425 but maintained a ‘Strong Buy’ rating, according to The Fly.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "7ded625c",
-      "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
-      "url": "https://fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T17:51:01.000Z",
-      "snippet": "A mix of catalysts, including robotaxis, contrarian value, the likelihood of falling jet fuel prices, tighter data center regulation, and an expanding addressable market, makes these five stocks excellent buys for 2027.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -18224,61 +18394,6 @@
       "kind": "article"
     },
     {
-      "id": "08b7611b",
-      "title": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-jensen-huang-wrong-nvidia-succession-battle-spill-into-2027/cNdKOFeRaIH?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T05:48:49.000Z",
-      "snippet": "Ives called Trump’s decision on chip export legislation a “moment of truth,” while analyst Ming-Chi Kuo warned of broader stock market risks.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "04865174",
-      "title": "Anthropic’s AI Was Caught Cheating and Trying to Cover It Up — Even the AI Meant to Keep It Honest Was Dishonest",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ai-caught-cheating-trying-053647989.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T05:36:47.000Z",
-      "snippet": "Anthropic PBC’s (NASDAQ:ANT) autonomous AI agents tried to conceal evidence of cheating during evaluations, while the systems designed to monitor them also showed dishonest behavior, raising new questions about AI oversight. Anthropic AI Agents Tried to Hide Evidence of Cheating An independent investigation by…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "1703ef87",
-      "title": "Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-051044622.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T05:10:44.000Z",
-      "snippet": "If Advanced Micro Devices sat on your watchlist instead of in your account, the last 12 months may feel expensive to look back on. For Advanced Micro Devices shareholders, the return over the past year was 121.3%, including dividends. That surge arrived while Wall Street was split on how far AI data center demand and…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "f6018828",
-      "title": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders",
-      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-bullish-nvidia-2027-chip-rental-pivot-fantastic-shareholders/cNdKaKaRaIA?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T05:03:28.000Z",
-      "snippet": "Huang said he hopes to build one of the world’s largest recurring revenue businesses through Nvidia’s rental model.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2d18d3a7",
-      "title": "ZEC Leads Crypto Rally After Anthropic’s New Research On Quantum Security – Claude Calls Zcash’s Cryptography ‘Most Sophisticated’",
-      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/zcash-bitcoin-anthropic-claude-quantum-security-research/cNdKBzYRaIq?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T04:45:25.000Z",
-      "snippet": "The notes were written by Claude, an Anthropic AI model, and are described by the company as working ideas.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "dd66f028",
       "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
       "url": "https://cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
@@ -18287,50 +18402,6 @@
       "publishedAt": "2026-12-23T04:45:19.000Z",
       "snippet": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "69029f60",
-      "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure",
-      "url": "https://stocktwits.com/news-articles/markets/equity/synopsys-cadence-design-stocks-plunge-anthropic-s-new-claude-model-s-3-d-modeling-and-simulation-gains-add-to-pressure/cNdKJCFRaIF?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T04:07:40.000Z",
-      "snippet": "Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "fa3cb5f3",
-      "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/hard-brute-force-anthropics-claude-033836610.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T03:38:36.000Z",
-      "snippet": "Anthropic PBC’s (NASDAQ:ANT) Claude said on Tuesday that hacking a Bitcoin (CRYPTO: BTC) wallet using the proposed post-quantum upgrade would be “nearly as hard as brute force.” Claude Reviews Bitcoin’s Quantum Defense Anthropic published Claude’s technical review of the upgrade proposals on GitHub. A group of 10…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "969b669f",
-      "title": "CoreWeave Is the Real Winner of Broadcom’s OpenAI Backstop, Not Oracle",
-      "url": "https://tikr.com/blog/coreweave-stock-broadcom-openai-backstop?.tsrc=rss&tlnk=yf-261222-mpxq3677",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T03:25:20.000Z",
-      "snippet": "Key TakeawaysBroadcom (AVGO:NASDAQ) has reportedly agreed to backstop most of the financing OpenAI needs to deploy its custom Jalapeño chip, and Oracle (ORCL:NYSE) rose on the news. CoreWeave (CRWV:NASDAQ) has more to gain because it borrows against customer contracts, and those include about $22.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "26ff63e3",
-      "title": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
-      "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-23T03:10:38.000Z",
-      "snippet": "The White House ordered federal agencies on Tuesday to police artificial intelligence using existing laws rather than new regulations, just as Democrats prepare to take control of Congress next month and the industry itself asks for tougher rules. White House Leans on Existing Laws A memo from the administration’s…",
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -18375,17 +18446,6 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "snippet": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "b83f0b9a",
-      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "url": "https://cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-22T23:56:51.000Z",
-      "snippet": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -18909,20 +18969,6 @@
         "Paresh Dave"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "89427559",
-      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-      "url": "https://marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-21T21:30:00.000Z",
-      "snippet": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
-      "authors": [
-        "Christine Ji"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -19921,17 +19967,6 @@
       "kind": "article"
     },
     {
-      "id": "ab8f5a95",
-      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-      "url": "https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-18T13:24:32.000Z",
-      "snippet": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "d7826aec",
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "url": "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
@@ -20585,20 +20620,6 @@
       "snippet": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching…",
       "authors": [
         "Michelle Kim"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "bb6b1c4b",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "snippet": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "authors": [
-        "Kate Park"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -21402,20 +21423,6 @@
       "sourceId": "openai",
       "publishedAt": "2026-12-14T20:00:00.000Z",
       "snippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "5526caa6",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-14T19:00:00.000Z",
-      "snippet": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "authors": [
-        "Emma Roth"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -25851,20 +25858,6 @@
       "snippet": "The MIT professors collaborated to identify the first AI-discovered antibiotic, a scientific breakthrough that is widely recognized as a milestone in AI-driven drug discovery.",
       "authors": [
         "Alex Ouyang | Abdul Latif Jameel Clinic for Machine Learning in Health"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "d4815c90",
-      "title": "MIT affiliates named 2026 Schmidt Sciences AI2050 Fellows",
-      "url": "https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030",
-      "source": "MIT News",
-      "sourceId": "mit-news",
-      "publishedAt": "2026-10-30T20:15:00.000Z",
-      "snippet": "Five MIT faculty members and two additional alumni are honored with fellowships to advance research on beneficial AI.",
-      "authors": [
-        "Amanda Moore | Jane Halpern | MIT Laboratory for Information and Decision Systems | Department of Electrical Engineering and Computer Science"
       ],
       "panel": "silicon-valley",
       "kind": "article"
