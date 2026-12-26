@@ -1,6 +1,153 @@
 {
-  "generatedAt": "2026-12-26T12:28:30.306Z",
+  "generatedAt": "2026-12-26T18:24:10.567Z",
   "items": [
+    {
+      "id": "c7090aba",
+      "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
+      "url": "https://nasdaq.com/articles/broadcoms-dividend-keeps-growing-it-best-ai-income-stock",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-26T17:50:02.000Z",
+      "snippet": "Key PointsFew AI stocks have a more reliable dividend than Broadcom.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "43b1a238",
+      "title": "Should You Forget Micron and Buy This Other AI Memory Stock Instead?",
+      "url": "https://nasdaq.com/articles/should-you-forget-micron-and-buy-other-ai-memory-stock-instead",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-26T17:35:02.000Z",
+      "snippet": "Key PointsMicron just posted record revenue of $63.6 billion, and its high-bandwidth memory is sold out for calendar 2027, so nobody should write it off.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "0dbe534b",
+      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
+      "url": "https://nasdaq.com/articles/prediction-3000-investment-nvidia-made-today-will-be-worth-much-12-months-now",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-26T17:21:01.000Z",
+      "snippet": "Key PointsNvidia has big opportunities ahead with Vera Rubin.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b7c2f142",
+      "title": "NICE's 2027 Outlook: Cloud-Native Subscriptions Solidify Market Leadership as Shares Sport an Attractive Valuation",
+      "url": "https://nasdaq.com/articles/nices-2027-outlook-cloud-native-subscriptions-solidify-market-leadership-shares-sport",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-26T17:06:36.000Z",
+      "snippet": "Key PointsNICE leads in AI-powered customer engagement and financial crime compliance for large enterprises.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d0b04efc",
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "url": "https://marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-26T13:01:00.000Z",
+      "snippet": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+      "authors": [
+        "Emily Bary"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "51da0540",
+      "title": "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-why-120603720.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T12:06:03.000Z",
+      "snippet": "Advanced Micro Devices (AMD) stock is back in focus after Panmnesia announced a collaboration that pairs its PCIe 6.4 CXL 3.2 Fusion Switch with AMD EPYC processors for AI data center memory expansion. Recent trading has been choppy. Advanced Micro Devices shares have pulled back with a 7 day share price return of…",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "7e2d9516",
+      "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
+      "url": "https://fool.com/investing/2026/12/26/spacex-could-become-nvidias-biggest-customer-in-2027-heres-what-it-means-for-the-chipmaker?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T12:05:01.000Z",
+      "snippet": "SpaceX could account for more than one-third of Nvidia's revenue next year.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "19105264",
+      "title": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me",
+      "url": "https://fool.com/investing/2026/12/26/heres-the-price-at-which-anthropic-stock-becomes-a-no-brainer-buy-for-me?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T11:28:02.000Z",
+      "snippet": "Anthropic holds considerable growth potential, but investors should be careful not to overpay.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f1f2183f",
+      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+      "url": "https://fool.com/investing/2026/12/26/bought-anthropic-at-its-usd83-ipo-price-here-s-what-wall-street-thinks-the-ai-stock-will-be-worth-by-the-end-of-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T10:48:01.000Z",
+      "snippet": "Analysts see the AI leader's stock trading between $90 and $300. Here's where the average lands.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "1d726a79",
+      "title": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-says-don-t-104505339.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T10:45:05.000Z",
+      "snippet": "Quick Read President Donald Trump defended his support for Nvidia CEO Jensen Huang, saying he believes Huang is uniquely capable of keeping the chipmaker competitive and creating more economic value. Trump warned that Nvidia’s struggles could hurt the broader economy,...",
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "b033b0fb",
+      "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
+      "url": "https://tikr.com/blog/opinion-top-five-hyperscalers-spend-over-1-trillion-next-year-per-jim-lebenthal-that-floor-should-steady-nvidia-holders?.tsrc=rss&tlnk=yf-261226-j39ghf6q",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T10:40:22.000Z",
+      "snippet": "Key TakeawaysJim Lebenthal of Cerity Partners said on Dec. 24 that the five biggest hyperscalers will spend over $1 trillion on capex in 2027.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b1d3575b",
+      "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+      "url": "https://fool.com/investing/2026/12/26/nvidia-stock-wall-street-analysts-cut-price-targets-sell?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T10:32:01.000Z",
+      "snippet": "Analysts are questioning how long Nvidia can maintain its exceptional growth.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "73a222d1",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -13,6 +160,17 @@
         "David Nield"
       ],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "dd086b07",
+      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
+      "url": "https://fool.com/investing/2026/12/26/should-you-forget-nvidia-and-buy-this-other-ai-semiconductor-stocks-instead?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T10:22:01.000Z",
+      "snippet": "Nvidia still sells the chips everyone wants, but Marvell gets paid however the AI chip race shakes out, and I think that makes it the more interesting buy right now.",
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -30,44 +188,57 @@
       "kind": "article"
     },
     {
-      "id": "dd9fb887",
-      "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
-      "url": "https://nasdaq.com/articles/walmart-stock-costs-about-3-times-much-nvidias-every-dollar-profit-heres-what-i-think-its",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-26T05:24:02.000Z",
-      "snippet": "Key PointsWalmart's earnings held up much better than Nvidia's in a tough year for both companies.",
-      "authors": [
-        "The Motley Fool"
-      ],
+      "id": "4d71c5af",
+      "title": "Where Will Anthropic Stock Be in 5 Years?",
+      "url": "https://fool.com/investing/2026/12/26/where-will-anthropic-stock-be-in-5-years?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T09:39:01.000Z",
+      "snippet": "Claude may be one of the best businesses in AI, but I think Anthropic's unusual structure gives shareholders less say and a smaller slice of the upside than they might expect.",
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "47dd6e7c",
-      "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
-      "url": "https://nasdaq.com/articles/2027-about-be-banner-year-broadcom-time-buy-now",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-26T04:20:02.000Z",
-      "snippet": "Key PointsBroadcom's custom AI chip business is gaining steam.",
-      "authors": [
-        "The Motley Fool"
-      ],
+      "id": "8970f37e",
+      "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+      "url": "https://fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T09:26:01.000Z",
+      "snippet": "Wall Street’s $1.5 trillion powder keg looks ready to blow.",
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "804ee60a",
-      "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
-      "url": "https://nasdaq.com/articles/if-wall-streets-most-bullish-analyst-right-nvidia-will-be-84-trillion-company-end-2027",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-26T01:20:02.000Z",
-      "snippet": "Key PointsRaymond James&rsquo; Simon Leopold rates Nvidia a strong buy with a Street-high $350 target, which implies roughly $8.4 trillion in market value.",
-      "authors": [
-        "The Motley Fool"
-      ],
+      "id": "186f1251",
+      "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
+      "url": "https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T09:23:01.000Z",
+      "snippet": "Arthur Hayes says the AI bubble will end in a 2008-style crash that hits Bitcoin before money printing lifts it again.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "10644637",
+      "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
+      "url": "https://fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T09:22:02.000Z",
+      "snippet": "The price is right for these stocks.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "30d770c9",
+      "title": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
+      "url": "https://tikr.com/blog/anthropic-has-never-made-a-profit-with-some-asterisks-around-q2-and-is-worth-more-than-meta-buy-meta?.tsrc=rss&tlnk=yf-261226-5hpqph9p",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-26T09:16:50.000Z",
+      "snippet": "Key TakeawaysAnthropic (ANT) reached a market capitalization of approximately $2. 15 trillion on Dec.",
       "panel": "stock-market",
       "kind": "article"
     },
@@ -300,17 +471,6 @@
       "kind": "article"
     },
     {
-      "id": "06eb8aae",
-      "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
-      "url": "https://beincrypto.com/google-stock-red-year-rebound-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-25T03:45:03.000Z",
-      "snippet": "Google stock is set for its first losing year since 2022 as Alphabet's AI spending strains cash heading into 2027.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "2f6a7530",
       "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html?.tsrc=rss",
@@ -344,17 +504,6 @@
       "kind": "article"
     },
     {
-      "id": "e2ee3c6e",
-      "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-25T02:10:21.000Z",
-      "snippet": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "6b3fbc54",
       "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
       "url": "https://cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
@@ -363,39 +512,6 @@
       "publishedAt": "2026-12-25T01:00:01.000Z",
       "snippet": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "d8330b43",
-      "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-      "url": "https://thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "snippet": "A new law could end the endless loop of unhelpful AI customer service.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0e50eba1",
-      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T23:27:17.000Z",
-      "snippet": "“I think chip stocks are way oversold relative to our view of where fundamentals and the AI buildout is going to be,” Ives said in an appearance on CNBC.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "27e72d43",
-      "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
-      "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T22:36:22.000Z",
-      "snippet": "Mizuho Securities’ analyst Jordan Klein is betting on Bloom Energy for 2027's biggest upside while urging caution on major AI chipmakers amid volatile markets.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -410,72 +526,6 @@
         "Amanda Silberling"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "074a64f8",
-      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-      "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T22:24:47.000Z",
-      "snippet": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "6926b69d",
-      "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
-      "url": "https://fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T22:20:02.000Z",
-      "snippet": "Strong demand for artificial intelligence doesn't guarantee a good investment in every AI stock. Three ETFs that screen for cash flow and balance sheet strength could help.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "245d7a45",
-      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-      "url": "https://thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T22:17:00.000Z",
-      "snippet": "One green session did not erase deeper doubts.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "94c81aac",
-      "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-221126055.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T22:11:26.000Z",
-      "snippet": "Washington is about to redraw the lines of global tech trade, and the Export Controls Modernization Act on advanced AI chips puts Nvidia and the wider U.S.–China rivalry back under the spotlight. That kind of policy shock can punish some stocks while creating fresh openings in defense and cybersecurity. This article…",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d10bc943",
-      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-      "url": "https://fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T22:08:42.000Z",
-      "snippet": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "c128ca88",
-      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-      "url": "https://fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T21:20:02.000Z",
-      "snippet": "All the leading players work with this powerhouse tech stock.",
-      "panel": "stock-market",
       "kind": "article"
     },
     {
