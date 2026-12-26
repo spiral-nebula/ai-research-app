@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-26T06:30:27.761Z",
+  "generatedAt": "2026-12-26T12:28:30.306Z",
   "items": [
+    {
+      "id": "73a222d1",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "snippet": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "authors": [
+        "David Nield"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "77cb7b3a",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "snippet": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "authors": [
+        "Kate O'Flaherty"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "dd9fb887",
+      "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+      "url": "https://nasdaq.com/articles/walmart-stock-costs-about-3-times-much-nvidias-every-dollar-profit-heres-what-i-think-its",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-26T05:24:02.000Z",
+      "snippet": "Key PointsWalmart's earnings held up much better than Nvidia's in a tough year for both companies.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "47dd6e7c",
+      "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+      "url": "https://nasdaq.com/articles/2027-about-be-banner-year-broadcom-time-buy-now",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-26T04:20:02.000Z",
+      "snippet": "Key PointsBroadcom's custom AI chip business is gaining steam.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "804ee60a",
       "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
@@ -60,20 +116,6 @@
       "sourceId": "yahoo-finance",
       "publishedAt": "2026-12-25T22:25:01.000Z",
       "snippet": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "09006487",
-      "title": "Prediction: This Will Be the Top-Performing &quot;Magnificent Seven&quot; Stock in 2027 (Hint: It's Not Nvidia)",
-      "url": "https://nasdaq.com/articles/prediction-will-be-top-performing-magnificent-seven-stock-2027-hint-its-not-nvidia",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-25T22:25:01.000Z",
-      "snippet": "Key PointsGoogle Search revenue rose 12% in the third quarter, and management said query growth was the strongest in five years.",
-      "authors": [
-        "The Motley Fool"
-      ],
       "panel": "stock-market",
       "kind": "article"
     },
@@ -2063,20 +2105,6 @@
       "kind": "article"
     },
     {
-      "id": "abb199ec",
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "snippet": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "authors": [
-        "Caroline Haskins"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "9e5959d0",
       "title": "Why People Hate Data Centers This Time Around",
       "url": "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers",
@@ -2086,6 +2114,20 @@
       "snippet": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
       "authors": [
         "Molly Taft"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "abb199ec",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "snippet": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "authors": [
+        "Caroline Haskins"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -5266,20 +5308,6 @@
       "kind": "article"
     },
     {
-      "id": "db6f4a18",
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "url": "https://wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-08T08:53:06.000Z",
-      "snippet": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-      "authors": [
-        "Isabella Ward"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "2de0f5db",
       "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
@@ -5468,20 +5496,6 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "snippet": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "e3da0e70",
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-06T12:00:00.000Z",
-      "snippet": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "authors": [
-        "Reece Rogers"
-      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
