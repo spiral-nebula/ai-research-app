@@ -1,17 +1,112 @@
 {
-  "generatedAt": "2026-12-25T18:29:51.564Z",
+  "generatedAt": "2026-12-26T00:30:59.011Z",
   "items": [
+    {
+      "id": "1c9451b4",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://bbc.co.uk/news/articles/c3rrr5gdreveo?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-26T00:15:05.000Z",
+      "snippet": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f5793ad2",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
     {
       "id": "e26d8ef4",
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-25T12:30:23.000Z",
+      "publishedAt": "2026-12-25T21:00:20.000Z",
       "snippet": "",
       "authors": [
         "Reuters"
       ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "bf272a50",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-25T20:30:00.000Z",
+      "snippet": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "authors": [
+        "Quentin Fottrell"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "3e889ea4",
+      "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+      "url": "https://fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T16:28:08.000Z",
+      "snippet": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "0f51a96c",
+      "title": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
+      "url": "https://tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?.tsrc=rss&tlnk=yf-261225-h9353r85",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T16:07:10.000Z",
+      "snippet": "Key TakeawaysMicrosoft (MSFT:NASDAQ) CEO Satya Nadella warned that AI is making cyber defense “a permanent tax on the world,” and cybersecurity stocks hit a record this week. Specialists like Palo Alto Networks (PANW:NASDAQ) and CrowdStrike (CRWD:NASDAQ) collect that tax as their whole business.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c31d58a7",
+      "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+      "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T16:05:12.000Z",
+      "snippet": "Jensen Huang wants to stop selling chips and start leasing them, a move born from a smuggling scandal. For a retiree with a six-figure NVIDIA stake, the rally feels great, but the shift could rewrite how the company reports its growth.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e820c37d",
+      "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+      "url": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T15:57:38.000Z",
+      "snippet": "AMD has crushed Nvidia this year, yet the business with faster growth, lower multiples and far more cash sits on the losing side. Stretch the timeline back a few years and the scoreboard flips, which raises a question about which stock holds the real edge.",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "df98bfe5",
+      "title": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
+      "url": "https://tikr.com/blog/openai-slowdown-microsoft-stock?.tsrc=rss&tlnk=yf-261225-hc35wqcm",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-25T15:50:30.000Z",
+      "snippet": "Key TakeawaysOpenAI CEO Sam Altman said OpenAI has “substantially slowed” its capability improvement to focus on safety, and he wants a federal agency to oversee frontier AI. That’s a problem for Microsoft (MSFT:NASDAQ), since OpenAI already trails Anthropic (ANT:NASDAQ) and made up about 45% of Microsoft’s…",
       "panel": "politics",
       "kind": "article"
     },
@@ -16270,28 +16365,6 @@
       "kind": "article"
     },
     {
-      "id": "3abd4dd6",
-      "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
-      "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T17:43:39.000Z",
-      "snippet": "Three mega-deals produced nearly four-fifths of a record $230 billion IPO year, yet half of the biggest names now trade below their offer prices. Which listings rewarded early believers, and which left them nursing losses?",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "c79a63fa",
-      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-24T17:38:44.000Z",
-      "snippet": "Google's custom chips are becoming a business in their own right.",
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "b4fff9f4",
       "title": "Cyberattacks are driving the next big AI trade",
       "url": "https://marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
@@ -18094,18 +18167,6 @@
       "authors": [
         "Robert Hart"
       ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "1a9f5f82",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://bbc.co.uk/news/articles/cm0eve81dlxro?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-20T00:40:33.000Z",
-      "snippet": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
