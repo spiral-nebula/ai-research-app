@@ -1,6 +1,232 @@
 {
-  "generatedAt": "2026-12-27T06:31:57.653Z",
+  "generatedAt": "2026-12-27T12:28:10.812Z",
   "items": [
+    {
+      "id": "f1f758c9",
+      "title": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-nasdaqgs-skhy-unveils-120730896.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T12:07:30.000Z",
+      "snippet": "SK hynix (NasdaqGS:SKHY) has announced a US$10b commitment to a new AI and semiconductor investment fund. The vehicle is designed to support long-term AI expansion and related chip infrastructure projects across the wider ecosystem. Management plans for the fund to deepen collaborations with major partners such as…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b69240c9",
+      "title": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
+      "url": "https://nasdaq.com/articles/were-witnessing-stock-market-do-something-just-6th-time-january-1871-and-history-couldnt",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-27T11:56:02.000Z",
+      "snippet": "Key PointsThe artificial intelligence (AI) infrastructure build-out, among other factors, has propelled the Dow Jones Industrial Average, S&amp;P 500, and Nasdaq Composite to record heights.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "61086858",
+      "title": "Should You Buy Nvidia Stock Right Now?",
+      "url": "https://fool.com/investing/2026/12/27/should-you-buy-nvidia-stock-right-now?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T11:40:02.000Z",
+      "snippet": "Investors are rightly wondering what comes next for the AI boom's poster child.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ed0f59a5",
+      "title": "100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027",
+      "url": "https://nasdaq.com/articles/100-wall-street-analysts-agree-ai-stock-buy-heading-2027",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-27T11:40:02.000Z",
+      "snippet": "Key PointsThe 35 analysts covering Arista Networks rate it a buy.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b5a4f349",
+      "title": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
+      "url": "https://nasdaq.com/articles/worried-about-recession-2-dividend-stocks-investors-can-count-no-matter-what-2027-brings",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-27T11:40:02.000Z",
+      "snippet": "Key PointsMany stocks are directly or indirectly exposed to spending on artificial intelligence, which adds concentration risk to the broader market.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "5f7e4926",
+      "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
+      "url": "https://tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?amp%3B.tsrc=rss&amp%3Btlnk=yf-261227-hv48xj68",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T11:07:45.000Z",
+      "snippet": "Key TakeawaysJim Chanos asked on X why any AI business wholly dependent on Nvidia’s chips should trade above Nvidia, which controls what those chips cost and who gets them. CoreWeave, the biggest neocloud, has no forward earnings to price, and its third-quarter operating income covered about a quarter of its interest…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "9225117d",
+      "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+      "url": "https://fool.com/investing/2026/12/27/nvidia-vs-anthropic-usd10000-investment-stock-worth-more-by-year-end-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T11:01:02.000Z",
+      "snippet": "Nvidia and Anthropic both have strong potential upside next year.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2a4a8807",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://wired.com/story/expired-tired-wired-ai-home-manufacturing",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "snippet": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "authors": [
+        "Paresh Dave"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "add65b94",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-27T10:30:00.000Z",
+      "snippet": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "authors": [
+        "Reece Rogers"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0c502144",
+      "title": "Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns",
+      "url": "https://stocktwits.com/news-articles/markets/equity/arthur-hayes-says-an-oracle-or-soft-bank-bankruptcy-would-signal-the-ai-bubble-has-popped-he-d-bet-on-crypto-and-gold-for-5x-returns/cNdAaFlRaBp?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T10:26:02.000Z",
+      "snippet": "Arthur Hayes compared a potential failure to the Bear Stearns hedge fund collapses of 2007, saying markets would not fall 50% the next day.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e65f01b2",
+      "title": "AI bots want to get into your bank account – will you let them?",
+      "url": "https://uk.finance.yahoo.com/news/ai-bots-want-bank-account-100000964.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T10:00:00.000Z",
+      "snippet": "He may not have planned it, but Mark Zuckerberg has just opened up a Pandora’s box for Britain’s high street banks.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "a0253fbd",
+      "title": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
+      "url": "https://fool.com/investing/2026/12/27/if-you-buy-nvidia-today-here-s-what-it-needs-to-do-to-double-your-money-in-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T09:30:02.000Z",
+      "snippet": "The GPU maker's 2026 has been a major disappointment, but that weak performance makes high returns in 2027 more likely.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f4725c96",
+      "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy",
+      "url": "https://fool.com/investing/2026/12/27/spacex-at-usd155-a-share-here-s-the-valuation-math-to-run-before-you-buy?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T09:30:02.000Z",
+      "snippet": "The aerospace and AI company still looks cheap relative to its growth potential.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "3e2eb6e7",
+      "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+      "url": "https://fool.com/investing/2026/12/27/nvidia-stock-has-a-history-of-big-january-price-swings-here-s-what-to-expect-for-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T09:26:02.000Z",
+      "snippet": "A look back shows significant volatility for the company's stock during the month, and 2027 may be no different.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f26d6be1",
+      "title": "“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
+      "url": "https://tikr.com/blog/another-100x-in-ai-compute-over-4-to-5-years-says-amd-ceo-lisa-su-time-to-buy-amd?amp%3B.tsrc=rss&amp%3Btlnk=yf-261227-r5v3xm2v",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T09:10:25.000Z",
+      "snippet": "Key TakeawaysAMD CEO Lisa Su’s call for “another 100x” in AI compute over four to five years came back around on Christmas Day, with AMD stock up 125% in 2026. 100x more compute won’t bring 100x more revenue: analysts expect AMD’s revenue to grow about 4x from 2025 to 2028.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "0d9e6a92",
+      "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
+      "url": "https://fool.com/investing/2026/12/27/nvidia-stock-is-closing-out-a-losing-year-here-s-where-i-think-it-will-be-in-3-years?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T08:57:02.000Z",
+      "snippet": "How much of its extraordinary profitability the AI chipmaker can sustain could make all the difference for investors.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "476edd60",
+      "title": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
+      "url": "https://fool.com/coverage/charts/2026/12/27/uipath-vs-sentinelone-here-s-what-revenue-trends-over-the-last-eight-quarters-reveal-for-investors?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T08:30:36.000Z",
+      "snippet": "UiPath's total sales are higher than SentinelOne's, but the cybersecurity expert experienced consistent quarterly growth.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "b1432b0d",
+      "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
+      "url": "https://fool.com/investing/2026/12/27/the-last-time-nvidia-was-this-far-below-its-high-it-took-6-months-to-recover-here-s-what-that-could-mean-for-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-27T07:29:01.000Z",
+      "snippet": "Nvidia's circumstances are different this time around.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "2bb64e5e",
       "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
@@ -12,102 +238,6 @@
       "authors": [
         "Reuters"
       ],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "5fcc84ae",
-      "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
-      "url": "https://fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T05:20:02.000Z",
-      "snippet": "Wall Street’s Nvidia targets run from $130 to $350. The answer is probably in between, and that still leaves plenty of upside.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "5eb79fa9",
-      "title": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
-      "url": "https://tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?amp%3B.tsrc=rss&amp%3Btlnk=yf-261227-ff7c95pj",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T04:53:40.000Z",
-      "snippet": "Key TakeawaysPresident Trump said “I don’t want to preside over a depression” when he was asked about backing Jensen Huang’s return as Nvidia’s CEO. Having the president on his side makes Huang’s job safer, and that should shrink the key-man discount on Nvidia’s stock.",
-      "authors": [],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "141e2269",
-      "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
-      "url": "https://fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T02:52:01.000Z",
-      "snippet": "Is Archer Aviation a better stock to own than Nvidia for 2027?",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "db2d83ad",
-      "title": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027",
-      "url": "https://fool.com/investing/2026/12/26/here-s-what-usd500-invested-in-anthropic-stock-could-be-worth-by-the-end-of-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T02:20:02.000Z",
-      "snippet": "What comes next for this industry leader?",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "07f60200",
-      "title": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
-      "url": "https://tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?amp%3B.tsrc=rss&amp%3Btlnk=yf-261226-9fh9qr69",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T01:52:20.000Z",
-      "snippet": "Key TakeawaysMicron Technology (MU) reported record quarterly revenue of $63. 61 billion, but its shares fell 6.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "1658f862",
-      "title": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
-      "url": "https://fool.com/investing/2026/12/26/prediction-anthropic-stock-will-underperform-the-s-and-p-500-in-2027-here-s-why?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T00:53:02.000Z",
-      "snippet": "Claude is winning over businesses at a breathtaking pace, but I think a wave of newly unlocked shares and slower growth will keep Anthropic's stock behind the S&P 500 in 2027.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "4efa8807",
-      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
-      "url": "https://fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T00:05:02.000Z",
-      "snippet": "Nvidia can overcome potential curbs on chip shipments to China and deliver impressive gains in 2027.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "836387af",
-      "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-26T22:30:05.000Z",
-      "snippet": "Quick Read Nvidia CEO Jensen Huang says companies should use armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks, arguing that most cybersecurity work should rely on models that are practically free. Huang believes deploying swarms of...",
-      "authors": [],
       "panel": "cyber-safety",
       "kind": "article"
     },
@@ -166,6 +296,20 @@
       "kind": "article"
     },
     {
+      "id": "0ef615da",
+      "title": "Short Thoughts: Netflix, and about Broadcom",
+      "url": "https://michaeljburry.substack.com/p/short-thoughts-netflix-and-about",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-25T19:26:40.000Z",
+      "snippet": "All-Map & Master Ranking Places Netflix, Uber, and Broadcom",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "63b9805c",
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "url": "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
@@ -201,20 +345,6 @@
       "snippet": "Our cartoonists look back at a year of covering a new PM and emerging tech threats – along with old favourites Trump and Farage If it has been a tumultuous year for writers, Guardian cartoonists have also been obliged to draw on all their ingenuity and dexterity to keep up with an unceasing news agenda. Today four of…",
       "authors": [
         "Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "0da2978c",
-      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-      "url": "https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-      "source": "The Guardian — Politics",
-      "sourceId": "guardian-politics",
-      "publishedAt": "2026-12-25T05:00:45.000Z",
-      "snippet": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus…",
-      "authors": [
-        "Rowena Mason Whitehall editor"
       ],
       "panel": "politics",
       "kind": "article"
@@ -761,9 +891,9 @@
       "kind": "article"
     },
     {
-      "id": "d71a49d1",
+      "id": "d9a3d0fe",
       "title": "Tech Life",
-      "url": "https://bbc.co.uk/sounds/play/w3ct8jz1?amp%3Bat_campaign=rss&at_medium=RSS",
+      "url": "https://bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?amp%3Bat_campaign=rss&at_medium=RSS",
       "source": "BBC Technology",
       "sourceId": "bbc-technology",
       "publishedAt": "2026-12-22T22:30:00.000Z",
@@ -796,6 +926,20 @@
         "Jason Sparapani | Jane Halpern | Department of Materials Science and Engineering | Department of Electrical Engineering and Computer Science"
       ],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "b9846982",
+      "title": "The Trading Post, December 22, 2026",
+      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-22-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-22T19:20:57.000Z",
+      "snippet": "Turning to the Land of the Rising Sun",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -903,6 +1047,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-12-22T12:00:42.000Z",
       "snippet": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -996,20 +1141,6 @@
       "kind": "article"
     },
     {
-      "id": "0c32146b",
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "url": "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-21T21:52:38.000Z",
-      "snippet": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "authors": [
-        "Paresh Dave"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "5760c25f",
       "title": "When AI can outthink us, what still makes humans special?",
       "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
@@ -1033,6 +1164,20 @@
       "snippet": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "authors": [],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "bcddd9ed",
+      "title": "The Trading Post, December 21, 2026",
+      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-21T20:36:02.000Z",
+      "snippet": "Another Short Story. Updated All Map & Master Ranking.",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -1131,20 +1276,6 @@
       "snippet": "Big AI questions loom for 2027 after Americans beat back data centers.",
       "authors": [
         "Ashley Belanger"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "07b6772b",
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "url": "https://wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "snippet": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "authors": [
-        "John Semley"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -1562,6 +1693,20 @@
       "kind": "article"
     },
     {
+      "id": "1a0c4161",
+      "title": "History Rhymes: My Scion Capital Letters to Investors, 2000-2003",
+      "url": "https://michaeljburry.substack.com/p/history-rhymes-my-scion-capital-letters",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-17T16:11:41.000Z",
+      "snippet": "Plus, Buffett’s Berkshire Letters, Buffett’ partnership letters, and a fantasy book recommendation.",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "5126b0f0",
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
@@ -1580,6 +1725,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-12-17T12:00:06.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -1729,6 +1875,20 @@
       "publishedAt": "2026-12-16T16:00:35.000Z",
       "snippet": "",
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0f6b68f7",
+      "title": "The Trading Post, December 16, 2026",
+      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-16T15:44:17.000Z",
+      "snippet": "Fannie Mae & Freddie Mac, NVIDIA, and more",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -2242,6 +2402,20 @@
       "kind": "article"
     },
     {
+      "id": "168e4c32",
+      "title": "Trading Post December 14, 2026 + All Map & Master Ranking",
+      "url": "https://michaeljburry.substack.com/p/trading-post-december-14-2026-all",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-14T16:37:40.000Z",
+      "snippet": "Hong Kong Stocks,",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "56d3f065",
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
@@ -2250,6 +2424,20 @@
       "publishedAt": "2026-12-14T12:00:00.000Z",
       "snippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "8eecf4f1",
+      "title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
+      "url": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-14T04:45:14.000Z",
+      "snippet": "Year-end 2026 - Who Wants to Show They Own Hong Kong Stocks? JD.com, JD Logistics, Meituan, Xiaomi, and more",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -2600,6 +2788,20 @@
       "kind": "article"
     },
     {
+      "id": "8cf1c766",
+      "title": "Trading Post December 9, 2026",
+      "url": "https://michaeljburry.substack.com/p/trading-post-december-9-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-09T21:04:18.000Z",
+      "snippet": "A Single New Buy and Adobe - Check the December Thought Pad for My Live Commentary on Earnings and the Call",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "6b402534",
       "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
@@ -2827,6 +3029,20 @@
       "kind": "article"
     },
     {
+      "id": "1dcf6773",
+      "title": "Trading Post December 8, 2026",
+      "url": "https://michaeljburry.substack.com/p/trading-post-december-8-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-08T18:27:58.000Z",
+      "snippet": "Putting Money Where My Mouth Is, Two New Shorts, Two New Longs",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "e175235e",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -2972,6 +3188,20 @@
       "kind": "article"
     },
     {
+      "id": "c9a6b624",
+      "title": "2026 Year-End Cassandra Unchained Stock Universe & Review with Updated Master Rankings & All Map",
+      "url": "https://michaeljburry.substack.com/p/2026-year-end-cassandra-unchained",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-07T18:17:59.000Z",
+      "snippet": "Plus, The Price of Growth, and, by Request, Added Nike (NKE), Tencent (700 HK), Sallie Mae (SLM), Updated others",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "f0640a2a",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
@@ -3090,6 +3320,20 @@
       "kind": "article"
     },
     {
+      "id": "c475f4c4",
+      "title": "Build-A-Bear Part III: After the Fall, My Analysis",
+      "url": "https://michaeljburry.substack.com/p/build-a-bear-part-iii-after-the-fall",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-04T11:11:12.000Z",
+      "snippet": "Not taking an L Just Yet",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "c40de1c6",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -3178,6 +3422,20 @@
         "Cara Giaimo | MIT Laboratory for Information and Decision Systems"
       ],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "bf5b0178",
+      "title": "CU Universe Valuation Master Ranking with Complete All Map Update, December 3, 2026",
+      "url": "https://michaeljburry.substack.com/p/cu-universe-valuation-master-ranking",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-12-03T20:58:08.000Z",
+      "snippet": "Where Stocks Discusssed on CU during its First Year Rank Against Each Other Today",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -3271,6 +3529,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-12-03T12:00:09.000Z",
       "snippet": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -3319,6 +3578,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-12-02T10:46:44.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -3330,6 +3590,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-12-02T10:43:32.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -3523,6 +3784,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-12-01T12:00:23.000Z",
       "snippet": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -3594,6 +3856,20 @@
       "kind": "article"
     },
     {
+      "id": "172334f4",
+      "title": "Big, Safe Stocks? Ranking the Stock Market’s Generals",
+      "url": "https://michaeljburry.substack.com/p/big-safe-stocks-ranking-the-stock",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-30T18:40:29.000Z",
+      "snippet": "Foundations: A Forensic Ranking & Examination of the U.S. Market’s Most Respected Stocks",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "9e9b6705",
       "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
       "url": "https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
@@ -3649,6 +3925,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-11-30T12:00:18.000Z",
       "snippet": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -3750,6 +4027,20 @@
       "kind": "article"
     },
     {
+      "id": "49943e20",
+      "title": "Portpourri November 25, 2026",
+      "url": "https://michaeljburry.substack.com/p/portpourri-november-25-2026",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-25T07:28:27.000Z",
+      "snippet": "Welcome to the Second Edition of Portpourri, CU's Portfolio Review Feature",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "4a03e244",
       "title": "Migrating our Messages API to Rust",
       "url": "https://anthropic.com/research/migrating-api-to-rust",
@@ -3796,6 +4087,20 @@
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "snippet": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "718fb295",
+      "title": "Short Thoughts & Trading Post November 24, 2026",
+      "url": "https://michaeljburry.substack.com/p/short-thoughts-and-trading-post-november",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-24T14:44:38.000Z",
+      "snippet": "Jonathan Krinsky is my favorite technical analyst in part because he really likes history.",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -3974,6 +4279,20 @@
       "kind": "article"
     },
     {
+      "id": "4e83aa80",
+      "title": "Trading Post November 20, 2026 - Turn! Turn! Turn! -- Now a Free Post!",
+      "url": "https://michaeljburry.substack.com/p/trading-post-november-20-2026-turn",
+      "source": "Cassandra Unchained (Substack)",
+      "sourceId": "cassandra-unchained",
+      "publishedAt": "2026-11-20T16:35:12.000Z",
+      "snippet": "A Time to Cast Away Stones, A Time to Gather Stones Together",
+      "authors": [
+        "Michael Burry"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "1ebe1468",
       "title": "Following the “mathocalypse,” mathematicians consider the future",
       "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
@@ -4057,6 +4376,20 @@
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "snippet": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "31636dd5",
+      "title": "Eight Thoughts On Anthropic’s IPO (And What Comes Next)",
+      "url": "https://bigtechnology.com/p/eight-thoughts-on-anthropics-ipo",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-11-19T16:48:08.000Z",
+      "snippet": "The most successful IPO all time. Now comes the hard part.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -4907,6 +5240,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-11-05T12:00:14.000Z",
       "snippet": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -5180,6 +5514,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-10-29T12:00:07.000Z",
       "snippet": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -5464,6 +5799,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-10-21T12:00:20.000Z",
       "snippet": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -5491,6 +5827,20 @@
       "kind": "article"
     },
     {
+      "id": "86bfa8a6",
+      "title": "Sundar Pichai: Google’s Frontier Imperative, Compute Scarcity Dilemmas, Future AI Products and Businesses",
+      "url": "https://bigtechnology.com/p/sundar-pichai-googles-frontier-imperative",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-10-20T17:47:40.000Z",
+      "snippet": "Google’s CEO on sacrificing cloud revenue for AI research, the future of personal agents, and why he remains confident in the compute buildout.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "5ac31d1e",
       "title": "Voxtral 3",
       "url": "https://mistral.ai/news/voxtral-3",
@@ -5498,6 +5848,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-10-20T12:00:22.000Z",
       "snippet": "Voxtral 3: Mistral's voice agent SDK for real-time speech in 50+ languages, accurate transcription, emotional TTS, deep tool use.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -5663,6 +6014,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-10-15T12:00:00.000Z",
       "snippet": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -5999,6 +6351,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-10-06T12:00:27.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -6012,6 +6365,20 @@
       "snippet": "We’re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
       "authors": [],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "75398f50",
+      "title": "The Key Anthropic Numbers You Need To Know Ahead Of Its IPO",
+      "url": "https://bigtechnology.com/p/the-key-anthropic-numbers-you-need",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-10-05T21:55:07.000Z",
+      "snippet": "We now know the size of Anthropic’s business. But how about the trajectory of its products? We dig in.",
+      "authors": [
+        "Marty Swant"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -6035,6 +6402,20 @@
       "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "b8883fae",
+      "title": "Anthropic’s IPO and Our Collective Leap Of Faith",
+      "url": "https://bigtechnology.com/p/anthropics-ipo-and-our-collective",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-10-02T18:10:13.000Z",
+      "snippet": "The markets rest on the AI story fulfilling its potential. This week, we saw how tenuous that could be.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -6219,6 +6600,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-09-28T15:57:59.000Z",
       "snippet": "Mistral opens a Munich hub for Physics AI and Industrial AI research, partnering with German industry.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -6534,6 +6916,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-09-16T12:00:00.000Z",
       "snippet": "Open, private and multilingual AI is coming to your web browser. Mistral and Mozilla team up to put powerful, trustworthy AI where you already browse.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -6602,6 +6985,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-09-10T10:42:55.000Z",
       "snippet": "Cloudera and Mistral join forces to bring specialized, sovereign AI intelligence to enterprise data, helping regulated industries innovate on their own terms.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -6649,6 +7033,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-09-09T12:00:46.000Z",
       "snippet": "Mistral helped a European energy operator migrate 40,000 lines of Fortran 77 to C++. Learn how it was done, and the lessons to carry forward.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -6695,6 +7080,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-09-08T12:00:22.000Z",
       "snippet": "Mistral today announced that it has raised €3 billion in a Series D funding round at a post-money valuation of more than €21 billion.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7076,6 +7462,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-08-24T16:02:41.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7121,6 +7508,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-08-20T12:00:17.000Z",
       "snippet": "The retrieval layer that helps AI systems navigate, read, and verify information inside even the most complex documents",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7201,6 +7589,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-08-11T12:00:27.000Z",
       "snippet": "Mistral is bringing together the inference infrastructure, open models, and long-term commitments Europe needs to control its AI future, and setting a roadmap for the world.",
+      "authors": [],
       "panel": "politics",
       "kind": "article"
     },
@@ -7236,6 +7625,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-08-04T12:00:26.000Z",
       "snippet": "Shieldstral introduces a 3B open-weights multimodal safety classifier that outperforms models up to 7x its size.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7263,6 +7653,20 @@
       "snippet": "Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer",
       "authors": [],
       "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "c6ae2e35",
+      "title": "When Artificial Intelligence Is Too Valuable To Sell",
+      "url": "https://bigtechnology.com/p/when-artificial-intelligence-is-too",
+      "source": "Big Technology (Substack)",
+      "sourceId": "big-technology",
+      "publishedAt": "2026-07-31T19:30:17.000Z",
+      "snippet": "Just because the AI labs have sold models on a meter until now doesn't mean they'll always do so.",
+      "authors": [
+        "Alex Kantrowitz"
+      ],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -7429,6 +7833,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-07-09T12:00:00.000Z",
       "snippet": "Studio provides a system of record for AI prompts and skills—versioned, owned, and traceable. Iterate fast, ship with control, and ensure consistent AI behavior.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7488,6 +7893,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-07-08T12:00:59.000Z",
       "snippet": "Introducing Robostral Navigate: 8B model achieving 76.6% on R2R-CE with just a single RGB camera. No depth sensors, LiDAR, or multiple cameras needed.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7535,6 +7941,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-07-02T13:55:54.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7594,6 +8001,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-06-24T12:00:30.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7605,6 +8013,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-06-23T12:00:48.000Z",
       "snippet": "Mistral OCR 4 delivers enterprise document AI with 170-language support, bounding boxes, and self-hosted deployment.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7850,6 +8259,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-28T12:00:20.000Z",
       "snippet": "Innovations for global enterprises solving the world’s hardest problems.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7861,6 +8271,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-28T12:00:09.000Z",
       "snippet": "The unified agent for long-horizon productivity and coding, launching with Work and Code modes. Plus, a new Vibe VS Code extension.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7872,6 +8283,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-28T11:42:21.000Z",
       "snippet": "Search Toolkit is a composable framework for building production search pipelines for AI applications.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7907,6 +8319,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-27T12:00:55.000Z",
       "snippet": "A new class of AI models that predict the behavior of physical systems, powering the engineers and hardware products of tomorrow.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7918,6 +8331,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-27T12:00:05.000Z",
       "snippet": "Published breakthroughs pushing the state of the art.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7977,6 +8391,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-23T12:00:26.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7988,6 +8403,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-22T15:01:55.000Z",
       "snippet": "Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -7999,6 +8415,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-05-22T14:48:28.000Z",
       "snippet": "Connect enterprise data to your AI applications with reusable connectors, direct tool calling, and human-in-the-loop approval controls.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8226,6 +8643,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-04-27T12:00:23.000Z",
       "snippet": "Workflows is now in public preview.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8429,6 +8847,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-03-23T16:00:00.000Z",
       "snippet": "Voxtral TTS: A frontier, open-weights text-to-speech model that’s fast, instantly adaptable, and produces lifelike speech for voice agents.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8476,6 +8895,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-03-17T16:00:00.000Z",
       "snippet": "Today, we’re introducing Forge, a system for enterprises to build frontier-grade AI models grounded in their proprietary knowledge.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8487,6 +8907,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-03-16T21:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8498,6 +8919,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-03-16T20:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8509,6 +8931,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-03-16T16:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8844,6 +9267,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-02-04T16:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8927,6 +9351,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-01-27T16:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -8962,6 +9387,7 @@
       "sourceId": "mistral",
       "publishedAt": "2026-01-21T16:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -9189,6 +9615,7 @@
       "sourceId": "mistral",
       "publishedAt": "2025-12-17T15:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -9200,6 +9627,7 @@
       "sourceId": "mistral",
       "publishedAt": "2025-12-09T12:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -9271,6 +9699,7 @@
       "sourceId": "mistral",
       "publishedAt": "2025-12-02T16:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -9366,6 +9795,7 @@
       "sourceId": "mistral",
       "publishedAt": "2025-11-19T12:00:00.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -9545,6 +9975,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-10-27T00:00:00.000Z",
       "snippet": "Advancing Claude for Financial Services",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "cae70775",
+      "title": "Introducing Mistral Studio.",
+      "url": "https://mistral.ai/news/ai-studio",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-10-24T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -9790,6 +10232,18 @@
       "kind": "article"
     },
     {
+      "id": "fb7e81dd",
+      "title": "Mistral raises 1.7B€ to accelerate technological progress with AI",
+      "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-09-09T07:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "a27fdfb1",
       "title": "Anthropic is endorsing SB 53",
       "url": "https://anthropic.com/news/anthropic-is-endorsing-sb-53",
@@ -9835,6 +10289,30 @@
       "snippet": "Anthropic Signs White House Pledge to America's Youth: Investing in AI Education",
       "authors": [],
       "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "ff766daf",
+      "title": "Make Memory work for you.",
+      "url": "https://mistral.ai/news/memory",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-09-02T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "506f79c4",
+      "title": "Le Chat. Custom MCP connectors. Memories.",
+      "url": "https://mistral.ai/news/le-chat-mcp-connectors-memories",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-09-02T04:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -10054,6 +10532,18 @@
       "kind": "article"
     },
     {
+      "id": "8ead9dfb",
+      "title": "Unlocking the potential of vision language models on satellite imagery through fine-tuning",
+      "url": "https://mistral.ai/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-08-01T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "936b8458",
       "title": "Persona vectors: Monitoring and controlling character traits in language models",
       "url": "https://anthropic.com/research/persona-vectors",
@@ -10061,6 +10551,18 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2025-08-01T00:00:00.000Z",
       "snippet": "Persona vectors: Monitoring and controlling character traits in language models",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0d82c940",
+      "title": "Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise",
+      "url": "https://mistral.ai/news/codestral-25-08",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-07-30T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10090,6 +10592,18 @@
       "kind": "article"
     },
     {
+      "id": "6cf76a8c",
+      "title": "Our contribution to a global environmental standard for AI",
+      "url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-07-22T16:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "352155c7",
       "title": "Anthropic to sign the EU Code of Practice",
       "url": "https://anthropic.com/news/eu-code-practice",
@@ -10109,6 +10623,30 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-07-21T00:00:00.000Z",
       "snippet": "Build AI in America",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "31a2cf1b",
+      "title": "Le Chat dives deep.",
+      "url": "https://mistral.ai/news/le-chat-dives-deep",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-07-17T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "a445560e",
+      "title": "Voxtral",
+      "url": "https://mistral.ai/news/voxtral",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-07-15T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10174,6 +10712,18 @@
       "kind": "article"
     },
     {
+      "id": "ff5d1121",
+      "title": "Upgrading agentic coding capabilities with the new Devstral models",
+      "url": "https://mistral.ai/news/devstral-2507",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-07-10T16:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "439df3cb",
       "title": "Lawrence Livermore National Laboratory expands Claude for Enterprise use to empower scientists and researchers",
       "url": "https://anthropic.com/news/lawrence-livermore-national-laboratory-expands-claude-for-enterprise-to-empower-scientists-and",
@@ -10205,6 +10755,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-07-07T00:00:00.000Z",
       "snippet": "The need for transparency in Frontier AI",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "e60d69d7",
+      "title": "Announcing AI for Citizens",
+      "url": "https://mistral.ai/news/ai-for-citizens",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-07-03T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10294,6 +10856,18 @@
       "kind": "article"
     },
     {
+      "id": "58a1dec0",
+      "title": "Mistral Compute",
+      "url": "https://mistral.ai/news/mistral-compute",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-06-11T11:30:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "134a5cd7",
       "title": "Claude in Amazon Bedrock: Approved for use in FedRAMP High and DoD IL4/5 workloads",
       "url": "https://anthropic.com/news/claude-in-amazon-bedrock-fedramp-high",
@@ -10301,6 +10875,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-06-11T00:00:00.000Z",
       "snippet": "Claude in Amazon Bedrock: Approved for use in FedRAMP High and DoD IL4/5 workloads",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "13d94d68",
+      "title": "Magistral",
+      "url": "https://mistral.ai/news/magistral",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-06-10T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10330,6 +10916,18 @@
       "kind": "article"
     },
     {
+      "id": "48bb846e",
+      "title": "Introducing Mistral Code",
+      "url": "https://mistral.ai/news/mistral-code",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-06-04T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "3d32e553",
       "title": "Open-sourcing circuit tracing tools",
       "url": "https://anthropic.com/research/open-source-circuit-tracing",
@@ -10342,6 +10940,18 @@
       "kind": "article"
     },
     {
+      "id": "3fea4425",
+      "title": "Codestral Embed",
+      "url": "https://mistral.ai/news/codestral-embed",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-05-28T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "e6de05be",
       "title": "Reed Hastings appointed to Anthropic’s board of directors",
       "url": "https://anthropic.com/news/reed-hastings",
@@ -10349,6 +10959,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-05-28T00:00:00.000Z",
       "snippet": "Reed Hastings appointed to Anthropic’s board of directors",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "9b38d674",
+      "title": "Build AI agents with the Mistral Agents API",
+      "url": "https://mistral.ai/news/agents-api",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-05-27T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10378,6 +11000,18 @@
       "kind": "article"
     },
     {
+      "id": "72244fab",
+      "title": "Devstral",
+      "url": "https://mistral.ai/news/devstral",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-05-21T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "d8812360",
       "title": "Testing our safety defenses with a new bug bounty program",
       "url": "https://anthropic.com/news/testing-our-safety-defenses-with-a-new-bug-bounty-program",
@@ -10385,6 +11019,30 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-05-14T00:00:00.000Z",
       "snippet": "Testing our safety defenses with a new bug bounty program",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "07924435",
+      "title": "Introducing Le Chat Enterprise",
+      "url": "https://mistral.ai/news/le-chat-enterprise",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-05-07T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "3ec2ef74",
+      "title": "Medium is the new large.",
+      "url": "https://mistral.ai/news/mistral-medium-3",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-05-07T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10469,6 +11127,18 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2025-04-21T00:00:00.000Z",
       "snippet": "Values in the wild: Discovering and analyzing values in real-world language model interactions",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "980ed226",
+      "title": "Evaluating RAG with LLM as a Judge",
+      "url": "https://mistral.ai/news/llm-as-rag-judge",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-04-09T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10582,6 +11252,18 @@
       "kind": "article"
     },
     {
+      "id": "00b559a0",
+      "title": "Mistral Small 3.1",
+      "url": "https://mistral.ai/news/mistral-small-3-1",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-03-17T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "0e84c45b",
       "title": "Auditing language models for hidden objectives",
       "url": "https://anthropic.com/research/auditing-hidden-objectives",
@@ -10594,6 +11276,18 @@
       "kind": "article"
     },
     {
+      "id": "2bb96479",
+      "title": "Mistral OCR",
+      "url": "https://mistral.ai/news/mistral-ocr",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-03-06T17:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "265df118",
       "title": "Anthropic’s recommendations to OSTP for the U.S. AI action plan",
       "url": "https://anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan",
@@ -10601,6 +11295,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-03-06T00:00:00.000Z",
       "snippet": "Anthropic’s recommendations to OSTP for the U.S. AI action plan",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "4d6bfba1",
+      "title": "Empowering product development with an agentic workflow",
+      "url": "https://mistral.ai/news/agentic-workflows-from-meetings-to-dev-tickets",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-03-04T12:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10690,6 +11396,18 @@
       "kind": "article"
     },
     {
+      "id": "7315608a",
+      "title": "Mistral Saba",
+      "url": "https://mistral.ai/news/mistral-saba",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-02-17T14:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "5268d178",
       "title": "Anthropic signs MOU with UK Government to explore how AI can transform UK public services",
       "url": "https://anthropic.com/news/mou-uk-government",
@@ -10709,6 +11427,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2025-02-10T00:00:00.000Z",
       "snippet": "The Anthropic Economic Index",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "3960808a",
+      "title": "The all new le Chat: Your AI assistant for life and work",
+      "url": "https://mistral.ai/news/all-new-le-chat",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-02-06T16:00:00.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -10735,6 +11465,42 @@
       "snippet": "Constitutional Classifiers: Defending against universal jailbreaks",
       "authors": [],
       "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "b62f13a6",
+      "title": "Mistral Small 3",
+      "url": "https://mistral.ai/news/mistral-small-3",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-01-30T12:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "6688b1b4",
+      "title": "Purr-fectly informed",
+      "url": "https://mistral.ai/news/mistral-afp",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-01-16T06:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "4c9e1186",
+      "title": "Codestral 25.01",
+      "url": "https://mistral.ai/news/codestral-2501",
+      "source": "Mistral",
+      "sourceId": "mistral",
+      "publishedAt": "2025-01-13T08:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
