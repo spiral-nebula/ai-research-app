@@ -1,6 +1,182 @@
 {
-  "generatedAt": "2026-12-28T00:32:13.179Z",
+  "generatedAt": "2026-12-28T06:54:41.548Z",
   "items": [
+    {
+      "id": "a63dd06a",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "url": "https://investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-28T06:18:23.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "a7048d44",
+      "title": "Google Unveils Cryptanalysis Safeguards For Gemini To Prevent Cryptography Risks",
+      "url": "https://nasdaq.com/articles/google-unveils-cryptanalysis-safeguards-gemini-prevent-cryptography-risks",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-28T05:41:19.000Z",
+      "snippet": "(RTTNews) - Search engine major Google, affiliated to Alphabet Inc. (GOOG, GOOGL), on Sunday announced that it has unveiled cryptanalysis safeguards for Gemini, with a view to preventing the use of Google's multimodal generative AI system and chatbot for breaking widely used cryp",
+      "authors": [
+        "RTTNews"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "7e7690e4",
+      "title": "OpenAI revenue growth slows as Q4 results miss targets, FT reports",
+      "url": "https://investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-28T05:18:30.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "460df713",
+      "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+      "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T05:02:27.000Z",
+      "snippet": "Rare earth stocks rallied as Trump let China chip export restrictions advance without his signature.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2d060abb",
+      "title": "Singapore charges Megaspeed with financial crimes",
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T04:28:01.000Z",
+      "snippet": "Singapore prosecutors filed charges related to financial crimes on Monday against Megaspeed International, which is being investigated over claims that it diverted Nvidia AI chips to China in breach of US export controls.Singapore is believed to be the first country to file charges against Megaspeed, which according…",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "0075de9b",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-28T04:04:59.000Z",
+      "snippet": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "b9380fe9",
+      "title": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
+      "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-satya-nadella-ai-golden-age-human-impact-david-mona-lisa/cNdMe99RaBy?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T03:52:51.000Z",
+      "snippet": "Microsoft CEO Satya Nadella urged the AI industry to improve lives today, calling for practical impact and human control over agents.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2c906e4f",
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-28T03:51:54.000Z",
+      "snippet": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "8715d631",
+      "title": "Singapore charges Megaspeed over alleged handling of criminal proceeds",
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-034202009.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T03:42:02.000Z",
+      "snippet": "Investing.com -- Singapore has charged Megaspeed International with two offences involving the alleged handling of criminal proceeds, escalating scrutiny of the cloud-computing firm at the centre of allegations that advanced Nvidia chips were diverted to China.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "25d08681",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo?amp%3Bat_campaign=rss&at_medium=RSS",
+      "source": "BBC Technology",
+      "sourceId": "bbc-technology",
+      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "cf427c7d",
+      "title": "Asian Markets Trade Mostly Lower",
+      "url": "https://nasdaq.com/articles/asian-markets-trade-mostly-lower-5",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-28T03:15:53.000Z",
+      "snippet": "(RTTNews) - Asian stock markets are trading mostly lower on Monday, following the lack of cues from global markets due to Christmas Holidays, with thin regional volumes due to holidays in Australia and New Zealand. Technology and semiconductor stocks are taking a hit after US Pre",
+      "authors": [
+        "RTTNews"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "eb546041",
+      "title": "Microsoft's $360 AI proposition faces an uncomfortable test",
+      "url": "https://thestreet.com/investing/microsofts-360-ai-proposition-faces-an-uncomfortable-test?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T02:47:00.000Z",
+      "snippet": "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting for their money.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "14587384",
+      "title": "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
+      "url": "https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T02:15:00.000Z",
+      "snippet": "Infinex founder Kain Warwick argues that more competition between AI labs makes things worse, because the incentives reward rushing and protecting a lead over safety. From Unchained, the no-hype resource for all things crypto.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bbc5e926",
+      "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T01:05:26.000Z",
+      "snippet": "Washington just locked in tougher long term controls on advanced chip exports to China, and the shockwaves reach far beyond Nvidia or ASML. Supply chains are being redrawn, capital is shifting and some stocks tied to non China AI and high end chip demand could quietly gain ground while others absorb the hit. This…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "bf272a50",
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -28,6 +204,18 @@
       "kind": "article"
     },
     {
+      "id": "675c2f5c",
+      "title": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That’s a Problem as AI Debt Markets Cool",
+      "url": "https://tikr.com/blog/five-weeks-after-its-ipo-anthropic-still-has-no-investment-grade-credit-rating-thats-a-problem-as-ai-debt-markets-cool?amp%3B.tsrc=rss&amp%3Btlnk=yf-261227-8h8j445v",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T00:20:16.000Z",
+      "snippet": "Key TakeawaysAnthropic (ANT) received $91. 6 billion in gross IPO proceeds but still lacks an investment-grade credit rating.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
       "id": "86604193",
       "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html?.tsrc=rss",
@@ -49,144 +237,6 @@
       "snippet": "Some of the chipmaker's best Januaries have been followed by a rough 11 months for shareholders.",
       "authors": [],
       "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "8b6c1739",
-      "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
-      "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-27T23:42:02.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "7b220ccb",
-      "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
-      "url": "https://nasdaq.com/articles/there-1-big-obvious-risk-facing-stock-market-2027-history-shows-biggest-risks-might-be",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-27T23:35:02.000Z",
-      "snippet": "Key PointsA new forecast from Lazard suggests that the AI data center buildout might run out of steam in 2027.",
-      "authors": [
-        "The Motley Fool"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2c18c4cb",
-      "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
-      "url": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory?amp%3B.tsrc=rss&amp%3Butm_medium=syndication",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T23:30:00.000Z",
-      "snippet": "Nvidia stock (NVDA) could gain if smaller SK hynix memory stacks help it ship more AI chips. Here is the catch.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "b53e5c79",
-      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-      "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T23:00:09.000Z",
-      "snippet": "Investing.com -- Alphabet’s Google said Sunday it has begun rolling out safeguards to stop people from using its Gemini artificial intelligence models to crack the encryption that protects online banking, private messages and much of the internet.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "a1bcb7cd",
-      "title": "SA Asks: What's the best-positioned AI developer stock right now?",
-      "url": "https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
-      "source": "Seeking Alpha",
-      "sourceId": "seeking-alpha",
-      "publishedAt": "2026-12-27T22:42:31.000Z",
-      "snippet": "",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "96f25053",
-      "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
-      "url": "https://tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?amp%3B.tsrc=rss&amp%3Btlnk=yf-261227-4j88527x",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T22:20:41.000Z",
-      "snippet": "Key TakeawaysTusk Ventures CEO Bradley Tusk said OpenAI can’t really compete with Meta and Alphabet’s Google in consumer agents or ads, and may have to accept a $700 billion valuation instead of $1. 25 trillion.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "7610065f",
-      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January",
-      "url": "https://tikr.com/blog/musk-grok-3-6t-is-about-20-days-to-completion-spacexs-frontier-test-lands-in-mid-january?amp%3B.tsrc=rss&amp%3Btlnk=yf-261227-8g6mf9hp",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T22:20:36.000Z",
-      "snippet": "Key TakeawaysOn Dec. 24, Elon Musk said SpaceX’s 3.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0833f6cc",
-      "title": "Musk: Space Will Be “by Far the Cheapest Place to Put AI” Within 36 Months. That’s Bad News for CoreWeave",
-      "url": "https://tikr.com/blog/musk-space-will-be-by-far-the-cheapest-place-to-put-ai-within-36-months-thats-bad-news-for-coreweave?amp%3B.tsrc=rss&amp%3Btlnk=yf-261227-6m4xhwj2",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T22:06:20.000Z",
-      "snippet": "Key TakeawaysOn Dec. 22, SpaceX recovered a whole Starship for the first time.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2b35273a",
-      "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
-      "url": "https://beincrypto.com/cerebras-lawsuit-ai-accounting-risk?amp%3B.tsrc=rss&amp%3Butm_medium=syndication",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T22:00:00.000Z",
-      "snippet": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "ab56c537",
-      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-      "url": "https://investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-27T21:42:39.000Z",
-      "snippet": "",
-      "authors": [
-        "Reuters"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "b07a6424",
-      "title": "Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True",
-      "url": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-27T21:30:04.000Z",
-      "snippet": "Quick Read Anthony Scaramucci warned that the U.S. government could keep pressuring Nvidia CEO Jensen Huang until he leaves the company if allegations involving restricted chip sales to China prove true. Scaramucci said investigators must determine whether the sales were...",
-      "authors": [],
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -453,18 +503,6 @@
       "authors": [
         "Lee Vinsel"
       ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "2c906e4f",
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "url": "https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-24T06:41:17.000Z",
-      "snippet": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -1041,18 +1079,6 @@
       "kind": "article"
     },
     {
-      "id": "0c10e521",
-      "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
-      "url": "https://cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-22T00:12:34.000Z",
-      "snippet": "CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "ae6cd36f",
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -1098,18 +1124,6 @@
       "authors": [
         "Nate Anderson"
       ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "a5ad1286",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://bbc.co.uk/news/articles/cwm22n3r0575o?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-21T20:46:23.000Z",
-      "snippet": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
