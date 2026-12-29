@@ -1,6 +1,202 @@
 {
-  "generatedAt": "2026-12-29T00:58:08.842Z",
+  "generatedAt": "2026-12-29T07:00:37.463Z",
   "items": [
+    {
+      "id": "cff36d85",
+      "title": "NEXTDC Rejects Goodman And Digital Realty Proposal For Board Seats, Control Without Premium",
+      "url": "https://nasdaq.com/articles/nextdc-rejects-goodman-and-digital-realty-proposal-board-seats-control-without-premium",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-29T05:53:51.000Z",
+      "snippet": "(RTTNews) - Australian data centre operator NEXTDC Limited (NXDCF, NXT.AX) on Tuesday announced that its Board of Directors has rejected a proposal from competitors Goodman Group (GMGSF, GMG.AX) and Digital Realty Trust Inc. (DLR) for two Board seats, new shares issued for Digita",
+      "authors": [
+        "RTTNews"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "4ff6ffef",
+      "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T05:29:16.000Z",
+      "snippet": "Beth Kindig said Google could match or surpass Nvidia’s AI chip shipments in 2027, with up to 10 million TPUs versus 8.8 million Rubin GPUs.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d0c7e779",
+      "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+      "url": "https://fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T05:20:02.000Z",
+      "snippet": "What comes next for the leading AI company?",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d2226077",
+      "title": "Nvidia’s Jensen Huang And Wife Give Away $132M In Shares For Charity",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-jensen-huang-and-wife-give-away-132-m-in-shares-for-charity/cNdwKorRaaU?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T05:16:47.000Z",
+      "snippet": "The couple gifted 622,000 Nvidia shares to their charitable organization Jen-Hsun & Lori Huang Living Trust and another 311,000 shares to an unnamed donor-advised fund.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "4803d1d1",
+      "title": "The Trump Effect: 5 Things The President Said In 2026 That Moved Markets",
+      "url": "https://stocktwits.com/news-articles/markets/equity/the-trump-effect-5-things-the-president-said-in-2026-that-moved-markets/cNdwilcRaaw?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T04:34:20.000Z",
+      "snippet": "From threats to impose tariffs on European countries over Greenland to comments on Intel and Nvidia, U.S. President Donald Trump’s remarks on Truth Social impacted markets in 2026.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "81b1f1e1",
+      "title": "Ross Gerber Says AI Needs Someone With an ‘Ethical Base’ — ‘It’s Not Elon Musk,’ Warns Against Relying Solely on Anthropic's Dario Amodei",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-says-ai-needs-043004326.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T04:30:04.000Z",
+      "snippet": "Quick Read Investor Ross Gerber says the future of artificial intelligence needs leadership grounded in strong ethical principles, arguing that neither Elon Musk nor Anthropic CEO Dario Amodei should have unchecked influence over the technology’s development. His comments reflect growing...",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bf272a50",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-29T04:25:00.000Z",
+      "snippet": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "authors": [
+        "Quentin Fottrell"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "89b042d4",
+      "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T04:21:22.000Z",
+      "snippet": "Advanced Micro Devices (NasdaqGS:AMD) announced a new collaboration with Deloitte LLP to help large enterprises speed up AI adoption. The two firms plan to focus on infrastructure modernization and hybrid cloud optimization to support enterprise-grade AI workloads. AMD is also working with the Open Compute Project…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "a05e3db2",
+      "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+      "url": "https://thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T04:07:00.000Z",
+      "snippet": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bbd6cfe6",
+      "title": "Former Goldman Sachs VP Names 3 Stock Trades for 2027",
+      "url": "https://beincrypto.com/goldman-sachs-nvidia-stock-2027-trades?amp%3B.tsrc=rss&amp%3Butm_medium=syndication",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T04:00:00.000Z",
+      "snippet": "A former Goldman Sachs VP is bullish on Apple and Delta but bets Nvidia stock stays stuck. See what could break the trade.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "dc148dda",
+      "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T03:52:20.000Z",
+      "snippet": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "0b245e72",
+      "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+      "url": "https://fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T03:50:02.000Z",
+      "snippet": "Nvidia should crush the S&P 500 over the next few years.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f2c24996",
+      "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T03:08:06.000Z",
+      "snippet": "Why Synopsys Is Back In Focus Synopsys (SNPS) has moved back onto investors' radar after analysts highlighted the business as a preferred way to gain exposure to AI driven chip design heading into 2027. That renewed attention comes as the stock trades roughly flat over the past month, following a 12% decline over the…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "207fb03d",
+      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+      "url": "https://thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T03:03:00.000Z",
+      "snippet": "Two chip giants carry almost half the load.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "67dd1901",
+      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T02:45:39.000Z",
+      "snippet": "Investing.com -- Singapore has filed criminal charges against Megaspeed International over its alleged involvement in the illegal transfer of Nvidia-powered servers, stepping up efforts to curb the diversion of restricted artificial intelligence chips to China.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "91d7ab26",
+      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+      "url": "https://fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T01:20:03.000Z",
+      "snippet": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
     {
       "id": "f10c9fd2",
       "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
@@ -12,180 +208,6 @@
       "authors": [
         "Angela Moore"
       ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2278c67c",
-      "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-      "url": "https://investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-29T00:42:11.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "17b5cb18",
-      "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
-      "url": "https://fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T00:21:02.000Z",
-      "snippet": "Amazon’s homegrown processors could help it earn more from AI workloads that don’t require GPUs.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "61ca76be",
-      "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario",
-      "url": "https://nasdaq.com/articles/prediction-spacex-stock-will-be-worth-much-end-2027-worst-case-scenario",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-29T00:20:02.000Z",
-      "snippet": "Key PointsSpaceX's capital expenditures could reach $240 billion in 2027 as the company expands its AI infrastructure.",
-      "authors": [
-        "The Motley Fool"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "c182cf22",
-      "title": "UK watchdog tells consumers not to share bank details with AI agents",
-      "url": "https://investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-29T00:18:22.000Z",
-      "snippet": "",
-      "authors": [
-        "Reuters"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0163dd11",
-      "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-      "url": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T00:07:17.000Z",
-      "snippet": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "6ae1f566",
-      "title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
-      "url": "https://thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "snippet": "Hive’s Frank Holmes says Bitcoin and Nvidia moves can outweigh strong results, while its AI cloud business keeps growing.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "4b1cb086",
-      "title": "Would Warren Buffett Buy Nvidia Right Now?",
-      "url": "https://fool.com/investing/2026/12/28/would-warren-buffett-buy-nvidia-right-now?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T23:20:02.000Z",
-      "snippet": "Nvidia stock looks cheap right now. Would Buffett be a buyer?",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0853cbf6",
-      "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T23:11:47.000Z",
-      "snippet": "Amazon.com (NasdaqGS:AMZN) is in talks with Meta and OpenAI to connect AI shopping agents to its marketplace. The discussions focus on a \"fair fee\" model that could apply when external AI agents drive purchases on Amazon. Negotiators are weighing how AI-driven product recommendations might affect Amazon's sponsored…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "eff429f3",
-      "title": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife",
-      "url": "https://seekingalpha.com/news/4687061-jensen-huang-gifts-nvidia-shares-foundation-started-by-him-and-his-wife?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
-      "source": "Seeking Alpha",
-      "sourceId": "seeking-alpha",
-      "publishedAt": "2026-12-28T23:11:31.000Z",
-      "snippet": "",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "377b1ce4",
-      "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
-      "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T22:50:34.000Z",
-      "snippet": "Recursive self-denial: Deirdre Bosa breaks down why US tech controls are at a crossroads. Plus, new data suggest cybersecurity may not be fueling AI growth as we assumed. And stocks close lower as chip export controls and a US strike on Cuba weigh on sentiment, with more to digest on OpenAI's (OPAI.PVT) revenue…",
-      "authors": [],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "edbec33b",
-      "title": "Musk Admits SpaceX’s Deeper Grok Looping Code Doesn’t “Yet Show Confidence.” Grok 3.6T’s Payoff Rides on the Fix",
-      "url": "https://tikr.com/blog/musk-admits-spacexs-deeper-grok-looping-code-doesnt-yet-show-confidence-grok-3-6ts-payoff-rides-on-the-fix?amp%3B.tsrc=rss&amp%3Btlnk=yf-261228-3j5ph6h8",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T22:43:06.000Z",
-      "snippet": "Key TakeawaysElon Musk said SpaceX’s tests don’t yet show confidence in Grok code that loops more than twice, and promised a fix when the 3. 6T training run finishes in mid-January.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "cb7bf5a9",
-      "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-      "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T22:42:32.000Z",
-      "snippet": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "9c1bcd28",
-      "title": "Opera Limited (OPRA): A 77% Upside Target at 9.8x Earnings, With E-Commerce Slowing",
-      "url": "https://finance.yahoo.com/technology/ai/articles/opera-limited-opra-77-upside-221131523.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T22:11:31.000Z",
-      "snippet": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Opera Limited ranked 10th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "f182582b",
-      "title": "Monday.com (MNDY): $36 Million in AI ARR as Growth Slows to the High Teens",
-      "url": "https://finance.yahoo.com/technology/ai/articles/monday-com-mndy-36-million-221122632.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T22:11:22.000Z",
-      "snippet": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Monday.com ranked 9th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating…",
-      "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
@@ -1020,18 +1042,6 @@
       "kind": "article"
     },
     {
-      "id": "9c132a2e",
-      "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-      "url": "https://cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-22T17:52:32.000Z",
-      "snippet": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "f4bca166",
       "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
@@ -1127,18 +1137,6 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "snippet": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "dbba7ce2",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://bbc.co.uk/news/articles/ckqxxjdl92l7o?amp%3Bat_campaign=rss&at_medium=RSS",
-      "source": "BBC Technology",
-      "sourceId": "bbc-technology",
-      "publishedAt": "2026-12-21T22:46:57.000Z",
-      "snippet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
