@@ -425,6 +425,39 @@ export default function App() {
         </div>
       </div>
 
+      <div className="border-b border-violet-400/15 bg-gradient-to-r from-violet-500/[0.10] via-blue-500/[0.07] to-cyan-500/[0.06]">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-6 py-2.5 text-center text-[13px]">
+          <span className="inline-flex items-center gap-2 text-[#d9d3ff]">
+            <span className="rounded-full border border-violet-300/30 bg-violet-400/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-violet-200">
+              Skill
+            </span>
+            <span className="text-[#cfd2ea]">Want this AI news brief inside your chatbot?</span>
+          </span>
+          <a
+            href="https://www.agensi.io/skills/ai-news-research-skill"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 font-medium text-[#c4b5fd] underline decoration-violet-300/35 underline-offset-4 transition hover:text-[#e4dcff] hover:decoration-violet-300/70"
+          >
+            Get the AI News Research skill for Claude &amp; more
+            <svg
+              viewBox="0 0 24 24"
+              className="h-3.5 w-3.5"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              aria-hidden="true"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M13.5 6H18m0 0v4.5M18 6l-7.5 7.5M6 6.75A2.25 2.25 0 003.75 9v9A2.25 2.25 0 006 20.25h9A2.25 2.25 0 0017.25 18v-3.75"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
       <div className="mx-auto max-w-7xl px-6 py-8">
         <div className="grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_340px]">
           <section className="min-w-0">
