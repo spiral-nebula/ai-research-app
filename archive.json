@@ -1,164 +1,50 @@
 {
-  "generatedAt": "2026-12-29T12:40:35.566Z",
+  "generatedAt": "2026-12-29T18:35:43.640Z",
   "items": [
     {
-      "id": "d09f3bcc",
-      "title": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
-      "url": "https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html?.tsrc=rss",
+      "id": "d15431ed",
+      "title": "Wall Street Sees 74% Upside for Oracle Despite OpenAI Concerns",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-74-upside-182610274.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:34:19.000Z",
-      "snippet": "Equity Armor Investments CIO Brian Stutland sees an opportunity in AI software, though rising Treasury yields could threaten his outlook.",
+      "publishedAt": "2026-12-29T18:26:10.000Z",
+      "snippet": "The software giant's ability to turn its massive AI backlog into profits remains a key concern for investors.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "536f0560",
-      "title": "Digi Power X Receives $21.4 Million Customer Deposit for $171.6 Million, 1.6 MW AI Compute Contract",
-      "url": "https://finance.yahoo.com/technology/ai/articles/digi-power-x-receives-21-123000865.html?.tsrc=rss",
+      "id": "6a9a72a3",
+      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows",
+      "url": "https://fool.com/investing/2026/12/29/could-anthropic-stock-hit-usd1-000-in-2027-here-s-what-one-expert-says-and-what-the-math-shows?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "snippet": "Customer deposits expected to fund over 60% of the NVIDIA Vera Rubin GPU acquisition costs; Company targets up to 10 MW of additional AI compute capacity in 2027MIAMI BEACH, FL / ACCESS Newswire / December 29, 2026 / (NASDAQ:DGXX)(Cboe Canada:DGX) (\"Digi Power X\" or the \"Company\"), an AI data center infrastructure…",
+      "publishedAt": "2026-12-29T18:23:02.000Z",
+      "snippet": "One analyst sees \"a lot of runway\" for the Claude maker, but a $1,000 share price would make Anthropic worth about four times as much as Nvidia.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "f371a781",
-      "title": "GEEKOM to Showcase a New Era of Local AI at CES 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/geekom-showcase-era-local-ai-123000514.html?.tsrc=rss",
+      "id": "7bf58182",
+      "title": "Does OpenAI have a real revenue problem?",
+      "url": "https://finance.yahoo.com/video/does-openai-have-a-real-revenue-problem-182007775.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "snippet": "GEEKOM, a PC brand known for compact, high-performance computing, will showcase its vision for local AI at CES 2027 under the theme \"Your AI Era, Powered by GEEKOM.\" The theme reflects GEEKOM's product direction: making AI powerful enough for serious work, flexible enough to scale and accessible across Mini PCs and…",
+      "publishedAt": "2026-12-29T18:20:07.000Z",
+      "snippet": "Yahoo Finance's Brian Sozzi and his panel of experts weigh in on OpenAI's (OPAI.PVT) reported revenue problem. Today's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "1f1f1677",
-      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-      "url": "https://marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "snippet": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
-      "authors": [
-        "William Gavin"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "4923fb31",
-      "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:28:54.000Z",
-      "snippet": "Taiwan pushes back against Trump's remarks amid growing semiconductor trade tensions.",
-      "authors": [],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "207ad5a3",
-      "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
-      "url": "https://marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-29T12:28:00.000Z",
-      "snippet": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
-      "authors": [
-        "Mark DeCambre"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "bb121a72",
-      "title": "YieldMax Target 12 Semiconductor Option Inc ETF declares $0.7255 dividend",
-      "url": "https://seekingalpha.com/news/4687165-yieldmax-target-12-semiconductor-option-inc-etf-declares-0_7255-dividend?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
-      "source": "Seeking Alpha",
-      "sourceId": "seeking-alpha",
-      "publishedAt": "2026-12-29T12:26:35.000Z",
-      "snippet": "",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "6ba6751e",
-      "title": "Here’s Who Pays If the World’s Biggest Chipmaker Hikes Prices 10% in 2027",
-      "url": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:25:40.000Z",
-      "snippet": "Reports say TSMC may raise chip prices early next year, and the stock barely flinched. Nvidia, AMD, and Apple each face very different margins, and one of them has far less room to absorb the blow than the rest.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2fc2baad",
-      "title": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
-      "url": "https://investing.com/news/stock-market-news/nvidia-vs-anthropic-who-will-dominate-the-ai-trade-in-2027-5105912",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-29T12:20:36.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "f27a9011",
-      "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
-      "url": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:08:30.000Z",
-      "snippet": "Washington's latest restrictions threaten more than advanced chip sales.",
-      "authors": [],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "b41235c8",
-      "title": "Oracle (ORCL), Why Is The Stock Getting Attention Now?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-why-stock-getting-120735145.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:07:35.000Z",
-      "snippet": "Oracle (ORCL) is back in focus after reports that OpenAI missed its internal fourth quarter targets, a development that rattled suppliers and pulled the stock lower in recent trading. Oracle’s latest drop comes after a rough stretch, with the share price down about 39.9% year to date and the 1-year total shareholder…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0b40e486",
-      "title": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
-      "url": "https://tikr.com/blog/heres-what-happens-to-meta-and-amazons-earnings-when-depreciation-catches-up-with-ai-capex?amp%3B.tsrc=rss&amp%3Btlnk=yf-261229-hxw5ww8q",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:07:33.000Z",
-      "snippet": "Key TakeawaysEconomist Ryan Cummings puts five hyperscalers at 92x forward earnings, up from 18x, once depreciation is reset to its long-run share of capex. Analysts expect Meta’s depreciation and amortization to more than triple from 2025 to 2028, with its operating margin falling to 33.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "4cf8a10b",
-      "title": "SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That.",
-      "url": "https://nasdaq.com/articles/spacex-worth-21-trillion-heres-what-has-go-right-2027-justify",
+      "id": "dffbe1da",
+      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+      "url": "https://nasdaq.com/articles/prediction-artificial-intelligence-ai-memory-stock-will-beat-micron-2027",
       "source": "Nasdaq Markets",
       "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-29T12:05:02.000Z",
-      "snippet": "Key PointsSpaceX is more of an AI investment than a space one.",
+      "publishedAt": "2026-12-29T18:17:02.000Z",
+      "snippet": "Key PointsSK Hynix is the biggest manufacturer of high-bandwidth memory.",
       "authors": [
         "The Motley Fool"
       ],
@@ -166,90 +52,48 @@
       "kind": "article"
     },
     {
-      "id": "1a594205",
-      "title": "3 long-term tech stocks to buy and hold through AI uncertainty",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html?.tsrc=rss",
+      "id": "a2e07798",
+      "title": "Oracle Will Be Hit By Tax Loss Selling",
+      "url": "https://247wallst.com/investing/2026/12/29/oracle-will-be-hit-by-tax-loss-selling?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:03:19.000Z",
-      "snippet": "Investing.com -- A screen of US tech stocks with market caps above $100B, ROIC above 15%, five-year revenue CAGR above 10%, and debt/equity below 100% returned 17 matches. Three stand out for a 5+ year hold: Microsoft (MSFT) and Alphabet A (GOOGL) as the core, and Broadcom (AVGO) as the higher-growth, higher-risk…",
+      "publishedAt": "2026-12-29T18:12:08.000Z",
+      "snippet": "Oracle's slide looks like a perfect tax-loss candidate, and Wall Street sees a January rebound. But a massive spending plan, costly debt, and shaky AI demand could turn the usual December playbook upside down.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "c01515d4",
-      "title": "AI flags MIT president's cancer paper as science audits grow",
-      "url": "https://finance.yahoo.com/video/ai-flags-mit-presidents-cancer-120000941.html?.tsrc=rss",
+      "id": "12d0cbf8",
+      "title": "How Investors May Respond To Macquarie Tech Group (ASX:MAQ) 15 Year Anthropic Lease",
+      "url": "https://finance.yahoo.com/technology/ai/articles/investors-may-respond-macquarie-tech-180626485.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "snippet": "AI checks are flagging problems in published science, from a 2016 cancer paper senior-authored by MIT's president to labs at Harvard and Michigan. Host Ejaaz Ahamadeen breaks down how a math student and AI spotted four missing patients, how a Nobel laureate audited his own lab and why he thinks AI will make science…",
+      "publishedAt": "2026-12-29T18:06:26.000Z",
+      "snippet": "Macquarie Technology Group reported that its Macquarie Data Centres subsidiary signed a 15-year IC3 SuperWest lease with an Anthropic unit, with phased capacity delivery, targeted yield on cost, and pass-through operating expenses including power and water. The A$1.1b IC3 SuperWest build, backed by upsized A$950m…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "beaf24e5",
-      "title": "The race to build self-improving AI has an unconventional contender",
-      "url": "https://marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "snippet": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
-      "authors": [
-        "Christine Ji"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "9e899087",
-      "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
-      "url": "https://investing.com/news/stock-market-news/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-5105857",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-29T11:54:26.000Z",
-      "snippet": "",
-      "authors": [
-        "Reuters"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0b1afca3",
-      "title": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose",
-      "url": "https://tikr.com/blog/opinion-ai-guidance-gets-reined-in-when-earnings-season-starts-per-dan-niles-nvidia-has-the-most-to-lose?amp%3B.tsrc=rss&amp%3Btlnk=yf-261229-573jmcg7",
+      "id": "1fe5146b",
+      "title": "Is Taiwan Semiconductor Manufacturing (NYSE:TSM) Cheap As Fair Value Sits Above Its Recent Price?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-nyse-tsm-180623684.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-29T11:50:28.000Z",
-      "snippet": "Key TakeawaysDan Niles expects a tougher January for stocks because he thinks AI-related guidance will be reined in once earnings season starts. Nvidia has the most to lose, since hyperscalers bring in about half its sales and analysts expect 72% revenue growth in the year ending January 2028.",
+      "publishedAt": "2026-12-29T18:06:23.000Z",
+      "snippet": "Taiwan Semiconductor Manufacturing (TSM) has been drawing fresh attention after ranking among the most searched stocks on Zacks.com, putting recent earnings expectations and current valuation in sharper focus for investors. Taiwan Semiconductor Manufacturing shares have cooled off recently, with the stock down 23.83%…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "20029bfb",
-      "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-      "url": "https://nasdaq.com/articles/should-you-buy-nvidia-stock-jan-5-0",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-29T11:37:01.000Z",
-      "snippet": "Key PointsNvidia&rsquo;s CEO is expected to speak at a CES event in Las Vegas on Jan. 5.",
-      "authors": [
-        "The Motley Fool"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2278c67c",
-      "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+      "id": "e62b1c87",
+      "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
       "url": "https://investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-29T11:32:32.000Z",
+      "publishedAt": "2026-12-29T18:04:14.000Z",
       "snippet": "",
       "authors": [
         "Investing.com"
@@ -258,17 +102,243 @@
       "kind": "article"
     },
     {
-      "id": "950309e8",
-      "title": "Amazon vs. Alibaba: Both Are Pouring Billions Into AI, but Which Stock Is the Smarter Buy for 2027?",
-      "url": "https://nasdaq.com/articles/amazon-vs-alibaba-both-are-pouring-billions-ai-which-stock-smarter-buy-2027",
+      "id": "367d1f48",
+      "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030?",
+      "url": "https://247wallst.com/investing/2026/12/29/10000-in-nvidia-stock-vs-10000-in-broadcom-which-could-be-worth-more-by-2030?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T18:03:44.000Z",
+      "snippet": "One AI chip giant is sinking this year while the other keeps climbing, yet a five-year price model sees a surprising gap between them. A CEO exit, export curbs, and a custom chip surge complicate where your $10,000 belongs.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ebfaaaf0",
+      "title": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-axes-claude-desktop-fraud-prevention-test-amid-privacy-criticism-175927406.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:59:27.000Z",
+      "snippet": "Anthropic said it ran the controversial data collection to detect potential fraud like account reselling.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c147924e",
+      "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+      "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:58:55.000Z",
+      "snippet": "Sit-down chains had a far better year than Nvidia, and investors are paying up for their stocks.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "412de67a",
+      "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
+      "url": "https://247wallst.com/investing/2026/12/29/cathie-wood-and-jim-cramer-are-both-buying-anthropic-the-stock-has-soared-69-in-a-month-should-you-follow-them-in?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:52:53.000Z",
+      "snippet": "Two of the market's best-known stock pickers just made quiet moves into the freshly public AI lab, yet both kept their bets small. What do they see, and what risks lurk in the lockup calendar and the first earnings report?",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "00c5bb6b",
+      "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
+      "url": "https://fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:50:02.000Z",
+      "snippet": "One of these stocks trades at nearly twice the earnings multiple of the other, even though its revenue is growing far more slowly.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "715cacc0",
+      "title": "Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget",
+      "url": "https://tikr.com/blog/opinion-expect-a-trillion-and-a-half-of-capex-spending-next-year-nvidias-bears-are-fighting-the-budget?amp%3B.tsrc=rss&amp%3Btlnk=yf-261229-8c56pqx9",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:36:52.000Z",
+      "snippet": "Key TakeawaysNvidia (NVDA) could benefit from the $1. 5 trillion in capital expenditures Citi strategist Stuart Kaiser expects in 2027.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2c963b79",
+      "title": "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140",
+      "url": "https://247wallst.com/investing/2026/12/29/trump-let-the-chip-export-bill-move-forward-why-im-still-buying-nvidia-around-140?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:36:13.000Z",
+      "snippet": "Washington just rewrote the rules for selling AI chips to China, and Nvidia's stock still sits well below where it started the year. One investor explains why the filings point somewhere the headlines miss, and what could still break the thesis.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "f90d66b4",
+      "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-says-ai-bubble-173201946.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:32:01.000Z",
+      "snippet": "“The Big Short” investor Michael Burry believes the AI bubble has burst. He warns that funding problems tied to Nvidia (NVDA) could bring forward the peak in AI spending. Burry has also renewed his short position in Palantir (PLTR), calling its nearly $500 billion valuation “laughable.” His Palantir bet adds to his…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "6bb798cd",
+      "title": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027",
+      "url": "https://fool.com/investing/2026/12/29/nvidia-bull-vs-bear-what-has-to-go-right-or-wrong-for-the-stock-in-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:27:01.000Z",
+      "snippet": "What lies ahead for the world's top data center chipmaker in the new year?",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2dbb05a0",
+      "title": "Taiwan Semiconductor's Reported 2027 CapEx Plan Signals Robust Chip, Hardware Demand, Wedbush Says",
+      "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-apos-reported-2027-172310286.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-29T17:23:10.000Z",
+      "snippet": "Taiwan Semiconductor Manufacturing's (TSM) reported capital investment plan for 2027 suggests demand",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bbb71e75",
+      "title": "Tuesday's ETF Movers: BUG, DWLD",
+      "url": "https://nasdaq.com/articles/tuesdays-etf-movers-bug-dwld",
       "source": "Nasdaq Markets",
       "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-29T11:06:01.000Z",
-      "snippet": "Key PointsAmazon is accelerating its AI and cloud infrastructure investments, supported by strong AWS growth and its expanding advertising business.",
+      "publishedAt": "2026-12-29T17:04:06.000Z",
+      "snippet": "In trading on Tuesday, the Global X Cybersecurity ETF is outperforming other ETFs, up about 2.6% on the day. Components of that ETF showing particular strength include shares of Arqit Quantum, up about 14.5% and shares of Rapid7, up about 5.1% on the day. And underperforming o",
       "authors": [
-        "The Motley Fool"
+        "BNK Invest"
       ],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "73f46109",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-29T16:12:58.000Z",
+      "snippet": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "7f4cbe58",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-29T16:11:44.000Z",
+      "snippet": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "52ee7979",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "url": "https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-29T15:55:32.000Z",
+      "snippet": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "29b774c8",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "source": "Google AI",
+      "sourceId": "google-ai",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "snippet": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "authors": [
+        "News from Google Team"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "08e71e81",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google AI",
+      "sourceId": "google-ai",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "snippet": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue. Here are Google’s latest AI updates from December 2026",
+      "authors": [
+        "News from Google Team"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "a7710a8f",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "authors": [
+        "Allison Johnson"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "8d247e52",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "snippet": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy…",
+      "authors": [
+        "Lauren Feiner"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "d9f5ed99",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it…",
+      "authors": [
+        "Jess Weatherbed"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -283,20 +353,6 @@
         "Emily Mullin"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "cfb7c636",
-      "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
-      "url": "https://nasdaq.com/articles/alphabet-vs-microsoft-heres-better-artificial-intelligence-ai-stock-buy-10000-right-now",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-29T10:43:02.000Z",
-      "snippet": "Key PointsAlphabet is outpacing with higher growth rates and is gaining market share in the cloud computing industry at a faster rate.",
-      "authors": [
-        "The Motley Fool"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -38020,46 +38076,6 @@
       "kind": "article"
     },
     {
-      "id": "b83f0b9a",
-      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "url": "https://cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-24T16:11:59.000Z",
-      "snippet": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "22092d10",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-24T13:08:03.000Z",
-      "snippet": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta…",
-      "authors": [
-        "Dominic Preston"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "897d409a",
-      "title": "The night sky is not your server farm",
-      "url": "https://theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "snippet": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received…",
-      "authors": [
-        "Georgina Torbet"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "1dd6f7ab",
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "url": "https://wired.com/story/expired-tired-wired-ai-memes-fake-content",
@@ -38083,20 +38099,6 @@
       "snippet": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
       "authors": [
         "Lauren Goode"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "774a1aee",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-24T10:50:37.000Z",
-      "snippet": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames…",
-      "authors": [
-        "Dominic Preston"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -38244,32 +38246,6 @@
       "kind": "article"
     },
     {
-      "id": "c5263b1a",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-23T16:07:21.000Z",
-      "snippet": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it…",
-      "authors": [
-        "Emma Roth"
-      ],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "8bb401ac",
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "url": "https://cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-23T16:04:16.000Z",
-      "snippet": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-      "authors": [],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "824e2634",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
@@ -38365,18 +38341,6 @@
       "sourceId": "cnbc-tech",
       "publishedAt": "2026-12-23T04:45:19.000Z",
       "snippet": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "3639602a",
-      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "url": "https://cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-23T00:08:53.000Z",
-      "snippet": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -39738,6 +39702,20 @@
       "kind": "article"
     },
     {
+      "id": "f6432a04",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "snippet": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches…",
+      "authors": [
+        "Mark Russinovich"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
       "id": "20ab5de2",
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
@@ -39826,6 +39804,20 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-11T14:59:34.000Z",
       "snippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "acfdc6e0",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "snippet": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path…",
+      "authors": [
+        "Microsoft Research Team"
+      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -40361,18 +40353,6 @@
       "kind": "article"
     },
     {
-      "id": "15a85a03",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "source": "Google AI",
-      "sourceId": "google-ai",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "snippet": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "852ed316",
       "title": "Introducing Gemini Helium",
       "url": "https://deepmind.google/blog/introducing-gemini-helium",
@@ -40480,21 +40460,6 @@
       "snippet": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney,…",
       "authors": [
         "Ming-Yu Liu"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "f0640a2a",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "source": "Google AI",
-      "sourceId": "google-ai",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "snippet": "Abstract intersecting boxes Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "authors": [
-        "Anant Nawalgaria",
-        "Frank Guan"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -41085,6 +41050,20 @@
       "kind": "article"
     },
     {
+      "id": "9e9b6705",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-11-30T17:00:54.000Z",
+      "snippet": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like…",
+      "authors": [
+        "Ayush Gupta, Hima Varshini Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "fd0e6785",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -41636,6 +41615,20 @@
       "kind": "article"
     },
     {
+      "id": "628b0928",
+      "title": "Can AI help build a healthier future?",
+      "url": "https://microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-11-17T16:52:17.000Z",
+      "snippet": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more. The post Can AI help build a healthier…",
+      "authors": [
+        "Doug Burger, Ava Amini, Eric Horvitz, Dr. Eric Topol"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "26c5f3f9",
       "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
       "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it",
@@ -41700,6 +41693,20 @@
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "snippet": "Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
       "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "8781ec86",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "url": "https://microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-11-16T17:01:35.000Z",
+      "snippet": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. The…",
+      "authors": [
+        "Aaron J. Li, Weijia Xu, Chandan Singh, Jeevana Priya Inala, Bin Yu, Ion Stoica, Michel Galley, Jianfeng Gao"
+      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -41776,6 +41783,20 @@
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "snippet": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
       "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f9691c6f",
+      "title": "Microsoft Research Focus – Edition #98",
+      "url": "https://microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-11-12T21:31:57.000Z",
+      "snippet": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft…",
+      "authors": [
+        "Anson Ho"
+      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -41900,6 +41921,20 @@
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "snippet": "",
       "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "765d8432",
+      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+      "url": "https://microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-11-10T20:52:56.000Z",
+      "snippet": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or terminal access. A triggered model…",
+      "authors": [
+        "Dimitris Papailiopoulos"
+      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -42159,6 +42194,20 @@
       "kind": "article"
     },
     {
+      "id": "b5206043",
+      "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
+      "url": "https://microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-11-05T16:00:00.000Z",
+      "snippet": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves AI-generated code meets it for every…",
+      "authors": [
+        "Alex Lavaee, Matthai Philipose"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "51f5b749",
       "title": "Le Chonk brings the brains. Studio puts it to work.",
       "url": "https://mistral.ai/news/build-with-studio",
@@ -42254,6 +42303,20 @@
       "snippet": "Here are some of the companies making headlines in midday trading.",
       "authors": [],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "58ccad4c",
+      "title": "Learn the rules: The hacker mindset",
+      "url": "https://microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-11-03T17:14:38.000Z",
+      "snippet": "Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust, teamwork, leadership, and why solving difficult problems requires curiosity, judgment, agility—and an understanding of the rules. The post Learn the rules: The hacker mindset appeared first…",
+      "authors": [
+        "Weishung Liu, Mike Walker"
+      ],
+      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -42379,6 +42442,20 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-30T14:18:30.000Z",
       "snippet": "Google DeepMind and UK government work together to reduce planning assessment times",
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "d7a8e8f5",
+      "title": "From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
+      "url": "https://microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence",
+      "source": "Microsoft Research",
+      "sourceId": "microsoft-research",
+      "publishedAt": "2026-10-30T13:05:28.000Z",
+      "snippet": "Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used for evaluation under any circumstances. The post From synthetic enterprise data evaluations to real Microsoft Copilot…",
+      "authors": [
+        "Somya Chatterjee, Harshita Sahijwani, Min Chen, Sushmitha Rajeswari Muppa, Dayquan Julienne, Irene Shaffer, Chandra Inguva, Jenny Chen, Minha Hwang, Sam Ade Jacobs"
+      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
