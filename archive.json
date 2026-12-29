@@ -1,86 +1,54 @@
 {
-  "generatedAt": "2026-12-28T18:33:25.752Z",
+  "generatedAt": "2026-12-29T00:58:08.842Z",
   "items": [
     {
-      "id": "d413ea61",
-      "title": "Who will matter in 2027 and why Anthropic and OpenAI may not make the list",
-      "url": "https://finance.yahoo.com/video/who-will-matter-in-2027-and-why-anthropic-and-openai-may-not-make-the-list-182553148.html?.tsrc=rss",
+      "id": "f10c9fd2",
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "url": "https://marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-29T00:50:00.000Z",
+      "snippet": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "authors": [
+        "Angela Moore"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "2278c67c",
+      "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+      "url": "https://investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-29T00:42:11.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "17b5cb18",
+      "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
+      "url": "https://fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T18:25:53.000Z",
-      "snippet": "Host Jake Conley and his panel of experts weigh in on the AI trade and which names will matter in 2027. Today's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Gav Blaxberg, WOLF Financial CEO; Shay Boloor, Futurum Chief Market Strategist; and Sarah Kunst, Cleo Capital Managing Director.",
+      "publishedAt": "2026-12-29T00:21:02.000Z",
+      "snippet": "Amazon’s homegrown processors could help it earn more from AI workloads that don’t require GPUs.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "4b6e3259",
-      "title": "Prediction: Here's What a $10,000 Investment in Nvidia Made Now Will Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
-      "url": "https://fool.com/investing/2026/12/28/prediction-here-s-what-a-usd10-000-investment-in-nvidia-made-now-will-be-worth-by-the-end-of-2027-in-a-best-case-and-worst-case-scenario?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T18:20:02.000Z",
-      "snippet": "Wall Street's price targets for Nvidia vary considerably, but even a partial recovery in the chipmaker's valuation could generate multibagger returns in 2027.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d65194be",
-      "title": "Trade Desk and Criteo: fundamentals, valuation, and pairs trade ideas",
-      "url": "https://finance.yahoo.com/media-advertising/articles/trade-desk-criteo-fundamentals-valuation-181652803.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T18:16:52.000Z",
-      "snippet": "Investing.com -- The adtech sector is moving on two catalysts: Google ad tech antitrust remedies and agentic/AI buying. Valuations have split sharply. Magnite and PubMatic have rallied, while Trade Desk and Criteo sit at low multiples. Figures below are as of Dec 28, 2026 unless stated.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "4abd8827",
-      "title": "Cathie Wood’s Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
-      "url": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-boosted-its-taiwan-semiconductor-stake-29-in-two-weeks-the-stock-is-up-15-this-year?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:52:21.000Z",
-      "snippet": "While ARK quietly trimmed its NVIDIA position, Cathie Wood's flagship fund piled into a different link in the AI chain, and company insiders did the same. Export curbs and a looming trade truce deadline could decide who profits.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "db49fd4a",
-      "title": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
-      "url": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:51:34.000Z",
-      "snippet": "Elon Musk just predicted Starship will soon outlift the rest of Earth combined, and Wall Street is listening. Behind the rally sit chips, fuel cells, and a forecast that could make or break the next leg up.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d4b039a6",
-      "title": "Apollo's 5-Fold AI Growth Forecast Comes With a Catch",
-      "url": "https://finance.yahoo.com/technology/ai/articles/apollos-5-fold-ai-growth-175042871.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:50:42.000Z",
-      "snippet": "The AI infrastructure boom could create an unexpected problem.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "53759ebf",
-      "title": "Caterpillar Just Got a Painful Reminder of the Risks of the AI Boom",
-      "url": "https://nasdaq.com/articles/caterpillar-just-got-painful-reminder-risks-ai-boom",
+      "id": "61ca76be",
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario",
+      "url": "https://nasdaq.com/articles/prediction-spacex-stock-will-be-worth-much-end-2027-worst-case-scenario",
       "source": "Nasdaq Markets",
       "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-28T17:50:02.000Z",
-      "snippet": "Key PointsFinancing difficulties have temporarily halted construction at a major data center project.",
+      "publishedAt": "2026-12-29T00:20:02.000Z",
+      "snippet": "Key PointsSpaceX's capital expenditures could reach $240 billion in 2027 as the company expands its AI infrastructure.",
       "authors": [
         "The Motley Fool"
       ],
@@ -88,12 +56,12 @@
       "kind": "article"
     },
     {
-      "id": "7676469a",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "url": "https://investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
+      "id": "c182cf22",
+      "title": "UK watchdog tells consumers not to share bank details with AI agents",
+      "url": "https://investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-28T17:48:33.000Z",
+      "publishedAt": "2026-12-29T00:18:22.000Z",
       "snippet": "",
       "authors": [
         "Reuters"
@@ -102,53 +70,135 @@
       "kind": "article"
     },
     {
-      "id": "a9db2ba4",
-      "title": "Nvidia Stock Fell After The Cuba Strike. The Bigger Risk Is China, 10% Of Its Sales",
-      "url": "https://trefis.com/stock/nvda/articles/639217/nvidia-stock-fell-after-the-cuba-strike-the-bigger-risk-is-china-10-of-its-sales/2026-12-28?.tsrc=rss",
+      "id": "0163dd11",
+      "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+      "url": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:45:19.000Z",
-      "snippet": "Bombs fell on Cuba early on Monday, and Nvidia stock fell too. You might link the two. The bigger worry is China. A new U.S. law will soon limit which AI chips Nvidia can sell there.",
+      "publishedAt": "2026-12-29T00:07:17.000Z",
+      "snippet": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "e13d3300",
-      "title": "Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027?",
-      "url": "https://nasdaq.com/articles/bloom-energy-vs-vistra-which-energy-stock-better-buy-2027",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-28T17:35:01.000Z",
-      "snippet": "Key PointsBloom Energy is leveraging its solid oxide fuel cell technology to provide on-site power for energy-intensive artificial intelligence data centers.",
-      "authors": [
-        "The Motley Fool"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "30b40de9",
-      "title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
-      "url": "https://247wallst.com/investing/2026/12/28/alphabet-stock-has-plenty-of-wall-street-support-but-theres-a-catch?.tsrc=rss",
+      "id": "6ae1f566",
+      "title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
+      "url": "https://thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:33:44.000Z",
-      "snippet": "Analysts have almost no sell ratings on Google's parent, yet its record AI spending is turning free cash flow negative and adding new shares. Is the bargain price worth what shareholders are quietly paying for it?",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "snippet": "Hive’s Frank Holmes says Bitcoin and Nvidia moves can outweigh strong results, while its AI cloud business keeps growing.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "dae370d0",
-      "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-      "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss",
+      "id": "4b1cb086",
+      "title": "Would Warren Buffett Buy Nvidia Right Now?",
+      "url": "https://fool.com/investing/2026/12/28/would-warren-buffett-buy-nvidia-right-now?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:18:22.000Z",
-      "snippet": "As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)'s stalled revenue growth, Geoffrey Hinton's Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya Nadella's questions about AI's real-world value highlight growing risks behind the…",
+      "publishedAt": "2026-12-28T23:20:02.000Z",
+      "snippet": "Nvidia stock looks cheap right now. Would Buffett be a buyer?",
       "authors": [],
-      "panel": "cyber-safety",
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "0853cbf6",
+      "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T23:11:47.000Z",
+      "snippet": "Amazon.com (NasdaqGS:AMZN) is in talks with Meta and OpenAI to connect AI shopping agents to its marketplace. The discussions focus on a \"fair fee\" model that could apply when external AI agents drive purchases on Amazon. Negotiators are weighing how AI-driven product recommendations might affect Amazon's sponsored…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "eff429f3",
+      "title": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife",
+      "url": "https://seekingalpha.com/news/4687061-jensen-huang-gifts-nvidia-shares-foundation-started-by-him-and-his-wife?amp%3Bfeed_item_type=news&amp%3Butm_medium=referral",
+      "source": "Seeking Alpha",
+      "sourceId": "seeking-alpha",
+      "publishedAt": "2026-12-28T23:11:31.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "377b1ce4",
+      "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+      "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T22:50:34.000Z",
+      "snippet": "Recursive self-denial: Deirdre Bosa breaks down why US tech controls are at a crossroads. Plus, new data suggest cybersecurity may not be fueling AI growth as we assumed. And stocks close lower as chip export controls and a US strike on Cuba weigh on sentiment, with more to digest on OpenAI's (OPAI.PVT) revenue…",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "edbec33b",
+      "title": "Musk Admits SpaceX’s Deeper Grok Looping Code Doesn’t “Yet Show Confidence.” Grok 3.6T’s Payoff Rides on the Fix",
+      "url": "https://tikr.com/blog/musk-admits-spacexs-deeper-grok-looping-code-doesnt-yet-show-confidence-grok-3-6ts-payoff-rides-on-the-fix?amp%3B.tsrc=rss&amp%3Btlnk=yf-261228-3j5ph6h8",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T22:43:06.000Z",
+      "snippet": "Key TakeawaysElon Musk said SpaceX’s tests don’t yet show confidence in Grok code that loops more than twice, and promised a fix when the 3. 6T training run finishes in mid-January.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "cb7bf5a9",
+      "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+      "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T22:42:32.000Z",
+      "snippet": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "9c1bcd28",
+      "title": "Opera Limited (OPRA): A 77% Upside Target at 9.8x Earnings, With E-Commerce Slowing",
+      "url": "https://finance.yahoo.com/technology/ai/articles/opera-limited-opra-77-upside-221131523.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T22:11:31.000Z",
+      "snippet": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Opera Limited ranked 10th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f182582b",
+      "title": "Monday.com (MNDY): $36 Million in AI ARR as Growth Slows to the High Teens",
+      "url": "https://finance.yahoo.com/technology/ai/articles/monday-com-mndy-36-million-221122632.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-28T22:11:22.000Z",
+      "snippet": "We recently published the list, Forget NVIDIA: 10 Under-the-Radar AI Stocks, and Monday.com ranked 9th. For the past two years, NVIDIA has been one of the most prominent ways for investors to gain exposure to artificial intelligence. However, recent developments have raised concerns about the risks of concentrating…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "9ab27319",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "url": "https://cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-28T20:02:19.000Z",
+      "snippet": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "authors": [],
+      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -161,44 +211,6 @@
       "snippet": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
       "authors": [],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "a34eb07a",
-      "title": "Microsoft Corporation (MSFT): Accelerating Backlog and Enterprise Demand Reaffirm AI Monetization Thesis",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-accelerating-backlog-171527360.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:15:27.000Z",
-      "snippet": "Generation Investment Management, an investment management firm, released its third-quarter 2026 investor letter for “Global Equity Strategy.” The letter can be downloaded here. The letter examined shifting market leadership and quality companies leveraging AI for lasting growth. The firm noted that its focus on…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "60bdcb4f",
-      "title": "Chip stocks are booming, but are they predictable?",
-      "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-28T17:08:20.000Z",
-      "snippet": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0e9c6001",
-      "title": "Innodata vs. Nebius: Choosing Which Artificial Intelligence Stock to Buy for 2027",
-      "url": "https://nasdaq.com/articles/innodata-vs-nebius-choosing-which-artificial-intelligence-stock-buy-2027",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-28T16:59:00.000Z",
-      "snippet": "Key PointsInnodata provides critical AI data engineering services to top technology companies.",
-      "authors": [
-        "The Motley Fool"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -227,20 +239,6 @@
         "Emma Roth"
       ],
       "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "bf272a50",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-28T15:00:00.000Z",
-      "snippet": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "authors": [
-        "Quentin Fottrell"
-      ],
-      "panel": "cyber-safety",
       "kind": "article"
     },
     {
@@ -997,18 +995,6 @@
       "kind": "article"
     },
     {
-      "id": "cf577d82",
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "url": "https://cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-22T21:20:19.000Z",
-      "snippet": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "e3494aa1",
       "title": "MIT community members elected to the National Academy of Inventors for 2026",
       "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
@@ -1079,18 +1065,6 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-22T14:02:46.000Z",
       "snippet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "1b0d59e2",
-      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-      "url": "https://cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-22T12:54:40.000Z",
-      "snippet": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
