@@ -1,106 +1,226 @@
 {
-  "generatedAt": "2026-12-31T12:38:06.226Z",
+  "generatedAt": "2026-12-31T18:32:28.275Z",
   "items": [
     {
-      "id": "3fe83ae2",
-      "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-      "url": "https://marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-31T12:31:00.000Z",
-      "snippet": "Why I’m buying overlooked companies that benefit from AI-powered trading",
-      "authors": [
-        "Robert Ross"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "b5b4a610",
-      "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-      "url": "https://marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-31T12:30:00.000Z",
-      "snippet": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
-      "authors": [
-        "Britney Nguyen"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "6bd2b606",
-      "title": "Prediction: Broadcom Will Become a $2 Trillion Company Again on This Date",
-      "url": "https://247wallst.com/investing/2026/12/31/prediction-broadcom-will-become-a-2-trillion-company-again-on-this-date?.tsrc=rss",
+      "id": "bdbd830c",
+      "title": "CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-looks-bargain-180748477.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T12:17:25.000Z",
-      "snippet": "Broadcom's AI chip sales are exploding, yet the stock has barely kept pace while rate hikes and export controls cloud the picture. One analyst sees a bigger prize than Wall Street does and lays out exactly what must go right.",
+      "publishedAt": "2026-12-31T18:07:48.000Z",
+      "snippet": "CoreWeave has had a rough start to the year, with the share price under pressure even as investors debate the long term role of its AI data centre platform. With the stock now reacting sharply to both chip export headlines and commentary on AI infrastructure demand, the real question is whether today's valuation can…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "dfafb2f5",
+      "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T18:07:16.000Z",
+      "snippet": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30%…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "7e0ac7df",
+      "title": "Super Micro Computer (SMCI) Unveiled New AI Storage Hardware, Where Does Fair Value Sit?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-unveiled-180701153.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T18:07:01.000Z",
+      "snippet": "Super Micro Computer (SMCI) has put fresh hardware at the center of the story. The company introduced a Petascale all-flash storage server for AI data centers, concentrating up to 20PB in a single 4U system. Recent trading has been choppy for Super Micro Computer. The share price sits at US$26.07 after a 1-day…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d47c72d4",
+      "title": "Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T18:02:20.000Z",
+      "snippet": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30%…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "402d8b57",
+      "title": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada",
+      "url": "https://finance.yahoo.com/technology/ai/articles/robocoliseum-ii-featured-openais-robotics-180000776.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T18:00:00.000Z",
+      "snippet": "RoboColiseum II, an embodied AI benchmark, was used by OpenAI to assess the robotics capabilities of its latest model, GPT-Ada. In the results published on Dec. 21, OpenAI reported that GPT-Ada scored 58.4 without prior practice runs, ranking first among the five systems compared.[1]",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "d2ae4472",
+      "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+      "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T17:55:08.000Z",
+      "snippet": "A reported financing facility could hand Broadcom locked-in volume while Nvidia sits on the sidelines. But a $50 billion guarantee exposure and an unconfirmed link lurk beneath the bull case. Can the stock really deliver a 2027 breakout?",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ca2daba5",
+      "title": "Cathie Wood’s ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
+      "url": "https://247wallst.com/investing/2026/12/31/cathie-woods-ark-owns-about-1-6-million-anthropic-shares-today-the-stock-is-falling-7-cutting-into-its-34-one-month-rally?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T17:54:08.000Z",
+      "snippet": "A red-hot December run has handed Cathie Wood's funds a paper gain, and now a $24 million bearish bet and a trillion-dollar price tag raise a nagging question. Can Anthropic hold its gains once 2027 trading begins?",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "a2156438",
+      "title": "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today",
+      "url": "https://247wallst.com/investing/2026/12/31/if-you-bought-1000-of-facebook-stock-in-2016-and-never-sold-heres-what-youd-have-today?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T17:47:53.000Z",
+      "snippet": "Meta rewarded patient shareholders, but not without a scandal, a costly rebrand, and a brutal 2022 slump. Now a $9.89 billion settlement and soaring AI spending raise a harder question about whether the next decade can match the last.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c5aae1e8",
+      "title": "Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating",
+      "url": "https://247wallst.com/investing/2026/12/31/hedge-funds-bought-amds-dip-while-retail-fled-why-2027-forces-a-re-rating?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T17:45:46.000Z",
+      "snippet": "Big funds held tight while everyday investors headed for the exits, and AMD's data center boom is reshaping the entire business. One steep valuation question, and a handful of catalysts, will decide whether 2027 rewards the patient.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e5a74ab7",
+      "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+      "url": "https://tikr.com/blog/microsofts-ai-chief-is-deeply-shaken-by-what-were-seeing-that-adds-regulatory-risk-to-microsofts-ai-spending?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-97v8c6pc",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T17:42:43.000Z",
+      "snippet": "Key TakeawaysMicrosoft AI CEO Mustafa Suleyman said he is deeply shaken by what he’s seeing in AI and called it the greatest challenge humanity has ever faced. His warning comes weeks before top AI CEOs testify to Congress on Feb.",
       "authors": [],
       "panel": "politics",
       "kind": "article"
     },
     {
-      "id": "ce475234",
-      "title": "Which Magnificent Seven Stock Should You Own In 2027?",
-      "url": "https://trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31?.tsrc=rss",
+      "id": "dbc4778c",
+      "title": "The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-liquidated-following-concerns-over-174138961.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T12:10:47.000Z",
-      "snippet": "You have new money to invest, and you want one of the Magnificent Seven. Those are Nvidia, Apple, Microsoft, Alphabet, Amazon, Meta and Tesla. Do you buy Nvidia, which has lost 26% so far in 2026? Or Apple, which has gained 25.",
+      "publishedAt": "2026-12-31T17:41:38.000Z",
+      "snippet": "Mayar Capital, an investment management firm, released its Q3 2026 investor letter for the “Mayar Responsible Global Equity Fund.” The letter can be downloaded here. The Fund’s Class A shares returned 2.46% in the quarter, outperforming the MSCI World Index, which gained 1.88%. Year-to-date, the Fund declined 4.04%,…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "6c47cbbf",
-      "title": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-stock-could-trade-121019619.html?.tsrc=rss",
+      "id": "2ade3f32",
+      "title": "A Year in Interviews: 6 Industry Leaders Who Helped Explain Private Markets in 2026",
+      "url": "https://benzinga.com/markets/private-markets/26/12/64536962/a-year-in-interviews-6-industry-leaders-who-helped-explain-private-markets-in-2026?amp%3B.tsrc=rss&amp%3Butm_campaign=partner_feed&amp%3Butm_medium=referral",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T12:10:19.000Z",
-      "snippet": "Amazon.com has delivered a powerful run over the past few years, and with fresh headlines around AI partnerships, energy deals and data center expansion, the open question is whether the current share price lines up with the cash the business can generate. For anyone looking at Amazon.com stock today, the issue is…",
+      "publishedAt": "2026-12-31T17:39:54.000Z",
+      "snippet": "Private markets faced significant changes in 2026, as investors navigated growing private credit concerns, AI-driven opportunities, shifting venture capital valuations and rising corporate distress. Throughout the year, Benzinga spoke with executives, investors and industry experts about the trends reshaping the...",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "dba1280f",
-      "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
-      "url": "https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here?.tsrc=rss",
+      "id": "3012a4b2",
+      "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T12:07:44.000Z",
-      "snippet": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
+      "publishedAt": "2026-12-31T17:32:07.000Z",
+      "snippet": "The Fed's latest minutes quietly put a new worry on the downside list, and it points straight at the biggest customers in the AI trade. Nvidia's results still look strong, so what exactly is the market pricing in?",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "317df42c",
-      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-      "url": "https://finance.yahoo.com/technology/ai/articles/google-treated-consent-speed-bump-120049942.html?.tsrc=rss",
+      "id": "d60d5dbf",
+      "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
+      "url": "https://fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T12:00:49.000Z",
-      "snippet": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent",
+      "publishedAt": "2026-12-31T17:30:02.000Z",
+      "snippet": "This stock hasn’t disappointed long-term shareholders, and it isn’t about to start.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "32e3a214",
-      "title": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session",
-      "url": "https://investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5108669",
+      "id": "d99f9a47",
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "url": "https://cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+      "source": "CNBC Tech",
+      "sourceId": "cnbc-tech",
+      "publishedAt": "2026-12-31T17:00:01.000Z",
+      "snippet": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "3495c41d",
+      "title": "Three big things that will shape the U.S. economy in 2027",
+      "url": "https://marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-31T16:52:00.000Z",
+      "snippet": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
+      "authors": [
+        "Jeffry Bartash"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "ef254cde",
+      "title": "Earlier activism, AI voting to shape 2027 proxy season, Alliance Advisors says",
+      "url": "https://investing.com/news/stock-market-news/earlier-activism-ai-voting-to-shape-2027-proxy-season-alliance-advisors-says-5108915",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-31T12:00:23.000Z",
+      "publishedAt": "2026-12-31T16:00:07.000Z",
       "snippet": "",
       "authors": [
         "Investing.com"
       ],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "a805c09f",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News",
+      "sourceId": "mit-news",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "snippet": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "authors": [
+        "Zach Winn | MIT News"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -115,120 +235,6 @@
         "Justine Calma"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "2f589770",
-      "title": "A hacker stole Gemini AI code from Google. What comes next?",
-      "url": "https://finance.yahoo.com/video/hacker-stole-gemini-ai-code-120000931.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "snippet": "Google says a hacker used an employee credential to copy code from two Gemini 4 AI models on Dec. 24 and 25, and Alphabet disclosed the breach in an SEC filing. Host Ejaaz Ahamadeen breaks down what was taken, the open question of model weights and why the hack has split AI safety and open source camps.",
-      "authors": [],
-      "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "725017a9",
-      "title": "SuperQ Quantum to Be Featured at CES 2027 Foundry; Unveiling Next-Generation Hardware, Software and Commercial Partnerships",
-      "url": "https://finance.yahoo.com/technology/ai/articles/superq-quantum-featured-ces-2027-120000392.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "snippet": "Calgary, Alberta--(Newsfile Corp. - December 31, 2026) - SuperQ Quantum Computing Inc. (CSE: QBTQ) (OTCQB: QBTQF) (FSE: 25X) (\"SuperQ Quantum\", \"SuperQ\", or the \"Company\"), a builder of hybrid quantum-classical computing and cybersecurity technologies, is pleased to announce that it will be featured at the Consumer…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "8b5bc428",
-      "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-      "url": "https://marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "snippet": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-      "authors": [
-        "William Gavin"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "783916f0",
-      "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
-      "url": "https://tikr.com/blog/michael-burry-vs-gavin-baker-nvidia-stock?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-h27v5jh6",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T11:56:50.000Z",
-      "snippet": "Key TakeawaysMichael Burry says the AI bubble has burst and sees AI capital spending peaking within a year, while Gavin Baker says Nvidia (NVDA:NASDAQ) valued like dot-com Cisco would be worth $25 trillion to $30 trillion. At 9.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "8887e9c1",
-      "title": "Amazon’s Anthropic Stake Is Worth About $535 Billion, More Than Its 2027 Capex. Time to Buy Amazon?",
-      "url": "https://tikr.com/blog/amazon-anthropic-stake-value-stock-buy?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-7v58j9jh",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T11:50:44.000Z",
-      "snippet": "Key TakeawaysCounting its convertible notes, Amazon (AMZN:NASDAQ)‘s Anthropic stake was worth about $535 billion at Anthropic (ANT:NASDAQ)‘s Dec. 30 close, more than analysts expect Amazon to spend on capex in 2027.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "c89268f2",
-      "title": "Netskope's Run Rewarded Patience More Than Foresight",
-      "url": "https://trefis.com/stock/ntsk/articles/640620/netskope-s-run-rewarded-patience-more-than-foresight/2026-12-31?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T11:50:27.000Z",
-      "snippet": "When a stock more than doubles in a year, it's easy to assume nobody could have seen it coming. Netskope returned about 147% between December 29, 2025 and December 30, 2026, against about 7% for the S&P 500. The year was about a security business selling to companies that are adopting AI, and its operating loss…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "25e7ee37",
-      "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
-      "url": "https://fool.com/investing/2026/12/31/prediction-nvidia-stock-will-be-worth-this-much-by-year-end-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T11:50:01.000Z",
-      "snippet": "Congressional scrutiny of Jensen Huang could matter more than the company's blowout growth.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "7ac7f3f2",
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "url": "https://marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-31T11:40:00.000Z",
-      "snippet": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-      "authors": [
-        "Hannah Pedone"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "46880fd9",
-      "title": "2 AI IPO Stocks That Could Make You a Fortune in 2027",
-      "url": "https://nasdaq.com/articles/2-ai-ipo-stocks-could-make-you-fortune-2027",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-31T11:31:01.000Z",
-      "snippet": "Key PointsAnthropic's annualized revenue run rate reached about $81 billion at the end of October, and more than half of the Fortune 500 were customers spending at least $100,000 a year.",
-      "authors": [
-        "The Motley Fool"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -15953,6 +15959,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-27T14:50:31.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -16098,30 +16105,6 @@
       "snippet": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
       "authors": [],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "af5256f9",
-      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "url": "https://cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-23T23:58:09.000Z",
-      "snippet": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "619bf953",
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "source": "CNBC Tech",
-      "sourceId": "cnbc-tech",
-      "publishedAt": "2026-12-23T22:12:49.000Z",
-      "snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "authors": [],
-      "panel": "politics",
       "kind": "article"
     },
     {
@@ -16363,6 +16346,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-22T14:02:46.000Z",
       "snippet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17122,6 +17106,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-16T20:03:38.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17147,6 +17132,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-16T16:00:35.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17362,6 +17348,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-15T18:01:30.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17409,6 +17396,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-15T17:53:30.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17474,6 +17462,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-15T09:55:26.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17775,6 +17764,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-11T14:59:34.000Z",
       "snippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17835,6 +17825,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-10T17:06:40.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -17920,6 +17911,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-10T13:59:25.000Z",
       "snippet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -18359,6 +18351,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-08T14:20:38.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -18370,6 +18363,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-08T14:20:38.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -18984,6 +18978,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-01T17:01:46.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -18995,6 +18990,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-12-01T16:58:29.000Z",
       "snippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19302,6 +19298,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-24T13:07:53.000Z",
       "snippet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19365,6 +19362,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-23T16:59:40.000Z",
       "snippet": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19586,6 +19584,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19597,6 +19596,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19646,6 +19646,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-18T18:13:42.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19919,6 +19920,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-12T18:00:50.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -19968,6 +19970,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-11T15:00:15.000Z",
       "snippet": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20031,6 +20034,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-10T16:03:47.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20042,6 +20046,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-10T12:02:28.000Z",
       "snippet": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20053,6 +20058,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-10T11:13:04.000Z",
       "snippet": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20126,6 +20132,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-09T19:51:47.000Z",
       "snippet": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20263,6 +20270,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-05T17:05:16.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20412,6 +20420,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-11-03T17:01:49.000Z",
       "snippet": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20464,20 +20473,6 @@
       "kind": "article"
     },
     {
-      "id": "79fca92e",
-      "title": "Powering up for a pivotal moment",
-      "url": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
-      "source": "MIT News",
-      "sourceId": "mit-news",
-      "publishedAt": "2026-11-02T19:55:00.000Z",
-      "snippet": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
-      "authors": [
-        "Leda Zimmerman | MIT Energy Initiative"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "84622134",
       "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
       "url": "https://nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you",
@@ -20527,6 +20522,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-30T14:18:30.000Z",
       "snippet": "Google DeepMind and UK government work together to reduce planning assessment times",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20600,6 +20596,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-28T17:00:58.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20661,6 +20658,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-27T16:01:38.000Z",
       "snippet": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -20758,6 +20756,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-22T14:30:24.000Z",
       "snippet": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21035,6 +21034,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-15T16:08:03.000Z",
       "snippet": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21130,6 +21130,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-14T02:00:14.000Z",
       "snippet": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+      "authors": [],
       "panel": "politics",
       "kind": "article"
     },
@@ -21165,6 +21166,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-13T19:43:07.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21188,6 +21190,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-13T16:01:58.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21199,6 +21202,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-13T16:01:52.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21354,6 +21358,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-10-06T19:57:04.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21513,6 +21518,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-30T20:01:45.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21524,6 +21530,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-30T15:03:07.000Z",
       "snippet": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21679,6 +21686,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-24T16:20:39.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21702,6 +21710,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-23T16:00:57.000Z",
       "snippet": "Introducing private, server-side memory to Private AI Compute for personal AI.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21713,6 +21722,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-23T15:25:14.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -21906,6 +21916,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-15T17:05:57.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22037,6 +22048,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-08T14:00:15.000Z",
       "snippet": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22096,6 +22108,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-03T15:02:08.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22155,6 +22168,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-02T16:24:24.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22166,6 +22180,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-02T16:18:31.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22201,6 +22216,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-09-01T17:08:51.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22296,6 +22312,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-08-27T16:11:32.000Z",
       "snippet": "",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22307,6 +22324,7 @@
       "sourceId": "deepmind",
       "publishedAt": "2026-08-27T12:59:16.000Z",
       "snippet": "Piloting the world's first double-blind AI evaluations",
+      "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -22342,6 +22360,18 @@
       "sourceId": "google-research",
       "publishedAt": "2026-08-26T18:42:43.000Z",
       "snippet": "Health & Bioscience",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "bfcac21e",
+      "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+      "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-08-26T17:01:00.000Z",
+      "snippet": "Now you can get more intelligent speech-to-text transcription with Gemini 3.5 Transcribe.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -22515,6 +22545,18 @@
       "kind": "article"
     },
     {
+      "id": "bec0cf26",
+      "title": "Introducing Gemini 3.7 Flash",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-08-13T17:04:18.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "f9af231a",
       "title": "Patterns and problems in emerging multiagent systems",
       "url": "https://anthropic.com/research/multiagent-systems",
@@ -22522,6 +22564,18 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-08-13T00:00:00.000Z",
       "snippet": "Here, we identify a few examples of behavioral tendencies in current frontier models and show how they can produce unexpected systemic failures, in hopes of starting a conversation about mitigating these risks.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f5511c8d",
+      "title": "Putting sign language AI into users’ hands",
+      "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-08-12T14:01:59.000Z",
+      "snippet": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -22582,6 +22636,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-08-07T00:00:00.000Z",
       "snippet": "Improving Fable 5's biology safeguards",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "61a9de27",
+      "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-08-06T15:06:15.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -22651,6 +22717,18 @@
       "kind": "article"
     },
     {
+      "id": "2fc6dc62",
+      "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+      "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-30T15:00:59.000Z",
+      "snippet": "Gemini Robotics ER 2 helps robots reason, collaborate, and solve real-world tasks. It represents a step change in video understanding, tool orchestration, and multi-robot collaboration for robotic applications.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "40db98c3",
       "title": "Investigating three real-world incidents in our cybersecurity evaluations",
       "url": "https://anthropic.com/news/investigating-incidents-cybersecurity-evals",
@@ -22660,6 +22738,30 @@
       "snippet": "Investigating three real-world incidents in our cybersecurity evaluations",
       "authors": [],
       "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "2e0a0048",
+      "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+      "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-29T16:02:10.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0ea1a2c4",
+      "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-28T13:21:37.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -22735,6 +22837,18 @@
       "kind": "article"
     },
     {
+      "id": "1ef2c586",
+      "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+      "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-22T13:38:54.000Z",
+      "snippet": "Google commits $40M in AI tokens and credits for the Genesis Mission",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "7b11031c",
       "title": "A research agenda for the Economic Futures Research Fund",
       "url": "https://anthropic.com/news/economic-futures-research-fund-agenda",
@@ -22759,6 +22873,18 @@
       "kind": "article"
     },
     {
+      "id": "a286820b",
+      "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-21T15:16:30.000Z",
+      "snippet": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "22464abc",
       "title": "Anthropic is donating another $20 million to Public First Action",
       "url": "https://anthropic.com/news/donation-public-first-action",
@@ -22778,6 +22904,30 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-07-20T00:00:00.000Z",
       "snippet": "Apply for Anthropic’s AI for Science rare disease research grants",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "e315be3d",
+      "title": "Introducing Gemini 3.5 Flash Cyber",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-17T15:00:11.000Z",
+      "snippet": "Google introduces Gemini 3.5 Flash Cyber, a lightweight cybersecurity model to find and patch vulnerabilities.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "2d50246f",
+      "title": "Our approach to bioresilience",
+      "url": "https://deepmind.google/blog/our-approach-to-bioresilience",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-16T09:30:42.000Z",
+      "snippet": "Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience and AI models.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -22826,6 +22976,18 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-07-14T00:00:00.000Z",
       "snippet": "How Canada uses Claude: Findings from the Anthropic Economic Index",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "4686ca40",
+      "title": "Empowering India’s next generation of innovators with ATL Saathi",
+      "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-13T12:37:28.000Z",
+      "snippet": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -22975,6 +23137,18 @@
       "kind": "article"
     },
     {
+      "id": "8d6bc7c3",
+      "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+      "url": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-07-03T14:25:43.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "bae27e44",
       "title": "Leanstral 1.5: Proof Abundance for All",
       "url": "https://mistral.ai/news/leanstral-1-5",
@@ -22994,6 +23168,18 @@
       "sourceId": "google-research",
       "publishedAt": "2026-06-30T17:03:00.000Z",
       "snippet": "Climate & Sustainability",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "9301fa9d",
+      "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+      "url": "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-30T16:02:40.000Z",
+      "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -23083,6 +23269,18 @@
       "kind": "article"
     },
     {
+      "id": "0ecf2fd7",
+      "title": "Introducing computer use in Gemini 3.5 Flash",
+      "url": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-24T16:30:01.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "8b29733e",
       "title": "Bringing more control over your connectors",
       "url": "https://mistral.ai/news/more-control-over-connectors",
@@ -23143,6 +23341,18 @@
       "kind": "article"
     },
     {
+      "id": "47cdfaff",
+      "title": "Unlocking UK house-building with AI-accelerated planning",
+      "url": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-16T21:29:50.000Z",
+      "snippet": "UK government partners with Google DeepMind to build a new AI-powered prototype aimed at faster housing decisions.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "8b2f69a8",
       "title": "From pixels to planning: Earth AI for nature restoration",
       "url": "https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration",
@@ -23150,6 +23360,18 @@
       "sourceId": "google-research",
       "publishedAt": "2026-06-16T17:30:00.000Z",
       "snippet": "Climate & Sustainability",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "6b5242c0",
+      "title": "Securing the future of AI agents",
+      "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-16T15:46:31.000Z",
+      "snippet": "Securing internal systems with an AI Control Roadmap, combining traditional safeguards and real-time monitoring.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -23251,6 +23473,66 @@
       "kind": "article"
     },
     {
+      "id": "6dfd69d7",
+      "title": "DiffusionGemma: 4x faster text generation",
+      "url": "https://deepmind.google/blog/diffusiongemma-4x-faster-text-generation",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-10T16:24:11.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "d7168624",
+      "title": "Investing in multi-agent AI safety research",
+      "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-10T10:21:19.000Z",
+      "snippet": "Google DeepMind and partners announce a $10M funding call for multi-agent safety research.",
+      "authors": [],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "c1be24f6",
+      "title": "Fluid, natural voice translation with Gemini 3.5 Live Translate",
+      "url": "https://deepmind.google/blog/fluid-natural-voice-translation-with-gemini-35-live-translate",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-09T15:16:25.000Z",
+      "snippet": "Gemini 3.5 Live Translate brings near real-time, natural speech translation to Google AI Studio, Google Translate and Google Meet.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "c66a6d57",
+      "title": "Introducing Gemma 4 12B: a unified, encoder-free multimodal model",
+      "url": "https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-09T14:10:19.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "5bd6594d",
+      "title": "Powering the future of robotics in Europe",
+      "url": "https://deepmind.google/blog/powering-the-future-of-robotics-in-europe",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-09T14:02:33.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "7130b997",
       "title": "NIST Mathematical Proof Supports Transition to a Continuous-Monitor-and-Update Security Model for AI Systems",
       "url": "https://nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
@@ -23272,6 +23554,18 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-06-09T00:00:00.000Z",
       "snippet": "Claude Fable 5 and Claude Mythos 5",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "fedcc19e",
+      "title": "Measuring the impact of learning with AI in Sierra Leone and beyond",
+      "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-06-08T13:04:59.000Z",
+      "snippet": "Results from a randomized controlled trial show the potential of Gemini’s Guided Learning feature to boost engagement and accelerate learning.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -23641,6 +23935,18 @@
       "kind": "article"
     },
     {
+      "id": "ec9cf751",
+      "title": "We’re launching the Google DeepMind Accelerator program in Asia Pacific to tackle environmental risks",
+      "url": "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-21T19:46:42.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "63bf5abe",
       "title": "Empirical Research Assistance (ERA): From Nature publication to catalyzing Computational Discovery",
       "url": "https://research.google/blog/empirical-research-assistance-era-from-nature-publication-to-catalyzing-computational-discovery",
@@ -23665,6 +23971,18 @@
       "kind": "article"
     },
     {
+      "id": "4f0bb81b",
+      "title": "Fast-tracking genetic leads to reverse cellular aging",
+      "url": "https://deepmind.google/blog/fast-tracking-genetic-leads-to-reverse-cellular-aging",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-18T18:21:39.000Z",
+      "snippet": "Biologists use Co-Scientist to find novel factors that successfully rejuvenate human cells.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "29900950",
       "title": "Anthropic acquires Stainless",
       "url": "https://anthropic.com/news/anthropic-acquires-stainless",
@@ -23672,6 +23990,162 @@
       "sourceId": "anthropic-news",
       "publishedAt": "2026-05-18T00:00:00.000Z",
       "snippet": "Anthropic acquires Stainless",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0688882d",
+      "title": "Simulate real-world places with Project Genie and Street View",
+      "url": "https://deepmind.google/blog/simulate-real-world-places-with-project-genie-and-street-view",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-17T19:53:18.000Z",
+      "snippet": "We’re expanding access to Google AI Ultra subscribers globally and introducing a new capability powered by Street View.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "da9a5298",
+      "title": "Introducing Gemini Omni",
+      "url": "https://deepmind.google/blog/introducing-gemini-omni",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-17T19:50:57.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "780f0fd8",
+      "title": "Introducing Google Antigravity 2.0",
+      "url": "https://deepmind.google/blog/introducing-google-antigravity-2-0",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-17T19:43:45.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "3d454c60",
+      "title": "Gemini for Science: AI experiments and tools for a new era of discovery",
+      "url": "https://deepmind.google/blog/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-17T13:50:34.000Z",
+      "snippet": "A collection of science tools and experiments to expand the scale and precision of scientific exploration.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f5ad9d65",
+      "title": "Making it easier to understand how content was created and edited",
+      "url": "https://deepmind.google/blog/making-it-easier-to-understand-how-content-was-created-and-edited",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-17T13:43:50.000Z",
+      "snippet": "We're expanding our tools to help you understand how content was created and edited across the web.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "858d6434",
+      "title": "Strengthening Singapore’s AI Future: A New National Partnership",
+      "url": "https://deepmind.google/blog/strengthening-singapores-ai-future-a-new-national-partnership",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-16T09:13:34.000Z",
+      "snippet": "Google DeepMind and Singapore partner to apply frontier AI to address complex challenges across health, education, and sustainability and more.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "d43a12c9",
+      "title": "Finding the molecular switches behind new infectious diseases",
+      "url": "https://deepmind.google/blog/finding-the-molecular-switches-behind-new-infectious-diseases",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-16T08:16:06.000Z",
+      "snippet": "Clare Bryant uses Co-Scientist to identify genetic triggers in emerging infectious diseases.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "bc0bc221",
+      "title": "Opening new paths in aging research",
+      "url": "https://deepmind.google/blog/opening-new-paths-in-aging-research",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-16T08:08:44.000Z",
+      "snippet": "Calico Life Sciences uses Co-Scientist to connect scattered findings and generate new leads in aging research.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0a2f66aa",
+      "title": "Accelerating discovery of liver disease mechanisms",
+      "url": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-16T08:00:15.000Z",
+      "snippet": "Filippo Menolascina uses Co-Scientist to identify new liver disease treatments and explain why existing drugs only help certain patients.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "6d3a4308",
+      "title": "Uniting biological toolkits for a new approach to ALS",
+      "url": "https://deepmind.google/blog/uniting-biological-toolkits-for-a-new-approach-to-als",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-16T07:53:11.000Z",
+      "snippet": "Co-Scientist unites Boston Children’s Hospital and MIT’s labs to explore new RNA-based treatments for ALS.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "03056bc5",
+      "title": "Uncovering repurposed medicines to fight liver fibrosis",
+      "url": "https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-16T07:40:27.000Z",
+      "snippet": "Stanford geneticist uses Co-Scientist to help find new treatments for chronic liver disease and liver fibrosis.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "84c7e1ca",
+      "title": "How WeatherNext helped the National Hurricane Center better predict Hurricane Melissa’s historic landfall in Jamaica",
+      "url": "https://deepmind.google/blog/how-weathernext-helped-the-national-hurricane-center-better-predict-hurricane-melissas-historic-landfall-in-jamaica",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-16T03:14:17.000Z",
+      "snippet": "Learn how our WeatherNext AI model help forecasters give communities unprecedented time to prepare ahead of the historic Hurricane Melissa.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "cfbadcfe",
+      "title": "Gemini 3.5: frontier intelligence with action",
+      "url": "https://deepmind.google/blog/gemini-3-5-frontier-intelligence-with-action",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-15T22:50:12.000Z",
+      "snippet": "Gemini 3.5 is built to help you execute complex, agentic workflows.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -23725,6 +24199,18 @@
       "kind": "article"
     },
     {
+      "id": "44a80571",
+      "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+      "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-12T14:40:07.000Z",
+      "snippet": "Introducing Co-Scientist, a collaborative AI partner built with Gemini to help researchers accelerate scientific breakthroughs.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "bf8c20f2",
       "title": "Teaching Claude why",
       "url": "https://anthropic.com/research/teaching-claude-why",
@@ -23773,6 +24259,18 @@
       "kind": "article"
     },
     {
+      "id": "b102214f",
+      "title": "AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields",
+      "url": "https://deepmind.google/blog/alphaevolve-impact",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-05-06T10:43:49.000Z",
+      "snippet": "Explore how AlphaEvolve's Gemini-powered algorithms are driving impact across business, infrastructure, and science.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "b17e3f63",
       "title": "Higher usage limits for Claude and a compute deal with SpaceX",
       "url": "https://anthropic.com/news/higher-limits-spacex",
@@ -23816,6 +24314,18 @@
       "sourceId": "google-research",
       "publishedAt": "2026-05-01T16:37:00.000Z",
       "snippet": "Data Mining & Modeling",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "9f914c9b",
+      "title": "Enabling a new model for healthcare with AI co-clinician",
+      "url": "https://deepmind.google/blog/ai-co-clinician",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-04-30T12:14:15.000Z",
+      "snippet": "Researching the path to AI-augmented care and development of an AI co-clinician.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -23881,6 +24391,18 @@
       "kind": "article"
     },
     {
+      "id": "07e7f16d",
+      "title": "Announcing our partnership with the Republic of Korea",
+      "url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-04-27T07:00:06.000Z",
+      "snippet": "Google DeepMind and Korea partner to accelerate scientific breakthroughs using frontier AI models",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "c595aa4a",
       "title": "Anthropic names Theo Hourmouzis General Manager of Australia & New Zealand and officially opens Sydney office",
       "url": "https://anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
@@ -23917,6 +24439,18 @@
       "kind": "article"
     },
     {
+      "id": "aeb113bd",
+      "title": "Decoupled DiLoCo: A new frontier for resilient, distributed AI training",
+      "url": "https://deepmind.google/blog/decoupled-diloco",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-04-22T10:20:03.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "38ab4aaf",
       "title": "Announcing the Anthropic Economic Index Survey",
       "url": "https://anthropic.com/research/economic-index-survey-announcement",
@@ -23948,6 +24482,18 @@
       "sourceId": "google-research",
       "publishedAt": "2026-04-21T16:42:22.000Z",
       "snippet": "Generative AI",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "48a8150e",
+      "title": "Partnering with industry leaders to accelerate AI transformation",
+      "url": "https://deepmind.google/blog/partnering-with-industry-leaders-to-accelerate-ai-transformation",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-04-21T14:54:15.000Z",
+      "snippet": "Google DeepMind partners with global consultancies to bring the power of frontier AI to organizations around the world.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -24013,6 +24559,18 @@
       "kind": "article"
     },
     {
+      "id": "e990ee14",
+      "title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
+      "url": "https://deepmind.google/blog/gemini-3-1-flash-tts-the-next-generation-of-expressive-ai-speech",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-04-15T16:03:19.000Z",
+      "snippet": "Our newest audio model introduces granular audio tags that give you precise control to direct AI speech for expressive audio generation.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "d33bea06",
       "title": "Anthropic’s Long-Term Benefit Trust appoints Vas Narasimhan to Board of Directors",
       "url": "https://anthropic.com/news/narasimhan-board",
@@ -24044,6 +24602,18 @@
       "sourceId": "google-research",
       "publishedAt": "2026-04-13T18:15:59.000Z",
       "snippet": "Education Innovation",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "cd1d3229",
+      "title": "Gemini Robotics-ER 1.6: Powering real-world robotics tasks through enhanced embodied reasoning",
+      "url": "https://deepmind.google/blog/gemini-robotics-er-1-6",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-04-13T15:52:13.000Z",
+      "snippet": "Gemini Robotics ER 1.6: Enhancing spatial reasoning and multi-view understanding for autonomous robotics.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
@@ -24121,6 +24691,18 @@
       "kind": "article"
     },
     {
+      "id": "2d76b55d",
+      "title": "Gemma 4: Byte for byte, the most capable open models",
+      "url": "https://deepmind.google/blog/gemma-4-byte-for-byte-the-most-capable-open-models",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-04-02T16:00:49.000Z",
+      "snippet": "Gemma 4: Our most intelligent open models to date, purpose-built for advanced reasoning and agentic workflows.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "fd801a88",
       "title": "Emotion concepts and their function in a large language model",
       "url": "https://anthropic.com/research/emotion-concepts-function",
@@ -24176,6 +24758,30 @@
       "sourceId": "anthropic-research",
       "publishedAt": "2026-03-31T00:00:00.000Z",
       "snippet": "How Australia uses Claude: Findings from the Anthropic Economic Index",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "cb405f86",
+      "title": "Reimagining the mouse pointer for the AI era",
+      "url": "https://deepmind.google/blog/ai-pointer",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-03-29T10:50:49.000Z",
+      "snippet": "Google DeepMind is transforming the mouse pointer into a context-aware AI partner. Move beyond the friction of traditional prompting with intuitive AI collaboration in Chrome and beyond.",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "6439ff8e",
+      "title": "Gemini 3.1 Flash Live: Making audio AI more natural and reliable",
+      "url": "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable",
+      "source": "Google DeepMind",
+      "sourceId": "deepmind",
+      "publishedAt": "2026-03-26T15:23:35.000Z",
+      "snippet": "Our latest voice model has improved precision and lower latency to make voice interactions more fluid, natural and precise.",
       "authors": [],
       "panel": "silicon-valley",
       "kind": "article"
