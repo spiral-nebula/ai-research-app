@@ -1,51 +1,101 @@
 {
-  "generatedAt": "2026-12-31T06:47:52.666Z",
+  "generatedAt": "2026-12-31T12:38:06.226Z",
   "items": [
     {
-      "id": "d2fadae9",
-      "title": "Rackspace Lands AI Deals Worth About $610 Million",
-      "url": "https://nasdaq.com/articles/rackspace-lands-ai-deals-worth-about-610-million",
-      "source": "Nasdaq Markets",
-      "sourceId": "nasdaq-markets",
-      "publishedAt": "2026-12-31T06:25:56.000Z",
-      "snippet": "Key PointsRackspace expects to operate about 20 to 22 megawatts of AI compute by the end of 2027.",
+      "id": "3fe83ae2",
+      "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+      "url": "https://marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-31T12:31:00.000Z",
+      "snippet": "Why I’m buying overlooked companies that benefit from AI-powered trading",
       "authors": [
-        "The Motley Fool"
+        "Robert Ross"
       ],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "ff55f67e",
-      "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
-      "url": "https://fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick?.tsrc=rss",
+      "id": "b5b4a610",
+      "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+      "url": "https://marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-31T12:30:00.000Z",
+      "snippet": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
+      "authors": [
+        "Britney Nguyen"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "6bd2b606",
+      "title": "Prediction: Broadcom Will Become a $2 Trillion Company Again on This Date",
+      "url": "https://247wallst.com/investing/2026/12/31/prediction-broadcom-will-become-a-2-trillion-company-again-on-this-date?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T06:23:01.000Z",
-      "snippet": "Two relatively small holdings in the fund have likely offset the decline in the AI chipmaker's stock this year.",
+      "publishedAt": "2026-12-31T12:17:25.000Z",
+      "snippet": "Broadcom's AI chip sales are exploding, yet the stock has barely kept pace while rate hikes and export controls cloud the picture. One analyst sees a bigger prize than Wall Street does and lays out exactly what must go right.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "ce475234",
+      "title": "Which Magnificent Seven Stock Should You Own In 2027?",
+      "url": "https://trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T12:10:47.000Z",
+      "snippet": "You have new money to invest, and you want one of the Magnificent Seven. Those are Nvidia, Apple, Microsoft, Alphabet, Amazon, Meta and Tesla. Do you buy Nvidia, which has lost 26% so far in 2026? Or Apple, which has gained 25.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "73a3e824",
-      "title": "Michael Burry sends a strong signal to Nvidia stock investors",
-      "url": "https://thestreet.com/investing/stocks/michael-burry-nvidia-stock-investors-message?.tsrc=rss",
+      "id": "6c47cbbf",
+      "title": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-stock-could-trade-121019619.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T06:07:00.000Z",
-      "snippet": "Burry’s latest comments arrive at a pivotal moment for one of the market’s most closely watched stocks.",
+      "publishedAt": "2026-12-31T12:10:19.000Z",
+      "snippet": "Amazon.com has delivered a powerful run over the past few years, and with fresh headlines around AI partnerships, energy deals and data center expansion, the open question is whether the current share price lines up with the cash the business can generate. For anyone looking at Amazon.com stock today, the issue is…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "5ae365f8",
-      "title": "Asia stocks subdued amid AI, Fed tightening worries; annual gains intact",
-      "url": "https://investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449",
+      "id": "dba1280f",
+      "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
+      "url": "https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T12:07:44.000Z",
+      "snippet": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "317df42c",
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-treated-consent-speed-bump-120049942.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T12:00:49.000Z",
+      "snippet": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "32e3a214",
+      "title": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session",
+      "url": "https://investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5108669",
       "source": "Investing.com",
       "sourceId": "investing-com",
-      "publishedAt": "2026-12-31T05:46:58.000Z",
+      "publishedAt": "2026-12-31T12:00:23.000Z",
       "snippet": "",
       "authors": [
         "Investing.com"
@@ -54,27 +104,159 @@
       "kind": "article"
     },
     {
-      "id": "ff526915",
-      "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
-      "url": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss",
+      "id": "c9b0cd5c",
+      "title": "2026’s biggest power play",
+      "url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "snippet": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+      "authors": [
+        "Justine Calma"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "2f589770",
+      "title": "A hacker stole Gemini AI code from Google. What comes next?",
+      "url": "https://finance.yahoo.com/video/hacker-stole-gemini-ai-code-120000931.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T05:29:48.000Z",
-      "snippet": "Co-CEO Daniel Roberts did not comment on a dispute over an additional 150 megawatts that is ongoing as the company also needs billions more to complete its spending plan.",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "snippet": "Google says a hacker used an employee credential to copy code from two Gemini 4 AI models on Dec. 24 and 25, and Alphabet disclosed the breach in an SEC filing. Host Ejaaz Ahamadeen breaks down what was taken, the open question of model weights and why the hack has split AI safety and open source camps.",
+      "authors": [],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "725017a9",
+      "title": "SuperQ Quantum to Be Featured at CES 2027 Foundry; Unveiling Next-Generation Hardware, Software and Commercial Partnerships",
+      "url": "https://finance.yahoo.com/technology/ai/articles/superq-quantum-featured-ces-2027-120000392.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "snippet": "Calgary, Alberta--(Newsfile Corp. - December 31, 2026) - SuperQ Quantum Computing Inc. (CSE: QBTQ) (OTCQB: QBTQF) (FSE: 25X) (\"SuperQ Quantum\", \"SuperQ\", or the \"Company\"), a builder of hybrid quantum-classical computing and cybersecurity technologies, is pleased to announce that it will be featured at the Consumer…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "cf2a6894",
-      "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-      "url": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027?amp%3B.tsrc=rss&amp%3Butm_medium=syndication",
+      "id": "8b5bc428",
+      "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
+      "url": "https://marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "snippet": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
+      "authors": [
+        "William Gavin"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "783916f0",
+      "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
+      "url": "https://tikr.com/blog/michael-burry-vs-gavin-baker-nvidia-stock?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-h27v5jh6",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "snippet": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains.",
+      "publishedAt": "2026-12-31T11:56:50.000Z",
+      "snippet": "Key TakeawaysMichael Burry says the AI bubble has burst and sees AI capital spending peaking within a year, while Gavin Baker says Nvidia (NVDA:NASDAQ) valued like dot-com Cisco would be worth $25 trillion to $30 trillion. At 9.",
       "authors": [],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "8887e9c1",
+      "title": "Amazon’s Anthropic Stake Is Worth About $535 Billion, More Than Its 2027 Capex. Time to Buy Amazon?",
+      "url": "https://tikr.com/blog/amazon-anthropic-stake-value-stock-buy?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-7v58j9jh",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T11:50:44.000Z",
+      "snippet": "Key TakeawaysCounting its convertible notes, Amazon (AMZN:NASDAQ)‘s Anthropic stake was worth about $535 billion at Anthropic (ANT:NASDAQ)‘s Dec. 30 close, more than analysts expect Amazon to spend on capex in 2027.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "c89268f2",
+      "title": "Netskope's Run Rewarded Patience More Than Foresight",
+      "url": "https://trefis.com/stock/ntsk/articles/640620/netskope-s-run-rewarded-patience-more-than-foresight/2026-12-31?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T11:50:27.000Z",
+      "snippet": "When a stock more than doubles in a year, it's easy to assume nobody could have seen it coming. Netskope returned about 147% between December 29, 2025 and December 30, 2026, against about 7% for the S&P 500. The year was about a security business selling to companies that are adopting AI, and its operating loss…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "25e7ee37",
+      "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
+      "url": "https://fool.com/investing/2026/12/31/prediction-nvidia-stock-will-be-worth-this-much-by-year-end-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T11:50:01.000Z",
+      "snippet": "Congressional scrutiny of Jensen Huang could matter more than the company's blowout growth.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "7ac7f3f2",
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+      "url": "https://marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-31T11:40:00.000Z",
+      "snippet": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+      "authors": [
+        "Hannah Pedone"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "46880fd9",
+      "title": "2 AI IPO Stocks That Could Make You a Fortune in 2027",
+      "url": "https://nasdaq.com/articles/2-ai-ipo-stocks-could-make-you-fortune-2027",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-31T11:31:01.000Z",
+      "snippet": "Key PointsAnthropic's annualized revenue run rate reached about $81 billion at the end of October, and more than half of the Fortune 500 were customers spending at least $100,000 a year.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "bc4b2c44",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "url": "https://wired.com/story/expired-tired-wired-2026-news-quiz",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "snippet": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "authors": [
+        "Reece Rogers"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "0df83013",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://wired.com/story/nurse-advice-about-ai-medical-scribes",
+      "source": "Wired",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-31T10:30:00.000Z",
+      "snippet": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "authors": [
+        "Joshua Winowiecki"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -15344,142 +15526,6 @@
       "kind": "paper"
     },
     {
-      "id": "99869283",
-      "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
-      "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T04:43:31.000Z",
-      "snippet": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "2a8180f4",
-      "title": "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027 — Bats For Legislation",
-      "url": "https://stocktwits.com/news-articles/markets/equity/after-spyware-debacle-anthropic-makes-security-top-priority-for-2027-bats-for-legislation/cN3GuDQRaX0?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T04:36:19.000Z",
-      "snippet": "Dario Amodei said he supports legislation linking access to computing resources for AI research and development to “clear security milestones.\"",
-      "authors": [],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
-      "id": "52c648a6",
-      "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
-      "url": "https://fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T04:28:02.000Z",
-      "snippet": "The pace at which Google is improving its AI models gives investors a bigger concern than the break-in.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "30b24ce5",
-      "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T04:17:04.000Z",
-      "snippet": "Daniel Newman said SpaceX and Anthropic remain commercially intertwined despite AI training tensions.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "3b0cae53",
-      "title": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-msft-700-stock-rough-2026-probably-most-underestimated-large-cap/cN3GuI2RaXg?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T04:09:37.000Z",
-      "snippet": "Ives expects cybersecurity budgets to double within three years, potentially making the sector one of 2027’s biggest outperformers.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d18906c2",
-      "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T04:06:44.000Z",
-      "snippet": "Gen Digital Inc. (NASDAQ:GEN) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. Gen Digital climbed to a new all-time high on Wednesday, as investors loaded up on shares in cybersecurity stocks following hacking incidents involving Google Gemini and Anthropic. In intraday trading, the stock jumped to…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "6268ec95",
-      "title": "Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T04:04:23.000Z",
-      "snippet": "Okta Inc. (NASDAQ:OKTA) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. Okta extended its winning streak to a third consecutive day on Wednesday to hit a new five-year high, following news that cybercriminals are now targeting artificial intelligence operators. In intraday trading, the stock climbed…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "8963bef5",
-      "title": "IonQ Inc. (IONQ) is Suddenly Surging. Here’s Why",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-inc-ionq-suddenly-surging-035945399.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T03:59:45.000Z",
-      "snippet": "IonQ Inc. (NYSE:IONQ) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. IonQ rallied for a second day on Wednesday, jumping 5.83 percent to close at $33.92 apiece, as investor sentiment was bolstered by renewed optimism for the quantum computing sector amid news of cybersecurity threats. Quantum…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "eebbf290",
-      "title": "SentinelOne (S) Smashes Record Ahead of 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-smashes-record-ahead-2027-035551782.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T03:55:51.000Z",
-      "snippet": "SentinelOne Inc. (NYSE:S) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. SentinelOne rallied for a 4th consecutive day on Wednesday to hit a new four-year high, as investors turned more optimistic about its stock following recent hacking incidents involving two artificial intelligence operators. In…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "7ac7f3f2",
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "url": "https://marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-30T22:42:00.000Z",
-      "snippet": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-      "authors": [
-        "Hannah Pedone"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "46d1f6d5",
-      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-      "url": "https://marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-30T20:11:00.000Z",
-      "snippet": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
-      "authors": [
-        "William Gavin"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "8b18588b",
       "title": "Google says the Gemini hack was material. It hasn’t said why",
       "url": "https://cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -15836,20 +15882,6 @@
       "kind": "article"
     },
     {
-      "id": "d780155c",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "snippet": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with…",
-      "authors": [
-        "Emma Roth"
-      ],
-      "panel": "politics",
-      "kind": "article"
-    },
-    {
       "id": "91101ae8",
       "title": "2026 was the year that AI changed security forever",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
@@ -15967,20 +15999,6 @@
       "kind": "article"
     },
     {
-      "id": "77cb7b3a",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "url": "https://wired.com/story/youll-need-to-update-your-phone-more-often-now",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "snippet": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "authors": [
-        "Kate O'Flaherty"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "1c9451b4",
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "url": "https://bbc.co.uk/news/articles/c3rrr5gdreveo?amp%3Bat_campaign=rss&at_medium=RSS",
@@ -16054,20 +16072,6 @@
       "snippet": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
       "authors": [],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "1dd6f7ab",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://wired.com/story/expired-tired-wired-ai-memes-fake-content",
-      "source": "Wired",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "snippet": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "authors": [
-        "Ej Dickson"
-      ],
-      "panel": "silicon-valley",
       "kind": "article"
     },
     {
