@@ -1,171 +1,203 @@
 {
-  "generatedAt": "2026-12-31T18:32:28.275Z",
+  "generatedAt": "2027-01-01T00:32:47.900Z",
   "items": [
     {
-      "id": "bdbd830c",
-      "title": "CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-looks-bargain-180748477.html?.tsrc=rss",
+      "id": "ec7b9419",
+      "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T18:07:48.000Z",
-      "snippet": "CoreWeave has had a rough start to the year, with the share price under pressure even as investors debate the long term role of its AI data centre platform. With the stock now reacting sharply to both chip export headlines and commentary on AI infrastructure demand, the real question is whether today's valuation can…",
+      "publishedAt": "2027-01-01T00:10:18.000Z",
+      "snippet": "Amazon.com (NasdaqGS:AMZN) is linked to Jeff Bezos' new AI venture, Prometheus, which is targeting much faster engineering cycles. Prometheus is using AI tools that Bezos has publicly endorsed to automate and compress complex hardware and software design work. Amazon is preparing supervised delivery robot trials in…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "dfafb2f5",
-      "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss",
+      "id": "a749a87f",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "url": "https://fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T18:07:16.000Z",
-      "snippet": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30%…",
+      "publishedAt": "2027-01-01T00:05:01.000Z",
+      "snippet": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "7e0ac7df",
-      "title": "Super Micro Computer (SMCI) Unveiled New AI Storage Hardware, Where Does Fair Value Sit?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-unveiled-180701153.html?.tsrc=rss",
+      "id": "5d0f9278",
+      "title": "Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems",
+      "url": "https://finance.yahoo.com/technology/ai/articles/foxit-provides-notice-coordinated-cyberattack-234500187.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T18:07:01.000Z",
-      "snippet": "Super Micro Computer (SMCI) has put fresh hardware at the center of the story. The company introduced a Petascale all-flash storage server for AI data centers, concentrating up to 20PB in a single 4U system. Recent trading has been choppy for Super Micro Computer. The share price sits at US$26.07 after a 1-day…",
+      "publishedAt": "2026-12-31T23:45:00.000Z",
+      "snippet": "FREMONT, Calif., December 31, 2026--Foxit, a document productivity platform, today announced that it is notifying customers of a security incident affecting Foxit systems, including Foxit Admin Console. Attackers accessed certain customer integration settings and credentials. Foxit is working to contain the incident,…",
+      "authors": [],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "f5983ee7",
+      "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+      "url": "https://investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-31T23:39:26.000Z",
+      "snippet": "",
+      "authors": [
+        "Investing.com"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "6dc399c1",
+      "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2026-12-31T23:13:31.000Z",
+      "snippet": "AI data center deals reshape the story for Corning Corning (GLW) is back in focus after securing multi year optical connectivity agreements with Meta Platforms and Amazon, each estimated at US$6b, tied to AI driven data center build outs. Those long term commitments point to sizable demand visibility for Corning’s…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "d47c72d4",
-      "title": "Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss",
+      "id": "a0f3b09c",
+      "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+      "url": "https://tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-mgrj722c",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T18:02:20.000Z",
-      "snippet": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30%…",
+      "publishedAt": "2026-12-31T22:59:46.000Z",
+      "snippet": "Key TakeawaysPalo Alto Networks (PANW) closed at $514. 17 on December 31 after Bill Ackman warned that AI is intensifying cybersecurity threats.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "402d8b57",
-      "title": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada",
-      "url": "https://finance.yahoo.com/technology/ai/articles/robocoliseum-ii-featured-openais-robotics-180000776.html?.tsrc=rss",
+      "id": "852539f0",
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+      "url": "https://fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T18:00:00.000Z",
-      "snippet": "RoboColiseum II, an embodied AI benchmark, was used by OpenAI to assess the robotics capabilities of its latest model, GPT-Ada. In the results published on Dec. 21, OpenAI reported that GPT-Ada scored 58.4 without prior practice runs, ranking first among the five systems compared.[1]",
+      "publishedAt": "2026-12-31T22:53:01.000Z",
+      "snippet": "Nvidia could spring a big surprise in the New Year.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "d2ae4472",
-      "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
-      "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout?.tsrc=rss",
+      "id": "8e56034e",
+      "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+      "url": "https://fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:55:08.000Z",
-      "snippet": "A reported financing facility could hand Broadcom locked-in volume while Nvidia sits on the sidelines. But a $50 billion guarantee exposure and an unconfirmed link lurk beneath the bull case. Can the stock really deliver a 2027 breakout?",
+      "publishedAt": "2026-12-31T22:53:01.000Z",
+      "snippet": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "ca2daba5",
-      "title": "Cathie Wood’s ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
-      "url": "https://247wallst.com/investing/2026/12/31/cathie-woods-ark-owns-about-1-6-million-anthropic-shares-today-the-stock-is-falling-7-cutting-into-its-34-one-month-rally?.tsrc=rss",
+      "id": "9f00bc1f",
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:54:08.000Z",
-      "snippet": "A red-hot December run has handed Cathie Wood's funds a paper gain, and now a $24 million bearish bet and a trillion-dollar price tag raise a nagging question. Can Anthropic hold its gains once 2027 trading begins?",
+      "publishedAt": "2026-12-31T22:39:21.000Z",
+      "snippet": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "a2156438",
-      "title": "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today",
-      "url": "https://247wallst.com/investing/2026/12/31/if-you-bought-1000-of-facebook-stock-in-2016-and-never-sold-heres-what-youd-have-today?.tsrc=rss",
+      "id": "6b344dfd",
+      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
+      "url": "https://nasdaq.com/articles/3-tech-giants-buy-january-and-hold-20-years",
+      "source": "Nasdaq Markets",
+      "sourceId": "nasdaq-markets",
+      "publishedAt": "2026-12-31T22:36:02.000Z",
+      "snippet": "Key PointsAmazon is still growing its market share in retail, and AI shopping tools and robots could help it keep growing for years.",
+      "authors": [
+        "The Motley Fool"
+      ],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e1b8bf01",
+      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+      "url": "https://investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
+      "source": "Investing.com",
+      "sourceId": "investing-com",
+      "publishedAt": "2026-12-31T22:30:34.000Z",
+      "snippet": "",
+      "authors": [
+        "Reuters"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "e902029b",
+      "title": "Anthropic's privacy problem just hit Wall Street",
+      "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:47:53.000Z",
-      "snippet": "Meta rewarded patient shareholders, but not without a scandal, a costly rebrand, and a brutal 2022 slump. Now a $9.89 billion settlement and soaring AI spending raise a harder question about whether the next decade can match the last.",
+      "publishedAt": "2026-12-31T22:07:29.000Z",
+      "snippet": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027.…",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "c5aae1e8",
-      "title": "Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating",
-      "url": "https://247wallst.com/investing/2026/12/31/hedge-funds-bought-amds-dip-while-retail-fled-why-2027-forces-a-re-rating?.tsrc=rss",
+      "id": "b8ff0a0d",
+      "title": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
+      "url": "https://finance.yahoo.com/video/gop-aide-house-democrats-ai-agenda-will-be-very-aggressive-220258519.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:45:46.000Z",
-      "snippet": "Big funds held tight while everyday investors headed for the exits, and AMD's data center boom is reshaping the entire business. One steep valuation question, and a handful of catalysts, will decide whether 2027 rewards the patient.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "e5a74ab7",
-      "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
-      "url": "https://tikr.com/blog/microsofts-ai-chief-is-deeply-shaken-by-what-were-seeing-that-adds-regulatory-risk-to-microsofts-ai-spending?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-97v8c6pc",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:42:43.000Z",
-      "snippet": "Key TakeawaysMicrosoft AI CEO Mustafa Suleyman said he is deeply shaken by what he’s seeing in AI and called it the greatest challenge humanity has ever faced. His warning comes weeks before top AI CEOs testify to Congress on Feb.",
+      "publishedAt": "2026-12-31T22:02:58.000Z",
+      "snippet": "Bijan Koohmarale, policy director for House Majority Leader Steve Scalise (R-La.), joins Yahoo Finance's Deirdre Bosa to discuss the Democrats' House majority and its plans for AI regulation, and the chip export package being a \"major victory\" for Anthropic (ANT).",
       "authors": [],
       "panel": "politics",
       "kind": "article"
     },
     {
-      "id": "dbc4778c",
-      "title": "The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-liquidated-following-concerns-over-174138961.html?.tsrc=rss",
+      "id": "f9668ff6",
+      "title": "Musk: “Dynamic Looping Is Next” for Grok. That’s Good News for SpaceX’s Serving Bill",
+      "url": "https://tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?amp%3B.tsrc=rss&amp%3Btlnk=yf-261231-xfgpfx8g",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:41:38.000Z",
-      "snippet": "Mayar Capital, an investment management firm, released its Q3 2026 investor letter for the “Mayar Responsible Global Equity Fund.” The letter can be downloaded here. The Fund’s Class A shares returned 2.46% in the quarter, outperforming the MSCI World Index, which gained 1.88%. Year-to-date, the Fund declined 4.04%,…",
+      "publishedAt": "2026-12-31T21:50:23.000Z",
+      "snippet": "Key TakeawaysOn Dec. 26, Elon Musk said SpaceX’s next step after Grok 4.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "2ade3f32",
-      "title": "A Year in Interviews: 6 Industry Leaders Who Helped Explain Private Markets in 2026",
-      "url": "https://benzinga.com/markets/private-markets/26/12/64536962/a-year-in-interviews-6-industry-leaders-who-helped-explain-private-markets-in-2026?amp%3B.tsrc=rss&amp%3Butm_campaign=partner_feed&amp%3Butm_medium=referral",
+      "id": "bd255407",
+      "title": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:39:54.000Z",
-      "snippet": "Private markets faced significant changes in 2026, as investors navigated growing private credit concerns, AI-driven opportunities, shifting venture capital valuations and rising corporate distress. Throughout the year, Benzinga spoke with executives, investors and industry experts about the trends reshaping the...",
+      "publishedAt": "2026-12-31T21:45:03.000Z",
+      "snippet": "Nvidia (NVDA) reached $134.92 at the closing of the latest trading day, reflecting a -1.28% change compared to its last close.",
       "authors": [],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "3012a4b2",
-      "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:32:07.000Z",
-      "snippet": "The Fed's latest minutes quietly put a new worry on the downside list, and it points straight at the biggest customers in the AI trade. Nvidia's results still look strong, so what exactly is the market pricing in?",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d60d5dbf",
-      "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
-      "url": "https://fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2026-12-31T17:30:02.000Z",
-      "snippet": "This stock hasn’t disappointed long-term shareholders, and it isn’t about to start.",
-      "authors": [],
+      "id": "44ccd536",
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "url": "https://marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "sourceId": "marketwatch",
+      "publishedAt": "2026-12-31T20:35:00.000Z",
+      "snippet": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+      "authors": [
+        "Britney Nguyen"
+      ],
       "panel": "stock-market",
       "kind": "article"
     },
@@ -179,34 +211,6 @@
       "snippet": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
       "authors": [],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "3495c41d",
-      "title": "Three big things that will shape the U.S. economy in 2027",
-      "url": "https://marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "sourceId": "marketwatch",
-      "publishedAt": "2026-12-31T16:52:00.000Z",
-      "snippet": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
-      "authors": [
-        "Jeffry Bartash"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "ef254cde",
-      "title": "Earlier activism, AI voting to shape 2027 proxy season, Alliance Advisors says",
-      "url": "https://investing.com/news/stock-market-news/earlier-activism-ai-voting-to-shape-2027-proxy-season-alliance-advisors-says-5108915",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2026-12-31T16:00:07.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -15702,6 +15706,18 @@
       "kind": "article"
     },
     {
+      "id": "ef80ec48",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "sourceId": "huggingface-blog",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "snippet": "",
+      "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "e693718f",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -16018,20 +16034,6 @@
       "kind": "article"
     },
     {
-      "id": "0ef615da",
-      "title": "Short Thoughts: Netflix, and about Broadcom",
-      "url": "https://michaeljburry.substack.com/p/short-thoughts-netflix-and-about",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-25T19:26:40.000Z",
-      "snippet": "All-Map & Master Ranking Places Netflix, Uber, and Broadcom",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "63b9805c",
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "url": "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
@@ -16288,20 +16290,6 @@
       "kind": "article"
     },
     {
-      "id": "b9846982",
-      "title": "The Trading Post, December 22, 2026",
-      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-22-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-22T19:20:57.000Z",
-      "snippet": "Turning to the Land of the Rising Sun",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "f2e19c3d",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -16425,20 +16413,6 @@
         "Nate Anderson"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "bcddd9ed",
-      "title": "The Trading Post, December 21, 2026",
-      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-21T20:36:02.000Z",
-      "snippet": "Another Short Story. Updated All Map & Master Ranking.",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -16945,20 +16919,6 @@
       "kind": "article"
     },
     {
-      "id": "1a0c4161",
-      "title": "History Rhymes: My Scion Capital Letters to Investors, 2000-2003",
-      "url": "https://michaeljburry.substack.com/p/history-rhymes-my-scion-capital-letters",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-17T16:11:41.000Z",
-      "snippet": "Plus, Buffett’s Berkshire Letters, Buffett’ partnership letters, and a fantasy book recommendation.",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "5126b0f0",
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
@@ -17134,20 +17094,6 @@
       "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "0f6b68f7",
-      "title": "The Trading Post, December 16, 2026",
-      "url": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-16T15:44:17.000Z",
-      "snippet": "Fannie Mae & Freddie Mac, NVIDIA, and more",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -17662,20 +17608,6 @@
       "kind": "article"
     },
     {
-      "id": "168e4c32",
-      "title": "Trading Post December 14, 2026 + All Map & Master Ranking",
-      "url": "https://michaeljburry.substack.com/p/trading-post-december-14-2026-all",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-14T16:37:40.000Z",
-      "snippet": "Hong Kong Stocks,",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "56d3f065",
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
@@ -17684,20 +17616,6 @@
       "publishedAt": "2026-12-14T12:00:00.000Z",
       "snippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "8eecf4f1",
-      "title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
-      "url": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-14T04:45:14.000Z",
-      "snippet": "Year-end 2026 - Who Wants to Show They Own Hong Kong Stocks? JD.com, JD Logistics, Meituan, Xiaomi, and more",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -18064,20 +17982,6 @@
       "kind": "article"
     },
     {
-      "id": "8cf1c766",
-      "title": "Trading Post December 9, 2026",
-      "url": "https://michaeljburry.substack.com/p/trading-post-december-9-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-09T21:04:18.000Z",
-      "snippet": "A Single New Buy and Adobe - Check the December Thought Pad for My Live Commentary on Earnings and the Call",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "6b402534",
       "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
@@ -18307,20 +18211,6 @@
       "kind": "article"
     },
     {
-      "id": "1dcf6773",
-      "title": "Trading Post December 8, 2026",
-      "url": "https://michaeljburry.substack.com/p/trading-post-december-8-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-08T18:27:58.000Z",
-      "snippet": "Putting Money Where My Mouth Is, Two New Shorts, Two New Longs",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "e175235e",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -18458,20 +18348,6 @@
       "kind": "article"
     },
     {
-      "id": "c9a6b624",
-      "title": "2026 Year-End Cassandra Unchained Stock Universe & Review with Updated Master Rankings & All Map",
-      "url": "https://michaeljburry.substack.com/p/2026-year-end-cassandra-unchained",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-07T18:17:59.000Z",
-      "snippet": "Plus, The Price of Growth, and, by Request, Added Nike (NKE), Tencent (700 HK), Sallie Mae (SLM), Updated others",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "ae3a2a59",
       "title": "What does it mean to be a scientist in a world with AI?",
       "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
@@ -18580,20 +18456,6 @@
       "kind": "article"
     },
     {
-      "id": "c475f4c4",
-      "title": "Build-A-Bear Part III: After the Fall, My Analysis",
-      "url": "https://michaeljburry.substack.com/p/build-a-bear-part-iii-after-the-fall",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-04T11:11:12.000Z",
-      "snippet": "Not taking an L Just Yet",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "c40de1c6",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -18682,20 +18544,6 @@
         "Cara Giaimo | MIT Laboratory for Information and Decision Systems"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "bf5b0178",
-      "title": "CU Universe Valuation Master Ranking with Complete All Map Update, December 3, 2026",
-      "url": "https://michaeljburry.substack.com/p/cu-universe-valuation-master-ranking",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-12-03T20:58:08.000Z",
-      "snippet": "Where Stocks Discusssed on CU during its First Year Rank Against Each Other Today",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -19075,20 +18923,6 @@
       "kind": "article"
     },
     {
-      "id": "172334f4",
-      "title": "Big, Safe Stocks? Ranking the Stock Market’s Generals",
-      "url": "https://michaeljburry.substack.com/p/big-safe-stocks-ranking-the-stock",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-30T18:40:29.000Z",
-      "snippet": "Foundations: A Forensic Ranking & Examination of the U.S. Market’s Most Respected Stocks",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "9e9b6705",
       "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
       "url": "https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
@@ -19225,20 +19059,6 @@
       "kind": "article"
     },
     {
-      "id": "49943e20",
-      "title": "Portpourri November 25, 2026",
-      "url": "https://michaeljburry.substack.com/p/portpourri-november-25-2026",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-25T07:28:27.000Z",
-      "snippet": "Welcome to the Second Edition of Portpourri, CU's Portfolio Review Feature",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "4a03e244",
       "title": "Migrating our Messages API to Rust",
       "url": "https://anthropic.com/research/migrating-api-to-rust",
@@ -19274,20 +19094,6 @@
         "Alex Shipps | MIT CSAIL"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "718fb295",
-      "title": "Short Thoughts & Trading Post November 24, 2026",
-      "url": "https://michaeljburry.substack.com/p/short-thoughts-and-trading-post-november",
-      "source": "Cassandra Unchained (Substack)",
-      "sourceId": "cassandra-unchained",
-      "publishedAt": "2026-11-24T14:44:38.000Z",
-      "snippet": "Jonathan Krinsky is my favorite technical analyst in part because he really likes history.",
-      "authors": [
-        "Michael Burry"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -19532,20 +19338,6 @@
       "snippet": "Quantum",
       "authors": [],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "31636dd5",
-      "title": "Eight Thoughts On Anthropic’s IPO (And What Comes Next)",
-      "url": "https://bigtechnology.com/p/eight-thoughts-on-anthropics-ipo",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-11-19T16:48:08.000Z",
-      "snippet": "The most successful IPO all time. Now comes the hard part.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -20857,20 +20649,6 @@
       "kind": "article"
     },
     {
-      "id": "86bfa8a6",
-      "title": "Sundar Pichai: Google’s Frontier Imperative, Compute Scarcity Dilemmas, Future AI Products and Businesses",
-      "url": "https://bigtechnology.com/p/sundar-pichai-googles-frontier-imperative",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-10-20T17:47:40.000Z",
-      "snippet": "Google’s CEO on sacrificing cloud revenue for AI research, the future of personal agents, and why he remains confident in the compute buildout.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "5ac31d1e",
       "title": "Voxtral 3",
       "url": "https://mistral.ai/news/voxtral-3",
@@ -21399,20 +21177,6 @@
       "kind": "article"
     },
     {
-      "id": "75398f50",
-      "title": "The Key Anthropic Numbers You Need To Know Ahead Of Its IPO",
-      "url": "https://bigtechnology.com/p/the-key-anthropic-numbers-you-need",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-10-05T21:55:07.000Z",
-      "snippet": "We now know the size of Anthropic’s business. But how about the trajectory of its products? We dig in.",
-      "authors": [
-        "Marty Swant"
-      ],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "9152e707",
       "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
       "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
@@ -21434,20 +21198,6 @@
       "snippet": "",
       "authors": [],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "b8883fae",
-      "title": "Anthropic’s IPO and Our Collective Leap Of Faith",
-      "url": "https://bigtechnology.com/p/anthropics-ipo-and-our-collective",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-10-02T18:10:13.000Z",
-      "snippet": "The markets rest on the AI story fulfilling its potential. This week, we saw how tenuous that could be.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -22485,18 +22235,6 @@
       "kind": "article"
     },
     {
-      "id": "345643f6",
-      "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
-      "url": "https://huggingface.co/blog/pwc-search",
-      "source": "Hugging Face",
-      "sourceId": "huggingface-blog",
-      "publishedAt": "2026-08-21T00:00:00.000Z",
-      "snippet": "",
-      "authors": [],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
       "id": "7136b638",
       "title": "Agentic Search. More accurate and efficient results from your AI systems.",
       "url": "https://mistral.ai/news/agentic-search",
@@ -22688,20 +22426,6 @@
       "snippet": "Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer",
       "authors": [],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "c6ae2e35",
-      "title": "When Artificial Intelligence Is Too Valuable To Sell",
-      "url": "https://bigtechnology.com/p/when-artificial-intelligence-is-too",
-      "source": "Big Technology (Substack)",
-      "sourceId": "big-technology",
-      "publishedAt": "2026-07-31T19:30:17.000Z",
-      "snippet": "Just because the AI labs have sold models on a meter until now doesn't mean they'll always do so.",
-      "authors": [
-        "Alex Kantrowitz"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
