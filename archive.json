@@ -1,26 +1,14 @@
 {
-  "generatedAt": "2027-01-01T18:26:18.011Z",
+  "generatedAt": "2027-01-02T00:29:29.011Z",
   "items": [
     {
-      "id": "84964af9",
-      "title": "Is Alphabet (GOOGL) Facing A Turning Point After Its $1 Billion AI Settlement?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-facing-turning-point-180727637.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T18:07:27.000Z",
-      "snippet": "Alphabet (NasdaqGS: GOOGL) agreed to a US$1b settlement with the FTC over alleged AI consent violations involving children under 13. The FTC claims Google enabled certain AI features for minors without verified parental permission, citing breaches of the Children's Online Privacy Protection Act. Alphabet CEO Sundar…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "daa04706",
-      "title": "Why Arqit Quantum Stock Surged 21% This Week",
-      "url": "https://nasdaq.com/articles/why-arqit-quantum-stock-surged-21-week",
+      "id": "0d886dd9",
+      "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
+      "url": "https://nasdaq.com/articles/viant-links-its-ad-platform-chatgpt-and-claude",
       "source": "Nasdaq Markets",
       "sourceId": "nasdaq-markets",
-      "publishedAt": "2027-01-01T18:05:01.000Z",
-      "snippet": "Key PointsArqit Quantum shares rose 21.4% this week as renewed interest in post-quantum cybersecurity lifted speculative tech names without fresh corporate news.",
+      "publishedAt": "2027-01-02T00:01:34.000Z",
+      "snippet": "Key PointsViant acquired Waymark for $20 million in base cash to produce AI video ads.",
       "authors": [
         "The Motley Fool"
       ],
@@ -28,29 +16,201 @@
       "kind": "article"
     },
     {
-      "id": "a9cdc8ea",
-      "title": "Anthropic To Strengthen Data Safeguards Following Privacy Issues",
-      "url": "https://nasdaq.com/articles/anthropic-strengthen-data-safeguards-following-privacy-issues",
+      "id": "44e8a484",
+      "title": "TTEC Uses AI to Support Agents, Not Replace Them",
+      "url": "https://nasdaq.com/articles/ttec-uses-ai-support-agents-not-replace-them",
       "source": "Nasdaq Markets",
       "sourceId": "nasdaq-markets",
-      "publishedAt": "2027-01-01T17:49:08.000Z",
-      "snippet": "(RTTNews) - Anthropic, an artificial intelligence company and developer of Claude, on Friday announced plans to audit its data collection practices and vendor relationships following two privacy incidents involving its AI services.",
+      "publishedAt": "2027-01-01T23:44:06.000Z",
+      "snippet": "Key PointsAverage new client deal sizes grew 56% year to date.",
       "authors": [
-        "RTTNews"
+        "The Motley Fool"
       ],
       "panel": "stock-market",
       "kind": "article"
     },
     {
-      "id": "4f3a44d1",
-      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
-      "url": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying?.tsrc=rss",
+      "id": "bc1375c7",
+      "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+      "url": "https://fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027?.tsrc=rss",
       "source": "Yahoo Finance",
       "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T17:45:43.000Z",
-      "snippet": "While investors pour money into AI rockets, one retirement-minded buyer keeps funneling cash into a stock with a 37 times earnings price tag and rising memory costs. The reason has less to do with chips than with who owns the door.",
+      "publishedAt": "2027-01-01T22:53:02.000Z",
+      "snippet": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November.",
+      "authors": [],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "886a70dd",
+      "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+      "url": "https://tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?amp%3B.tsrc=rss&amp%3Btlnk=yf-270101-5h2mh6hg",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T22:50:16.000Z",
+      "snippet": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
       "authors": [],
       "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "f3f5668f",
+      "title": "Cipher Digital Is the Real Loser in Anthropic’s 6% Slide. Here’s the $5.2 Billion Reason",
+      "url": "https://tikr.com/blog/cipher-digital-is-the-real-loser-in-anthropics-6-slide-heres-the-5-2-billion-reason?amp%3B.tsrc=rss&amp%3Btlnk=yf-270101-636qmcr3",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T21:51:06.000Z",
+      "snippet": "Key TakeawaysCipher Digital (CIFR) closed at $6. 22 on December 31, down 3.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e25e0ca3",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "snippet": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "authors": [
+        "Sean Hollister"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "126649df",
+      "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T21:07:55.000Z",
+      "snippet": "Meta Platforms has delivered a strong multi year run while staying at the center of the AI build out and regulatory spotlight, which raises a simple question for you as an investor. Is the current share price mainly reflecting its earnings power or is it leaning more on hope about what those profits could become.…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "6d80d8ec",
+      "title": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-signaling-slowing-ai-210722986.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T21:07:22.000Z",
+      "snippet": "Anthropic PBC (NasdaqGS:ANT) reported that it recently detected and blocked major cyberattacks aimed at its AI systems. The business disclosed a multi year privacy breach involving user data sharing that had not previously been made public. Management plans to raise cybersecurity spending for 2027 and reallocate…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "8ad7d2cd",
+      "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+      "url": "https://tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?amp%3B.tsrc=rss&amp%3Btlnk=yf-270101-3f772mxp",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T21:05:01.000Z",
+      "snippet": "Key TakeawaysDan Niles named Meta Platforms (META), Alphabet (GOOGL), Apple (AAPL), Amazon (AMZN), and three-month Treasury bills as his top picks for 2027. Niles believes Meta could benefit from lower AI infrastructure costs while AI agents continue to strengthen its advertising business.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "e2ead068",
+      "title": "1 Reason to Buy Amazon Stock for the New Year",
+      "url": "https://fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T20:50:01.000Z",
+      "snippet": "Shoppers are starting to let AI agents buy for them, and Amazon is positioning itself to benefit.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "045ee5c3",
+      "title": "“People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop",
+      "url": "https://tikr.com/blog/people-are-declauding-terawulf-has-19-billion-riding-on-anthropic-after-anthropics-6-drop?amp%3B.tsrc=rss&amp%3Btlnk=yf-270101-v68rw2mp",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T20:41:27.000Z",
+      "snippet": "Key TakeawaysAnthropic (ANT) closed at $144. 70 on December 31, down 5.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "58ddd455",
+      "title": "Anthropic (ANT) Stock May Trade At A Discount After Privacy Breach",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-ant-stock-may-trade-200729824.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T20:07:29.000Z",
+      "snippet": "Anthropic PBC has had a volatile introduction to public markets, with sharp swings around regulatory headlines, privacy questions and AI competition, which puts a spotlight on a simple question for you as a shareholder or potential buyer. Are the cash flows this business can realistically generate enough to make…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "78113fe6",
+      "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T20:07:01.000Z",
+      "snippet": "Meta Platforms (NasdaqGS:META) is facing a major California lawsuit that a state court has allowed to move forward. The case alleges Meta knowingly facilitated and profited from billions of scam adverts run across its social platforms. Plaintiffs claim Meta's algorithms and AI tools targeted fraudulent ads at…",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "211611db",
+      "title": "Gemini Predicts Where Solana Could Be by the End of January",
+      "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T19:46:16.000Z",
+      "snippet": "Solana has shed half its value in 90 days, yet Google's AI sees a modest rebound taking shape. A stubborn resistance zone, stalled ETF flows, and a fund closure stand between SOL and that January target.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "9f9ffe71",
+      "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+      "url": "https://fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T19:20:03.000Z",
+      "snippet": "Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "4bfdbb53",
+      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027",
+      "url": "https://fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "sourceId": "yahoo-finance",
+      "publishedAt": "2027-01-01T19:15:01.000Z",
+      "snippet": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+      "authors": [],
+      "panel": "stock-market",
+      "kind": "article"
+    },
+    {
+      "id": "7e7f33dd",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "snippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "authors": [
+        "Aisha Malik"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -68,18 +228,6 @@
       "kind": "article"
     },
     {
-      "id": "cec143b6",
-      "title": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled",
-      "url": "https://247wallst.com/investing/2027/01/01/trumps-best-big-stock-buy-of-2026-nearly-tripled?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T17:43:49.000Z",
-      "snippet": "One disclosed purchase in the president's accounts left dozens of others behind, yet the stock has since shed a third of its peak value. Does the AI server boom still have room to run, or has the easy money already been made?",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
       "id": "44e9bd11",
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "url": "https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
@@ -89,54 +237,6 @@
       "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "authors": [],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "78ef9c97",
-      "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-us-170858900.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T17:08:58.000Z",
-      "snippet": "Washington is tightening the screws on advanced chips going to China, and the ripple effects reach far beyond Nvidia and ASML. Supply security for rare earths and other critical minerals suddenly looks less like a niche topic and more like a front line issue. This article walks through three stocks from a Non China…",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "869a7cbb",
-      "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-      "url": "https://tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?amp%3B.tsrc=rss&amp%3Btlnk=yf-270101-jqqv52pr",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T17:07:15.000Z",
-      "snippet": "Key TakeawaysBroadcom has reportedly agreed to lend Oracle up to $15. 7 billion for OpenAI’s custom chips, and Gil Luria says only Nvidia and Broadcom can keep up in financing customers.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "bf24318e",
-      "title": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
-      "url": "https://247wallst.com/investing/2027/01/01/billionaire-bill-ackman-warns-of-a-massive-cybersecurity-threat-and-these-2-stocks-could-benefit?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T17:07:13.000Z",
-      "snippet": "After a hacker lifted Gemini code from Alphabet, Bill Ackman demanded a DEFCON 1 response and a crowd-powered defense against agent swarms. Two cybersecurity giants already doubled this year, so the real question is whether they can keep delivering.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "d35d8159",
-      "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
-      "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T17:05:45.000Z",
-      "snippet": "Revenue more than doubled, yet the stock tumbled, and now a probe, a credit downgrade, and a customer's surprising praise collide. What should someone near retirement do with a pile of NVIDIA shares?",
-      "authors": [],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -151,78 +251,6 @@
         "Emma Roth"
       ],
       "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "9f6f95d5",
-      "title": "Applied Digital Is Down 23% in a Month. What Will It Take to Get APLD Stock Back to $13?",
-      "url": "https://tikr.com/blog/applied-digital-is-down-23-in-a-month-what-will-it-take-to-get-apld-stock-back-to-13?amp%3B.tsrc=rss&amp%3Btlnk=yf-270101-9vrrc73j",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T16:37:29.000Z",
-      "snippet": "Key TakeawaysApplied Digital is down 23% in the past month as funding worries hit AI data center builders such as IREN, along with its anchor tenant CoreWeave. Its new $1.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "25c3cc74",
-      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-      "url": "https://fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T16:35:02.000Z",
-      "snippet": "The upside potential from Alphabet’s AI investments could far outpace market share declines from Google Search.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "eb3fa3b5",
-      "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
-      "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T16:27:38.000Z",
-      "snippet": "A brutal quarter flattened nearly every major semiconductor name, yet two companies with almost nothing in common escaped. One builds AI silicon for hyperscalers, the other sells to carmakers and factories. Their paths to safety split sharply.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "8030368d",
-      "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
-      "url": "https://fool.com/investing/2027/01/01/wall-street-entering-2027-with-15-trillion-bubble-not-ai-bursting-before-our-eyes?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T16:26:02.000Z",
-      "snippet": "History has an uncanny ability to forecast the future on Wall Street.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "07de7132",
-      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
-      "url": "https://fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T16:20:03.000Z",
-      "snippet": "Nvidia’s pricing power may be intact despite increased competition.",
-      "authors": [],
-      "panel": "stock-market",
-      "kind": "article"
-    },
-    {
-      "id": "0c00e87c",
-      "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
-      "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "sourceId": "yahoo-finance",
-      "publishedAt": "2027-01-01T16:07:44.000Z",
-      "snippet": "Micron closed 2026 with record sales and a sold-out 2027 order book, yet its shares sit well below their autumn peak. What is the market sensing in the company's own commentary that the headline numbers hide?",
-      "authors": [],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -280,20 +308,6 @@
         "Reuters"
       ],
       "panel": "cyber-safety",
-      "kind": "article"
-    },
-    {
-      "id": "372107b5",
-      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-      "url": "https://investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
-      "source": "Investing.com",
-      "sourceId": "investing-com",
-      "publishedAt": "2027-01-01T11:00:16.000Z",
-      "snippet": "",
-      "authors": [
-        "Investing.com"
-      ],
-      "panel": "stock-market",
       "kind": "article"
     },
     {
@@ -15118,6 +15132,35 @@
       "kind": "paper"
     },
     {
+      "id": "b39a6e24",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "snippet": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "authors": [
+        "Connie Loizos"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "23cb11a8",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "snippet": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "authors": [
+        "Lauren Forristal",
+        "TechCrunch Staff"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "d99f9a47",
       "title": "What to know before giving personal AI agents access to your data or money",
       "url": "https://cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
@@ -15218,6 +15261,20 @@
       "publishedAt": "2026-12-30T15:32:19.000Z",
       "snippet": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
       "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "dd0cd4a5",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "snippet": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "authors": [
+        "Amanda Silberling"
+      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -15340,6 +15397,35 @@
       "kind": "article"
     },
     {
+      "id": "29ce1a1b",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "authors": [
+        "Connie Loizos"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "bc6e396d",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "snippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "authors": [
+        "Kirsten Korosec",
+        "Zack Whittaker"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "e693718f",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -15390,6 +15476,49 @@
       "kind": "article"
     },
     {
+      "id": "41ef3119",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "snippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "authors": [
+        "Kate Park"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "fabc6c74",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "snippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "authors": [
+        "Amanda Silberling",
+        "Marina Temkin"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "b2120ef7",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "snippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "29b774c8",
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
@@ -15413,20 +15542,6 @@
       "snippet": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue. Here are Google’s latest AI updates from December 2026",
       "authors": [
         "News from Google Team"
-      ],
-      "panel": "silicon-valley",
-      "kind": "article"
-    },
-    {
-      "id": "a7710a8f",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "sourceId": "verge",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
-      "authors": [
-        "Allison Johnson"
       ],
       "panel": "silicon-valley",
       "kind": "article"
@@ -15457,6 +15572,48 @@
         "Lily Hay Newman, Matt Burgess"
       ],
       "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "37498c85",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "authors": [
+        "Connie Loizos"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "df671dc3",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "authors": [
+        "Aditya Mehta"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "02c88fde",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
@@ -15550,6 +15707,34 @@
       "kind": "article"
     },
     {
+      "id": "4f57d849",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "snippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "authors": [
+        "Anthony Ha"
+      ],
+      "panel": "politics",
+      "kind": "article"
+    },
+    {
+      "id": "9a0888b8",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "authors": [
+        "Anthony Ha"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "530664b7",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -15590,6 +15775,34 @@
       "kind": "article"
     },
     {
+      "id": "a13989b1",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "snippet": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "authors": [
+        "Anthony Ha"
+      ],
+      "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "9182a942",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "authors": [
+        "Anthony Ha"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "73a222d1",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "url": "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
@@ -15612,6 +15825,20 @@
       "publishedAt": "2026-12-26T00:15:05.000Z",
       "snippet": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
       "authors": [],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
+      "id": "f5793ad2",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "authors": [
+        "Rebecca Bellan"
+      ],
       "panel": "silicon-valley",
       "kind": "article"
     },
@@ -15654,6 +15881,20 @@
       "kind": "article"
     },
     {
+      "id": "5ff9d612",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "snippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "panel": "silicon-valley",
+      "kind": "article"
+    },
+    {
       "id": "2949e45a",
       "title": "MIT at COP31: Progress beyond the negotiating table",
       "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
@@ -15677,6 +15918,20 @@
       "snippet": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
       "authors": [],
       "panel": "cyber-safety",
+      "kind": "article"
+    },
+    {
+      "id": "00af203f",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "panel": "silicon-valley",
       "kind": "article"
     },
     {
